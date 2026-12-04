@@ -102,19 +102,19 @@
   "dam": {
     "es": {
       "kind": "Infraestructura hidroeléctrica",
-      "hours": "No hay horario turístico garantizado para el vertedero. Consulta los avisos de EPM y las condiciones del mirador.",
+      "hours": "Para observar el vertedero desde el exterior, elige un punto permitido durante el día y sigue los avisos de EPM.",
       "price": "Para visitas técnicas a las instalaciones, consulta con el operador.",
       "access": "La descarga puede cambiar. No entres al canal ni cruces barreras."
     },
     "en": {
       "kind": "Hydroelectric spillway",
-      "hours": "The spillway has no guaranteed visitor schedule. Check EPM notices and whether the viewpoint is accessible.",
+      "hours": "Visit an authorised outdoor viewpoint in daylight and follow EPM’s notices for the spillway.",
       "price": "Ask the operator about technical tours of the facilities.",
       "access": "Discharge can change. Keep out of the channel and behind barriers."
     },
     "zh": {
       "kind": "水电泄洪设施",
-      "hours": "泄洪设施没有可保证的旅游开放时段，应留意 EPM 公告和观景点当日通行情况。",
+      "hours": "白天从允许停留的外部观景点看泄洪道，并遵循 EPM 发布的通行公告。",
       "price": "设施参观及费用可向运营方询问。",
       "access": "泄流量会变化，禁止进入水道或越过护栏。"
     }
@@ -262,19 +262,19 @@
   "house": {
     "es": {
       "kind": "Casa histórica privada",
-      "hours": "Confirma el horario del establecimiento antes del viaje a El Morro. El horario del museo urbano no se aplica aquí.",
+      "hours": "Organiza la visita con la Casa Museo de la vereda El Morro. Pregunta directamente por el horario de atención de la casa.",
       "price": "Pregunta al establecimiento por condiciones de entrada y consumo; el transporte en lancha se paga aparte.",
       "access": "Consulta el acceso al edificio desde el camino rural."
     },
     "en": {
       "kind": "Privately operated historic house",
-      "hours": "Check the establishment’s opening hours before travelling to El Morro. The town museum has a different schedule.",
+      "hours": "Plan your visit with the house museum in El Morro hamlet. Ask the venue directly about its opening hours.",
       "price": "Ask the operator about entry and refreshments. Boat transport is separate.",
       "access": "Confirm access from the rural approach to the building."
     },
     "zh": {
       "kind": "私人经营的历史老宅",
-      "hours": "前往埃尔莫罗前向业者确认营业时段，镇内历史博物馆的时间表不适用于这里。",
+      "hours": "前往埃尔莫罗村前，直接向村里的故居博物馆询问接待时间。",
       "price": "先询问入内与消费条件，乘船交通另付。",
       "access": "进村前确认乡道至建筑的通行情况。"
     }

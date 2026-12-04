@@ -24,7 +24,7 @@ export function contentFor(slug: string, lang: Language) {
   const old = getTopic(slug);
   if (!old || lang !== 'zh') return undefined;
   const info = VISIT_DETAILS[old.slug];
-  return {...chinese[old.slug], localName: info.place, address: info.address, town: 'Guatapé', map: info.mapQuery,
+  return {...chinese[old.slug], localName: info.place, address: info.address, town: old.slug === 'como-llegar-desde-medellin' ? 'Medellín' : 'Guatapé', map: info.mapQuery,
     photos: info.images, source: 'https://turismoguatape.com/', managementSource: undefined, observation: undefined, managementContext: undefined, credit: ''};
 }
 export function listing(slug: string, lang: Language) {

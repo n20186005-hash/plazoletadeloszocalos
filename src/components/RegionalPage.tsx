@@ -3,6 +3,7 @@ import { contentFor, listing, relatedPlaces, type Language } from '@/lib/regiona
 import profiles from '@/lib/visit-profiles.json';
 import { SITE_URL } from '@/lib/topics';
 import { placeReview, zocalosMaps } from '@/lib/place-reviews';
+import { planningQuestion, visitFacts } from '@/lib/visit-practical';
 import { mapLink } from '@/lib/visit-details';
 
 const labels = {
@@ -13,32 +14,34 @@ const labels = {
 function Section({title,children}:{title:string;children:ReactNode}) {
   return <section className="mb-10"><h2 className="font-display text-2xl font-semibold mb-4">{title}</h2><div className="leading-relaxed space-y-3">{children}</div></section>;
 }
-const townZh:Record<string,string>={'Guatapé':'瓜塔佩','El Peñol':'埃尔佩尼奥尔','San Rafael':'圣拉斐尔','Marinilla':'马里尼亚','San Carlos':'圣卡洛斯','Concepción':'孔塞普西翁','Alejandría':'亚历杭德里亚'};
+const townZh:Record<string,string>={'Guatapé':'瓜塔佩','El Peñol':'埃尔佩尼奥尔','San Rafael':'圣拉斐尔','Marinilla':'马里尼亚','San Carlos':'圣卡洛斯','Concepción':'孔塞普西翁','Alejandría':'亚历杭德里亚','Medellín':'麦德林'};
 function firstSentence(s:string) {
   const m=s.match(/^.*?[。.!?](?:\s|$|(?<=[。]))/u);
   return m?.[0].trim() || s;
 }
 export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   const c=contentFor(slug,lang)!;
-  const [home,map,reviews,explore,management,essential,local,location,type,stay,minutes,conditions,open,tickets,transport,history,route,spots,lodging,gallery,visitor,guide,questions,source,near,photograph]=labels[lang];
+  const [home,map,reviews,,,essential,local,location,type,stay,minutes,conditions,open,tickets,transport,history,route,spots,lodging,gallery,visitor,guide,questions,source,near,photograph]=labels[lang];
   const p=profiles[c.profile as keyof typeof profiles][lang];
   const town=lang==='zh' ? townZh[c.town] : c.town;
   const dest=mapLink(c.map);
   const reviewDest=slug==='zocalos-de-guatape' ? zocalosMaps : dest;
   const rating=placeReview(slug,lang);
   const entry=firstSentence(c.walk);
-  const hours=slug==='museo-historico-de-el-penol'?{
-    es:'Jueves a domingo de 13:30 a 17:00. Martes y miércoles reciben investigadores con cita previa. Los lunes cierra; los grupos siempre necesitan reserva.',
-    en:'Thursday to Sunday, 1:30–5:00 pm. Tuesday and Wednesday are for researchers by appointment. Closed Mondays. All groups must book ahead.',
-    zh:'公众开放为周四至周日13:30到17:00，周二与周三接待预约研究者，周一闭馆。团体均须预约。'
-  }[lang]:p.hours;
-  const arrival={
+  const facts=visitFacts(slug,lang);
+  const hours=facts.hours ?? p.hours;
+  const price=facts.price ?? p.price;
+  const arrival=c.profile==='bus' ? c.walk : {
     es:`Desde Medellín organiza el trayecto por carretera hasta ${town}. Antes de salir de la cabecera, muestra al conductor el nombre local «${c.localName}» y acuerda el regreso si te deja fuera del casco urbano.`,
     en:`From Medellín arrange road transport to ${town}. Give the driver the local name “${c.localName}” before leaving town. If dropped outside the urban centre, agree on a return pickup.`,
     zh:`从麦德林出发可走公路前往${town}。接驳前向司机出示当地名称“${c.localName}”，若下车点在镇外，应先约定返程接车地点。`
   }[lang];
   const nearbyBase=c.town==='Guatapé'?{en:'El Peñol',es:'El Peñol',zh:'埃尔佩尼奥尔'}[lang]:{en:'Guatapé',es:'Guatapé',zh:'瓜塔佩'}[lang];
-  const sleep={
+  const sleep=c.profile==='bus' ? {
+    es:'Para salir temprano, elige alojamiento con acceso a Terminal del Norte o al metro Caribe. Para volver más tarde, toma como base el centro de Guatapé y ubica el punto de salida antes de caminar por el malecón.',
+    en:'For an early departure, stay within reach of Terminal del Norte or Caribe metro station. To return later, base yourself in central Guatapé and locate the bus departure point before walking the waterfront.',
+    zh:'想赶早班车，可住在便于前往北站或加勒比地铁站的区域。打算第二天再回程，可住瓜塔佩镇中心，逛湖滨长廊之前先记下汽车上车点。',
+  }[lang] : {
     es:`Alojarse en el centro de ${town} facilita organizar el primer traslado a ${c.localName} y encontrar comida al regreso. ${nearbyBase} es otra base para un recorrido por varios municipios: reserva espacio para el trayecto por carretera y comprueba la última conexión antes de salir.`,
     en:`Staying in central ${town} makes it easier to arrange the first leg to ${c.localName} and return for a meal. ${nearbyBase} suits a trip that takes in several towns. Allow for the extra road journey and check the last return connection before setting off.`,
     zh:`住在${town}镇中心，便于安排前往${c.name}的第一段交通和返程后的用餐。以${nearbyBase}为住宿地则更适合串游多个城镇，须为公路往返留出时间，出门前核对最后一班回程车。`
@@ -53,12 +56,20 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
     en: {about:'About', manager:'Management and access', observe:'What to look for', approach:'Visitor approach', conditions:'Before setting out', link:'Management and access information'},
     zh: {about:'关于', manager:'管理主体与参观范围', observe:'现场观察重点', approach:'到达与入口', conditions:'游览须知', link:'管理与参观信息'},
   }[lang];
+  const sectionNames={
+    es:{intro:'Explora el lugar', highlights:'Lo más destacado', prep:'¿Dónde conviene empezar?', province:'Antioquia, Colombia'},
+    en:{intro:'Explore the site', highlights:'Highlights', prep:'Where should I start?', province:'Antioquia, Colombia'},
+    zh:{intro:'探索景点', highlights:'景区特色', prep:'从哪里开始游览最顺路？', province:'哥伦比亚安蒂奥基亚省'},
+  }[lang];
   const duration=`${c.minutes} ${minutes}`;
   const faq=[[c.q,c.a],[c.extraQ,c.extraA],[c.photoQ,c.photo],[visitLabels[0],duration],[visitLabels[1],hours]];
   if (c.observation) {
     const q={es:'¿En qué detalle vale la pena detenerse?',en:'What detail is worth stopping for?',zh:'到了现场最值得停下来观察什么？'}[lang];
     faq.push([q,firstSentence(c.observation)]);
   }
+  const planning=planningQuestion(c.profile,lang);
+  faq.push([planning.question,planning.answer]);
+  faq.push([sectionNames.prep,entry]);
   const url=`${SITE_URL}/${lang}/${slug}`;
   const pageData={
     '@context':'https://schema.org', '@type':'WebPage', url, name:c.name, inLanguage:lang,
@@ -84,23 +95,19 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
         <p className="text-lg leading-relaxed mb-3">{town} · {firstSentence(c.body)}</p>
         <div className="flex flex-wrap gap-5 mb-3"><a className="underline" href={dest}>{map}</a><a className="underline" href={reviewDest}>{rating?.summary ?? reviews}</a></div>
         <p>{open} · {firstSentence(hours)}</p></header>
+      <Section title={sectionNames.intro}><p>{c.body}</p></Section>
+      <Section title={visitLabels[2]}><p>{c.tip ?? planning.answer}</p></Section>
+      <Section title={sectionNames.highlights}><p>{c.features ?? firstSentence(c.observation ?? c.body)}</p></Section>
       <section className="rounded-2xl p-6 sm:p-8 mb-10" style={{background:'var(--bg-tertiary)'}}>
-        <h2 className="font-display text-2xl font-semibold mb-4">{c.observation ? aboutLabels.about : explore}{lang==='zh' ? '' : ' '}{c.name}</h2>
-        {c.observation ? <>
-          <h3 className="font-semibold mb-2">{aboutLabels.manager}</h3>
-          {c.managementContext && <p className="mb-2">{c.managementContext}</p>}
-          <p>{c.manager}</p>
-          <p className="mt-3">{c.body}</p>
-          {c.managementSource && <a className="underline text-sm inline-block mt-3" href={c.managementSource}>{aboutLabels.link}</a>}
-        </> : <>
-          <p>{c.features ? `${entry} ${c.features}` : entry}</p>
-          <h3 className="font-semibold mt-5 mb-2">{management}</h3><p>{c.manager}</p>
-        </>}
+        <h2 className="font-display text-2xl font-semibold mb-4">{aboutLabels.about}{lang==='zh' ? '' : ' '}{c.name}</h2>
+        <h3 className="font-semibold mb-2">{aboutLabels.manager}</h3>
+        {c.managementContext && <p className="mb-2">{c.managementContext}</p>}
+        <p>{c.manager}</p>
+        {c.managementSource && <a className="underline text-sm inline-block mt-3" href={c.managementSource}>{aboutLabels.link}</a>}
       </section>
-      <Section title={visitLabels[2]}><p>{c.tip ?? p.access}</p></Section>
-      <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,c.address],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,p.price]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
-      <Section title={open}><p>{hours}</p></Section>
-      <Section title={tickets}><p>{p.price}</p></Section>
+      <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,`${c.address} · ${sectionNames.province}`],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,price]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
+      <Section title={open}><p>{hours}</p>{facts.source && <a className="underline" href={facts.source}>{source}</a>}</Section>
+      <Section title={tickets}><p>{price}</p></Section>
       <Section title={transport}>
         <p>{arrival}</p>
         <p>{c.observation && <strong>{aboutLabels.approach} · </strong>}{c.address}</p>
@@ -108,10 +115,10 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
         {c.observation && <a className="underline" href={dest}>{map} · {c.localName}</a>}
       </Section>
       <Section title={history}>
-        {c.observation ? <><h3 className="font-semibold">{aboutLabels.observe}</h3><p>{c.observation}</p></> : <p>{c.body}</p>}
+        <p>{c.observation ?? c.features ?? c.body}</p>{c.finish && <p>{c.finish}</p>}
       </Section>
       <Section title={route}><ol className="list-decimal pl-6 space-y-2">{steps.map((step,index)=><li key={index}>{step}</li>)}</ol></Section>
-      {c.observation && <Section title={aboutLabels.conditions}><p>{p.access}</p></Section>}
+      <Section title={aboutLabels.conditions}><p>{p.access}</p></Section>
       <Section title={spots}><p>{c.photo}</p></Section>
       <Section title={lodging}><p>{sleep}</p></Section>
       <Section title={gallery}>{c.photos.map((src,i)=><figure key={src}><img className="w-full rounded-xl" src={src} alt={c.caption === c.name ? `${c.caption} · ${town}` : `${c.caption} · ${c.name} (${i+1})`} loading="lazy"/><figcaption className="text-sm mt-2">{c.caption} · {town}{c.credit ? ` · ${photograph} · ${c.credit}`:''}</figcaption></figure>)}</Section>

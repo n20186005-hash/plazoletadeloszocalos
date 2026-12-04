@@ -2,7 +2,7 @@
   "museo-historico-y-comunitario-de-guatape": {
     "name": "Museo Histórico y Comunitario de Guatapé",
     "town": "Guatapé",
-    "map": "Museo Histórico y Comunitario de Guatapé, Guatapé, Antioquia, Colombia",
+    "map": "Museo Histórico y Comunitario de Guatapé, Calle del Recuerdo, a una cuadra del Parque Principal de Guatapé, Guatapé, Antioquia, Colombia",
     "image": "/oriente/museo-historico-y-comunitario-de-guatape.webp",
     "source": "https://orienteantioqueno.com/turismo-en-guatape/museo-historico-y-comunitario-de-guatape/",
     "credit": "Gustavo Orozco Jaraba",
@@ -20,7 +20,8 @@
         "extraA": "La relación entre los vanos, los muros y las casas vecinas de la Calle del Recuerdo.",
         "photo": "Desde la acera opuesta encuadra la casa con su calle; junto a la puerta busca el cambio entre madera y cemento.",
         "caption": "Colección doméstica",
-        "photoQ": "¿Dónde se aprecia mejor la construcción de la casa de Calle del Recuerdo?"
+        "photoQ": "¿Dónde se aprecia mejor la construcción de la casa de Calle del Recuerdo?",
+        "address": "Calle del Recuerdo, a una cuadra del Parque Principal de Guatapé"
       },
       "en": {
         "name": "Community History Museum",
@@ -35,7 +36,8 @@
         "extraA": "The openings, walls and adjoining houses can be read together as one stretch of Calle del Recuerdo.",
         "photo": "Frame the house and its street from across the road, then move to the doorway for the change from timber to cement.",
         "caption": "Household collection",
-        "photoQ": "Where can I see how the Calle del Recuerdo house was built?"
+        "photoQ": "Where can I see how the Calle del Recuerdo house was built?",
+        "address": "Calle del Recuerdo, one block from Guatapé Main Square"
       },
       "zh": {
         "name": "瓜塔佩社区历史博物馆",
@@ -50,7 +52,8 @@
         "extraA": "窗洞和门洞、两种墙面材料，以及回忆街相邻民居连续的尺度。",
         "photo": "隔街拍下博物馆与回忆街，再到门边拍木构与水泥饰面的交接处。",
         "caption": "馆藏生活器具",
-        "photoQ": "从哪里看得清回忆街博物馆的墙体构造？"
+        "photoQ": "从哪里看得清回忆街博物馆的墙体构造？",
+        "address": "瓜塔佩回忆街，距主广场约一个街区"
       }
     },
     "profile": "museum",
@@ -59,7 +62,7 @@
   "parque-la-culebra": {
     "name": "Parque recreativo La Culebra",
     "town": "Guatapé",
-    "map": "Parque recreativo La Culebra, Guatapé, Antioquia, Colombia",
+    "map": "Parque recreativo La Culebra, Entrada sobre la vía El Peñol–Guatapé, Guatapé, Antioquia, Colombia",
     "image": "/oriente/parque-la-culebra.webp",
     "source": "https://orienteantioqueno.com/turismo-en-guatape/parque-la-culebra/",
     "credit": "Tripadvisor",
@@ -77,7 +80,8 @@
         "extraA": "Se puede observar todo el conjunto desde tierra; una salida en el agua es una actividad aparte.",
         "photo": "Desde la entrada del puente sitúa las dos penínsulas; desde el sendero abierto usa el arbolado para enmarcar el muelle.",
         "caption": "Zona recreativa junto al agua",
-        "photoQ": "¿Cómo muestro las dos penínsulas y el muelle?"
+        "photoQ": "¿Cómo muestro las dos penínsulas y el muelle?",
+        "address": "Entrada sobre la vía El Peñol–Guatapé"
       },
       "en": {
         "name": "La Culebra Recreation Park",
@@ -92,7 +96,8 @@
         "extraA": "The relation between water, piers and peninsulas can be seen entirely from land.",
         "photo": "From the footbridge entrance show the two peninsulas; from the open path use trees to frame the pier.",
         "caption": "Recreation area beside the water",
-        "photoQ": "Where can I frame the two peninsulas and the pier?"
+        "photoQ": "Where can I frame the two peninsulas and the pier?",
+        "address": "Entrance on the El Peñol–Guatapé road"
       },
       "zh": {
         "name": "拉库莱布拉休闲公园",
@@ -107,7 +112,8 @@
         "extraA": "不用下水。码头、水面和两座半岛的相对位置可以从陆地观察。",
         "photo": "从天桥入口拍两处半岛，到开放步道上借树木框出码头。",
         "caption": "水边游憩区",
-        "photoQ": "从哪里能拍到两个半岛与码头？"
+        "photoQ": "从哪里能拍到两个半岛与码头？",
+        "address": "埃尔佩尼奥尔至瓜塔佩公路旁的园区入口"
       }
     },
     "profile": "park",
@@ -116,7 +122,7 @@
   "monasterio-de-los-benedictinos": {
     "name": "Monasterio de los Benedictinos",
     "town": "Guatapé",
-    "map": "Monasterio de los Benedictinos, Guatapé, Antioquia, Colombia",
+    "map": "Monasterio de los Benedictinos, Vereda Quebrada Arriba, Guatapé, Guatapé, Antioquia, Colombia",
     "image": "/oriente/monasterio-de-los-benedictinos.webp",
     "source": "https://orienteantioqueno.com/turismo-en-guatape/monasterio-de-los-benedictinos/",
     "credit": "Alcaldía de Guatapé",
@@ -134,7 +140,8 @@
         "extraA": "La fundación fue en Bogotá; esta sede corresponde a su posterior traslado a Antioquia.",
         "photo": "Desde la senda de entrada incluye los árboles y la capilla; desde el patio abierto busca un detalle del edificio sin entrar al claustro.",
         "caption": "Monasterio entre las colinas",
-        "photoQ": "¿Cómo fotografío el monasterio sin entrar en la clausura?"
+        "photoQ": "¿Cómo fotografío el monasterio sin entrar en la clausura?",
+        "address": "Vereda Quebrada Arriba, Guatapé"
       },
       "en": {
         "name": "Benedictine Monastery of the Epiphany",
@@ -149,7 +156,8 @@
         "extraA": "Its foundation was in Bogotá. The Guatapé site belongs to the later move to Antioquia.",
         "photo": "Include trees and chapel from the entrance path. In the open forecourt photograph an architectural detail without entering the cloister.",
         "caption": "Monastery among the hills",
-        "photoQ": "Where can I photograph the monastery while respecting the enclosure?"
+        "photoQ": "Where can I photograph the monastery while respecting the enclosure?",
+        "address": "Quebrada Arriba hamlet, Guatapé"
       },
       "zh": {
         "name": "主显节圣玛利亚本笃会修道院",
@@ -164,7 +172,8 @@
         "extraA": "最初创立地点在波哥大，瓜塔佩是后来迁来的新址。",
         "photo": "在入口路上将树林与小堂同框，到开放前庭拍建筑细部，避开隐修区。",
         "caption": "山间修道院",
-        "photoQ": "如何在隐修区外拍摄会院？"
+        "photoQ": "如何在隐修区外拍摄会院？",
+        "address": "瓜塔佩克夫拉达阿里瓦村"
       }
     },
     "profile": "monastery",
@@ -173,7 +182,7 @@
   "vertedero-santa-rita": {
     "name": "Vertedero Santa Rita",
     "town": "Guatapé",
-    "map": "Vertedero Santa Rita, Guatapé, Antioquia, Colombia",
+    "map": "Vertedero Santa Rita, Vereda Santa Rita, Guatapé; punto de observación autorizado, Guatapé, Antioquia, Colombia",
     "image": "/oriente/vertedero-santa-rita.webp",
     "source": "https://orienteantioqueno.com/turismo-en-guatape/vertedero-santa-rita/",
     "credit": "TV Peñol",
@@ -191,7 +200,8 @@
         "extraA": "La vereda queda fuera del centro; cuenta con un traslado propio de ida y vuelta.",
         "photo": "Desde el mirador permitido toma una vista del canal y otra más cerrada de su borde; permanece detrás de las barreras en ambas.",
         "caption": "Canal del vertedero",
-        "photoQ": "¿Se puede fotografiar el vertedero sin entrar en el canal?"
+        "photoQ": "¿Se puede fotografiar el vertedero sin entrar en el canal?",
+        "address": "Vereda Santa Rita, Guatapé; punto de observación autorizado"
       },
       "en": {
         "name": "Santa Rita Spillway",
@@ -206,7 +216,8 @@
         "extraA": "The village lies outside the town centre and needs its own outward and return journey.",
         "photo": "From the permitted viewpoint take a wide view of the channel, then a closer view of its edge. Keep both shots behind the barrier.",
         "caption": "Spillway channel",
-        "photoQ": "Can I photograph the spillway without entering the channel?"
+        "photoQ": "Can I photograph the spillway without entering the channel?",
+        "address": "Santa Rita hamlet, Guatapé; designated viewing point"
       },
       "zh": {
         "name": "圣丽塔溢洪道",
@@ -221,7 +232,8 @@
         "extraA": "圣丽塔在镇外，需要另行预留往返车程。",
         "photo": "从允许停留的观景点拍泄水槽全貌，再拉近拍槽边，两张都在护栏后完成。",
         "caption": "泄水槽",
-        "photoQ": "不进入泄水槽能拍泄洪道吗？"
+        "photoQ": "不进入泄水槽能拍泄洪道吗？",
+        "address": "瓜塔佩圣丽塔村，从允许停留的观景处观看"
       }
     },
     "profile": "dam",
@@ -230,7 +242,7 @@
   "parque-principal-guatape": {
     "name": "Parque principal de Guatapé",
     "town": "Guatapé",
-    "map": "Parque principal de Guatapé, Guatapé, Antioquia, Colombia",
+    "map": "Parque principal de Guatapé, Centro de Guatapé, frente a la iglesia de Nuestra Señora del Carmen, Guatapé, Antioquia, Colombia",
     "image": "/oriente/parque-principal-guatape.webp",
     "source": "https://orienteantioqueno.com/turismo-en-guatape/parque-principal-guatape/",
     "credit": "All Access Colombia",
@@ -248,7 +260,8 @@
         "extraA": "La fuente central es más precisa que indicar sencillamente «la plaza», pues hay varias en Guatapé.",
         "photo": "Desde la fuente enmarca las torres de la iglesia; desde el costado del atrio mira hacia los jardines y las fachadas.",
         "caption": "Iglesia frente a la plaza",
-        "photoQ": "¿Desde dónde se alinean la fuente y las torres del Carmen?"
+        "photoQ": "¿Desde dónde se alinean la fuente y las torres del Carmen?",
+        "address": "Centro de Guatapé, frente a la iglesia de Nuestra Señora del Carmen"
       },
       "en": {
         "name": "Guatapé Main Square",
@@ -263,7 +276,8 @@
         "extraA": "Use the central fountain rather than simply saying “the plaza”; Guatapé has more than one.",
         "photo": "Frame the church towers from the fountain, then face the gardens and shopfronts from the forecourt edge.",
         "caption": "Church facing the square",
-        "photoQ": "Where can I frame the fountain and the Carmen church towers?"
+        "photoQ": "Where can I frame the fountain and the Carmen church towers?",
+        "address": "Central Guatapé, opposite Our Lady of Carmen Church"
       },
       "zh": {
         "name": "瓜塔佩主广场",
@@ -278,7 +292,8 @@
         "extraA": "约在主广场中央喷泉，比单说“广场”更准确，因为镇内还有数个小广场。",
         "photo": "在喷泉旁把教堂双塔收入画面，从前庭侧面回拍花园与店面。",
         "caption": "广场旁的教堂",
-        "photoQ": "从哪里能拍喷泉与卡门教堂双塔？"
+        "photoQ": "从哪里能拍喷泉与卡门教堂双塔？",
+        "address": "瓜塔佩镇中心，卡门圣母堂前"
       }
     },
     "profile": "square",
@@ -287,7 +302,7 @@
   "parque-y-escultura-la-fenix-de-america": {
     "name": "Parque y escultura La Fénix de América",
     "town": "El Peñol",
-    "map": "Parque y escultura La Fénix de América, El Peñol, Antioquia, Colombia",
+    "map": "Parque y escultura La Fénix de América, Entrada al casco urbano de El Peñol, El Peñol, Antioquia, Colombia",
     "image": "/oriente/parque-y-escultura-la-fenix-de-america.webp",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/parque-y-escultura-la-fenix-de-america/",
     "credit": "Oriente Antioqueño",
@@ -305,7 +320,8 @@
         "extraA": "La distancia permite incluir las alas completas y distinguir el cuerpo de la columna.",
         "photo": "Desde la acera lateral separa las alas del fondo. Frente a la base, incluye el pedestal para mostrar la escala.",
         "caption": "Alas de la escultura",
-        "photoQ": "¿De qué lado se distinguen mejor las alas del Fénix?"
+        "photoQ": "¿De qué lado se distinguen mejor las alas del Fénix?",
+        "address": "Entrada al casco urbano de El Peñol"
       },
       "en": {
         "name": "Phoenix of the Americas",
@@ -320,7 +336,8 @@
         "extraA": "Distance separates the body from its support and makes the full sweep of the wings visible.",
         "photo": "Separate the wings from the background from the side pavement. Facing the base, include the plinth to show scale.",
         "caption": "The sculpture’s wings",
-        "photoQ": "Which side gives the clearest view of the phoenix’s wings?"
+        "photoQ": "Which side gives the clearest view of the phoenix’s wings?",
+        "address": "Approach to El Peñol town centre"
       },
       "zh": {
         "name": "美洲凤凰纪念像",
@@ -335,7 +352,8 @@
         "extraA": "退远后才容易将人物与高柱区分，并把双翼的弧线完整收入视野。",
         "photo": "在人行道侧边拍双翼轮廓，在基座正面把台座收入镜头，表现尺度。",
         "caption": "雕塑双翼",
-        "photoQ": "从哪一侧能看清凤凰的双翼？"
+        "photoQ": "从哪一侧能看清凤凰的双翼？",
+        "address": "埃尔佩尼奥尔镇区入口"
       }
     },
     "profile": "square",
@@ -362,7 +380,8 @@
         "extraA": "Consulta con la Fundación; las citas para investigadores tienen una organización distinta de la visita general.",
         "photo": "En la entrada del centro registra la sede. Para fotografiar una imagen histórica o una pieza dentro de la sala pide permiso primero.",
         "caption": "Sala de exposiciones",
-        "photoQ": "¿Puedo fotografiar las imágenes del antiguo Peñol en el museo?"
+        "photoQ": "¿Puedo fotografiar las imágenes del antiguo Peñol en el museo?",
+        "address": "Transversal 4 No. 17–40, Centro de Desarrollo Comunitario, El Peñol"
       },
       "en": {
         "name": "El Peñol History Museum",
@@ -377,7 +396,8 @@
         "extraA": "Contact the foundation directly. Research appointments are organised separately from a general visit.",
         "photo": "Photograph the community centre entrance to identify the museum. Ask before photographing an archival picture or an exhibit indoors.",
         "caption": "Museum exhibition room",
-        "photoQ": "Can I photograph the museum’s archival images of old El Peñol?"
+        "photoQ": "Can I photograph the museum’s archival images of old El Peñol?",
+        "address": "Transversal 4 No. 17–40, Community Development Centre, El Peñol"
       },
       "zh": {
         "name": "埃尔佩尼奥尔历史博物馆",
@@ -392,16 +412,18 @@
         "extraA": "可直接与基金会联系，研究预约与普通参观由馆方分开安排。",
         "photo": "在社区中心入口拍下馆舍位置，进展厅拍档案照片或文物前先取得许可。",
         "caption": "博物馆展室",
-        "photoQ": "能在馆内翻拍旧镇的档案照片吗？"
+        "photoQ": "能在馆内翻拍旧镇的档案照片吗？",
+        "address": "埃尔佩尼奥尔社区发展中心，Transversal 4 No. 17–40"
       }
     },
     "profile": "museum",
-    "minutes": "45–60"
+    "minutes": "45–60",
+    "managementSource": "https://www.museohistoricoelpenol.com/el-museo/"
   },
   "casa-museo-viejo-penol": {
     "name": "Casa Museo Viejo Peñol",
     "town": "El Peñol",
-    "map": "Casa Museo Viejo Peñol, El Peñol, Antioquia, Colombia",
+    "map": "Casa Museo Viejo Peñol, Desvío del kilómetro 3 de la vía El Peñol–Guatapé, vereda El Morro, El Peñol, Antioquia, Colombia",
     "image": "/oriente/casa-museo-viejo-penol.webp",
     "source": "https://www.museohistoricoelpenol.com/no-somos-casa-museo-viejo-penol/",
     "credit": "Oriente Antioqueño",
@@ -419,7 +441,8 @@
         "extraA": "Una conserva un inmueble antiguo; la otra reconstruye el conjunto de una plaza desaparecida.",
         "photo": "Desde el camino autorizado encuadra el caserón y su entorno rural; cerca del umbral busca las proporciones de la casa antigua.",
         "caption": "Tejado y patio de la casona",
-        "photoQ": "¿Dónde se puede encuadrar la casa de El Morro con su entorno rural?"
+        "photoQ": "¿Dónde se puede encuadrar la casa de El Morro con su entorno rural?",
+        "address": "Desvío del kilómetro 3 de la vía El Peñol–Guatapé, vereda El Morro"
       },
       "en": {
         "name": "Old El Peñol House Museum",
@@ -434,7 +457,8 @@
         "extraA": "One preserves a surviving building. The other recreates the setting of a vanished square.",
         "photo": "From the permitted approach frame the house and rural setting. Near the threshold pick out the proportions of the old dwelling.",
         "caption": "Roof and courtyard of the old house",
-        "photoQ": "Where can I frame the El Morro house within its rural setting?"
+        "photoQ": "Where can I frame the El Morro house within its rural setting?",
+        "address": "Turnoff at kilometre 3 of the El Peñol–Guatapé road, El Morro hamlet"
       },
       "zh": {
         "name": "埃尔佩尼奥尔老宅博物馆",
@@ -449,7 +473,8 @@
         "extraA": "一个保留真实住宅，另一个重建整座广场的空间关系，两处补充了不同证据。",
         "photo": "从允许通行的乡道拍老宅与周边地貌，靠近门口再拍老屋的门窗比例。",
         "caption": "老宅屋顶与庭院",
-        "photoQ": "从哪里拍老屋与埃尔莫罗的乡村环境？"
+        "photoQ": "从哪里拍老屋与埃尔莫罗的乡村环境？",
+        "address": "埃尔佩尼奥尔至瓜塔佩公路第 3 公里岔口，埃尔莫罗村"
       }
     },
     "profile": "house",
@@ -476,7 +501,8 @@
         "extraA": "La línea visible varía con el nivel del embalse; no es una medida fiable de profundidad.",
         "photo": "Desde el mirador de la réplica encuadra la cruz con la orilla. En una salida autorizada, desde tu asiento acércala con el zoom.",
         "caption": "Cruz sobre el agua",
-        "photoQ": "¿Cómo encuadrar la cruz sin alquilar una lancha?"
+        "photoQ": "¿Cómo encuadrar la cruz sin alquilar una lancha?",
+        "address": "Embalse Peñol–Guatapé; vista desde el mirador de la Réplica"
       },
       "en": {
         "name": "Old Town Cross",
@@ -491,7 +517,8 @@
         "extraA": "The visible waterline varies with reservoir level and is not a reliable indication of depth.",
         "photo": "Frame cross and shore from the replica village lookout. On an authorised boat trip use the zoom from your seat.",
         "caption": "Cross above the water",
-        "photoQ": "Where can I photograph the cross without hiring a boat?"
+        "photoQ": "Where can I photograph the cross without hiring a boat?",
+        "address": "Peñol–Guatapé Reservoir; view from the Old Peñol Replica lookout"
       },
       "zh": {
         "name": "旧镇水上十字架",
@@ -506,7 +533,8 @@
         "extraA": "水位会变，支座露出的高度也会变，不能用它判断可下水深度。",
         "photo": "在复原村观景点拍十字架与岸线；若乘合规游船，留在座位上拉近拍摄。",
         "caption": "水上十字架",
-        "photoQ": "不租船从哪里也能拍到旧镇十字架？"
+        "photoQ": "不租船从哪里也能拍到旧镇十字架？",
+        "address": "佩尼奥尔—瓜塔佩水库，可从旧镇复建区观景台看十字架"
       }
     },
     "profile": "cross",
@@ -515,7 +543,7 @@
   "replica-del-viejo-penol": {
     "name": "Réplica del Viejo Peñol",
     "town": "El Peñol",
-    "map": "Réplica del Viejo Peñol, El Peñol, Antioquia, Colombia",
+    "map": "Réplica del Viejo Peñol, Entrada a la plaza de la Réplica, El Peñol, El Peñol, Antioquia, Colombia",
     "image": "/oriente/replica-del-viejo-penol.webp",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/replica-del-viejo-penol/",
     "credit": "Cristian Carrero Mora",
@@ -533,7 +561,8 @@
         "extraA": "Funcionan en edificios recreados; su emplazamiento actual pertenece al parque de memoria.",
         "photo": "Desde la plaza encuadra iglesia y balcones; desde el mirador gira hacia el agua y busca la cruz del pueblo original.",
         "caption": "Iglesia y balcones de la réplica",
-        "photoQ": "¿Dónde se ve la relación entre la réplica y el pueblo sumergido?"
+        "photoQ": "¿Dónde se ve la relación entre la réplica y el pueblo sumergido?",
+        "address": "Entrada a la plaza de la Réplica, El Peñol"
       },
       "en": {
         "name": "Old El Peñol Replica Village",
@@ -548,7 +577,8 @@
         "extraA": "They operate in recreated buildings on the grounds of the present memorial park.",
         "photo": "Frame church and balconies from the square. Turn towards the water from the overlook to find the cross of the original town.",
         "caption": "Replica church and balconies",
-        "photoQ": "Where can I see how the replica relates to the submerged town?"
+        "photoQ": "Where can I see how the replica relates to the submerged town?",
+        "address": "Replica square entrance, El Peñol"
       },
       "zh": {
         "name": "埃尔佩尼奥尔复制老镇",
@@ -563,7 +593,8 @@
         "extraA": "商铺位于经过重建的建筑中，眼前的园区是纪念空间。",
         "photo": "从广场拍教堂与阳台，再到观景台面朝水库寻找原镇十字架。",
         "caption": "复原村的教堂与阳台",
-        "photoQ": "在哪个位置能看出复原村和被淹旧镇的关系？"
+        "photoQ": "在哪个位置能看出复原村和被淹旧镇的关系？",
+        "address": "埃尔佩尼奥尔旧镇复建区广场入口"
       }
     },
     "profile": "park",
@@ -572,7 +603,7 @@
   "piedra-de-el-marial": {
     "name": "Piedra de El Marial",
     "town": "El Peñol",
-    "map": "Piedra de El Marial, El Peñol, Antioquia, Colombia",
+    "map": "Piedra de El Marial, Vereda El Marial, vía rural hacia San Vicente Ferrer, El Peñol, Antioquia, Colombia",
     "image": "/oriente/piedra-de-el-marial.webp",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/piedra-de-el-marial/",
     "credit": "El Peñol Antioquia",
@@ -590,7 +621,8 @@
         "extraA": "Una de las dos masas sobresale sobre la otra; el abrigo natural es parte esencial del lugar de culto.",
         "photo": "Desde el acceso muestra las rocas superpuestas; cerca del santuario mira el contacto entre la cornisa y el recinto de oración.",
         "caption": "Afloramiento de roca",
-        "photoQ": "¿Cómo encuadrar el santuario bajo la roca?"
+        "photoQ": "¿Cómo encuadrar el santuario bajo la roca?",
+        "address": "Vereda El Marial, vía rural hacia San Vicente Ferrer"
       },
       "en": {
         "name": "El Marial Rock Sanctuary",
@@ -605,7 +637,8 @@
         "extraA": "One rock mass projects over the other. The natural shelter is integral to the place of worship.",
         "photo": "From the approach show the stacked rocks. Near the shrine frame the overhang above the prayer area.",
         "caption": "Rock outcrop",
-        "photoQ": "Where can I frame the shrine beneath the overhang?"
+        "photoQ": "Where can I frame the shrine beneath the overhang?",
+        "address": "El Marial hamlet, rural road toward San Vicente Ferrer"
       },
       "zh": {
         "name": "马里亚尔双岩圣所",
@@ -620,7 +653,8 @@
         "extraA": "顶棚来自一块岩体向另一块上方的突出部分，天然遮蔽本身就是圣所的特色。",
         "photo": "从入口拍叠置的巨石，到圣龛附近拍岩檐与祈祷区的关系。",
         "caption": "露出地面的岩体",
-        "photoQ": "从哪里能拍到岩檐下的圣龛？"
+        "photoQ": "从哪里能拍到岩檐下的圣龛？",
+        "address": "埃尔马里亚尔村，通往圣比森特费雷尔的乡道"
       }
     },
     "profile": "shrine",
@@ -629,7 +663,7 @@
   "parroquia-nuestra-senora-de-chiquinquira": {
     "name": "Parroquia Nuestra Señora de Chiquinquirá",
     "town": "El Peñol",
-    "map": "Parroquia Nuestra Señora de Chiquinquirá, El Peñol, Antioquia, Colombia",
+    "map": "Parroquia Nuestra Señora de Chiquinquirá, Templo Roca, casco urbano de El Peñol, cerca de Plaza El Tomatero, El Peñol, Antioquia, Colombia",
     "image": "/oriente/parroquia-nuestra-senora-de-chiquinquira.webp",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/parroquia-nuestra-senora-de-chiquinquira/",
     "credit": "Tv Peñol",
@@ -647,7 +681,8 @@
         "extraA": "El altar de la Virgen del Rosario de Chiquinquirá conserva la imagen pintada por Claver Ramírez.",
         "photo": "Desde la acera opuesta muestra la silueta del Templo Roca. Desde el atrio registra la textura, sin fotografiar a los fieles de cerca.",
         "caption": "Templo Roca y ladera",
-        "photoQ": "¿Desde dónde se aprecia la forma de roca del templo?"
+        "photoQ": "¿Desde dónde se aprecia la forma de roca del templo?",
+        "address": "Templo Roca, casco urbano de El Peñol, cerca de Plaza El Tomatero"
       },
       "en": {
         "name": "Chiquinquirá Rock Church",
@@ -662,7 +697,8 @@
         "extraA": "The altar of Our Lady of the Rosary of Chiquinquirá holds Claver Ramírez's painted image.",
         "photo": "From across the street record the rock-shaped outline. From the forecourt pick out the texture without photographing worshippers close up.",
         "caption": "Rock-shaped church and hillside",
-        "photoQ": "Where is the rock-shaped outline of the church most visible?"
+        "photoQ": "Where is the rock-shaped outline of the church most visible?",
+        "address": "Templo Roca, central El Peñol, near Plaza El Tomatero"
       },
       "zh": {
         "name": "奇琴基拉圣母岩石教堂",
@@ -677,7 +713,8 @@
         "extraA": "奇琴基拉玫瑰圣母祭坛上有拉米雷斯所绘的圣母像。",
         "photo": "隔街拍岩石状教堂轮廓，再从前庭拍外墙肌理，避开礼拜者近景。",
         "caption": "岩石教堂与山坡",
-        "photoQ": "从哪里能拍清这座岩石教堂的轮廓？"
+        "photoQ": "从哪里能拍清这座岩石教堂的轮廓？",
+        "address": "埃尔佩尼奥尔镇区岩石教堂，靠近埃尔托马特罗广场"
       }
     },
     "profile": "church",
@@ -686,7 +723,7 @@
   "plaza-el-tomatero": {
     "name": "Plaza El Tomatero",
     "town": "El Peñol",
-    "map": "Plaza El Tomatero, El Peñol, Antioquia, Colombia",
+    "map": "Plaza El Tomatero, Casco urbano de El Peñol, sector comercial próximo al Templo Roca, El Peñol, Antioquia, Colombia",
     "image": "/oriente/plaza-el-tomatero.webp",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/plaza-el-tomatero/",
     "credit": "EPM",
@@ -704,7 +741,8 @@
         "extraA": "La plaza interpreta el trabajo campesino dentro del pueblo; las fincas productoras se encuentran fuera del recinto.",
         "photo": "Desde el borde comercial enmarca la figura del tomatero; acércate por el camino peatonal para aislar sus utensilios de trabajo.",
         "caption": "Vista del conjunto de la plaza",
-        "photoQ": "¿Cómo distinguir las herramientas de la figura del tomatero?"
+        "photoQ": "¿Cómo distinguir las herramientas de la figura del tomatero?",
+        "address": "Casco urbano de El Peñol, sector comercial próximo al Templo Roca"
       },
       "en": {
         "name": "Tomato Grower's Square",
@@ -719,7 +757,8 @@
         "extraA": "The plaza interprets rural work inside the town; farms are separate destinations.",
         "photo": "Frame the tomato grower from the trading side of the square. Move along the walkway to isolate the tools of the trade.",
         "caption": "View across the plaza",
-        "photoQ": "Where can I see the tomato grower’s tools up close?"
+        "photoQ": "Where can I see the tomato grower’s tools up close?",
+        "address": "El Peñol town centre, shopping area near Templo Roca"
       },
       "zh": {
         "name": "番茄农广场",
@@ -734,7 +773,8 @@
         "extraA": "广场在镇区，以雕像和交易空间表现农村劳动，生产农田位于其他地点。",
         "photo": "从商铺一侧拍番茄种植者雕像，再沿步道靠近，拍人物手边的劳动工具。",
         "caption": "广场全景",
-        "photoQ": "怎样拍清番茄种植者雕像的劳动工具？"
+        "photoQ": "怎样拍清番茄种植者雕像的劳动工具？",
+        "address": "埃尔佩尼奥尔镇中心，岩石教堂附近商业区"
       }
     },
     "profile": "square",
@@ -743,7 +783,7 @@
   "puente-peatonal-el-jardin": {
     "name": "Puente peatonal El Jardín",
     "town": "San Rafael",
-    "map": "Puente peatonal El Jardín, San Rafael, Antioquia, Colombia",
+    "map": "Puente peatonal El Jardín, Paso peatonal hacia el barrio El Jardín, San Rafael, San Rafael, Antioquia, Colombia",
     "image": "/oriente/puente-peatonal-el-jardin.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/puente-peatonal-el-jardin/",
     "credit": "Robin David Bedoya",
@@ -761,7 +801,8 @@
         "extraA": "La perspectiva del tramo fluvial se obtiene desde la plataforma peatonal; no es necesario bajar a la orilla.",
         "photo": "Desde cada estribo encuadra el tablero sobre el río. En el extremo de El Jardín, gira para incluir el pueblo detrás del puente.",
         "caption": "Tablero del puente peatonal",
-        "photoQ": "¿Qué extremo del puente permite mirar hacia el centro?"
+        "photoQ": "¿Qué extremo del puente permite mirar hacia el centro?",
+        "address": "Paso peatonal hacia el barrio El Jardín, San Rafael"
       },
       "en": {
         "name": "El Jardín Footbridge",
@@ -776,7 +817,8 @@
         "extraA": "The pedestrian deck itself provides the view of the river reach; going down to the bank is unnecessary.",
         "photo": "Frame the deck above the river from either end. Turn on the El Jardín side to include the town behind the crossing.",
         "caption": "Footbridge deck",
-        "photoQ": "Which end of the bridge gives a view back towards the town centre?"
+        "photoQ": "Which end of the bridge gives a view back towards the town centre?",
+        "address": "Pedestrian crossing toward El Jardín neighbourhood, San Rafael"
       },
       "zh": {
         "name": "花园区人行桥",
@@ -791,7 +833,8 @@
         "extraA": "桥面已经提供足够的高度与视角，观察这段河流无需下到水边。",
         "photo": "从两侧桥头拍桥面与河流，到花园区一端转身，把对岸镇区收入背景。",
         "caption": "人行桥桥面",
-        "photoQ": "从哪一侧桥头能回拍镇区？"
+        "photoQ": "从哪一侧桥头能回拍镇区？",
+        "address": "圣拉斐尔通往埃尔哈尔丁街区的人行桥"
       }
     },
     "profile": "bridge",
@@ -800,7 +843,7 @@
   "parque-lineal-san-rafael": {
     "name": "Parque lineal San Rafael",
     "town": "San Rafael",
-    "map": "Parque lineal San Rafael, San Rafael, Antioquia, Colombia",
+    "map": "Parque lineal San Rafael, Acceso por la carretera desde Guatapé, junto al río, San Rafael, San Rafael, Antioquia, Colombia",
     "image": "/oriente/parque-lineal-san-rafael.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/parque-lineal-san-rafael/",
     "credit": "Jackes Di Saint",
@@ -818,7 +861,8 @@
         "extraA": "Búscala como elemento del parque lineal y usa el acceso peatonal del parque.",
         "photo": "Desde la senda de piedra encuadra los árboles junto al agua; cerca del puente menor toma una vista longitudinal de la ribera.",
         "caption": "Sendero entre árboles",
-        "photoQ": "¿Dónde se pueden incluir los árboles y el río en una foto?"
+        "photoQ": "¿Dónde se pueden incluir los árboles y el río en una foto?",
+        "address": "Acceso por la carretera desde Guatapé, junto al río, San Rafael"
       },
       "en": {
         "name": "San Rafael Riverside Park",
@@ -833,7 +877,8 @@
         "extraA": "Look for it as a feature of the linear park and use the park's pedestrian entrance.",
         "photo": "From the stone path frame trees beside the water. Near the small bridge take a view looking along the riverbank.",
         "caption": "Path through the trees",
-        "photoQ": "Where can I frame the riverside trees and the water together?"
+        "photoQ": "Where can I frame the riverside trees and the water together?",
+        "address": "Entrance on the road from Guatapé, beside the river in San Rafael"
       },
       "zh": {
         "name": "圣拉斐尔河滨带状公园",
@@ -848,7 +893,8 @@
         "extraA": "应从公园人行入口进入寻找，它是带状公园的景观元素。",
         "photo": "在石径上拍临水树木，到小桥附近顺着岸线拍河畔的纵深。",
         "caption": "林间步道",
-        "photoQ": "在哪里可以把滨河树木和河流拍在一起？"
+        "photoQ": "在哪里可以把滨河树木和河流拍在一起？",
+        "address": "圣拉斐尔，从瓜塔佩方向公路进入的沿河步道口"
       }
     },
     "profile": "bank",
@@ -857,7 +903,7 @@
   "parque-principal-de-san-rafael": {
     "name": "Parque principal de San Rafael",
     "town": "San Rafael",
-    "map": "Parque principal de San Rafael, San Rafael, Antioquia, Colombia",
+    "map": "Parque principal de San Rafael, Centro de San Rafael, frente a la parroquia de San Rafael Arcángel, San Rafael, Antioquia, Colombia",
     "image": "/oriente/parque-principal-de-san-rafael.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/parque-principal-de-san-rafael/",
     "credit": "Innativa San Rafael",
@@ -875,7 +921,8 @@
         "extraA": "Empieza en el quiosco y termina en el costado del templo para pasar directamente al atrio.",
         "photo": "Desde el quiosco incluye la torre del templo. Junto al busto cambia a un encuadre corto de la placa conmemorativa.",
         "caption": "Fuente y casas del parque",
-        "photoQ": "¿Desde dónde fotografío el campanario sin salir del parque?"
+        "photoQ": "¿Desde dónde fotografío el campanario sin salir del parque?",
+        "address": "Centro de San Rafael, frente a la parroquia de San Rafael Arcángel"
       },
       "en": {
         "name": "San Rafael Main Square",
@@ -890,7 +937,8 @@
         "extraA": "Start at the bandstand and finish at the church side, ready to enter the forecourt.",
         "photo": "Include the church tower from the bandstand. At the bust, switch to a close view of the commemorative plaque.",
         "caption": "Fountain and buildings by the square",
-        "photoQ": "Where can I photograph the bell tower from inside the park?"
+        "photoQ": "Where can I photograph the bell tower from inside the park?",
+        "address": "Central San Rafael, opposite St Raphael the Archangel Church"
       },
       "zh": {
         "name": "圣拉斐尔主广场",
@@ -905,7 +953,8 @@
         "extraA": "从乐亭开始，把教堂一侧作为广场游览的终点，随后即可直接进入前庭。",
         "photo": "从乐亭拍教堂钟塔，在胸像旁换近景拍纪念铭牌。",
         "caption": "镇广场喷泉与建筑",
-        "photoQ": "在公园的哪个位置可以拍到钟塔？"
+        "photoQ": "在公园的哪个位置可以拍到钟塔？",
+        "address": "圣拉斐尔镇中心，圣拉斐尔总领天使堂前"
       }
     },
     "profile": "square",
@@ -914,7 +963,7 @@
   "parroquia-san-rafael-arcangel": {
     "name": "Parroquia San Rafael Arcángel",
     "town": "San Rafael",
-    "map": "Parroquia San Rafael Arcángel, San Rafael, Antioquia, Colombia",
+    "map": "Parroquia San Rafael Arcángel, Atrio del templo frente al parque principal de San Rafael, San Rafael, Antioquia, Colombia",
     "image": "/oriente/parroquia-san-rafael-arcangel.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/parroquia-san-rafael-arcangel/",
     "credit": "Juan Carlos Morales",
@@ -932,7 +981,8 @@
         "extraA": "Busca los altares del arcángel Rafael y de la Virgen del Carmen, respetando las áreas reservadas al culto.",
         "photo": "Desde el parque incluye el campanario sobre el atrio; desde la puerta busca el eje del altar únicamente si se permite la fotografía.",
         "caption": "Fachada del templo",
-        "photoQ": "¿Cómo ver el interior sin interrumpir el culto a San Rafael?"
+        "photoQ": "¿Cómo ver el interior sin interrumpir el culto a San Rafael?",
+        "address": "Atrio del templo frente al parque principal de San Rafael"
       },
       "en": {
         "name": "Church of Saint Raphael the Archangel",
@@ -947,7 +997,8 @@
         "extraA": "Look for the altars of the Archangel Raphael and Our Lady of Carmen, respecting areas reserved for worship.",
         "photo": "From the park include the bell tower over the forecourt. From the doorway frame the altar axis only if photography is allowed.",
         "caption": "Church facade",
-        "photoQ": "How can I view the interior without interrupting worship at San Rafael?"
+        "photoQ": "How can I view the interior without interrupting worship at San Rafael?",
+        "address": "Church forecourt facing San Rafael Main Square"
       },
       "zh": {
         "name": "圣拉斐尔总领天使堂",
@@ -962,7 +1013,8 @@
         "extraA": "可找拉斐尔总领天使和卡门圣母祭坛，注意为礼拜保留的空间。",
         "photo": "从公园拍前庭与钟楼，在门口获准后再取景拍祭坛轴线。",
         "caption": "教堂立面",
-        "photoQ": "怎样在不打扰礼拜的情况下拍教堂内部？"
+        "photoQ": "怎样在不打扰礼拜的情况下拍教堂内部？",
+        "address": "圣拉斐尔主广场对面的教堂前庭"
       }
     },
     "profile": "church",
@@ -989,7 +1041,8 @@
         "extraA": "La construcción se sitúa en 1987; el inicio operativo corresponde al año siguiente.",
         "photo": "Desde una orilla autorizada incluye tierra y agua para mostrar la escala. Sin salir del sendero, cambia el ángulo para enmarcar una ensenada.",
         "caption": "Agua y laderas del embalse",
-        "photoQ": "¿Desde qué parte de la ribera puedo fotografiar el embalse?"
+        "photoQ": "¿Desde qué parte de la ribera puedo fotografiar el embalse?",
+        "address": "Embalse Playas, acceso a la ribera desde San Rafael"
       },
       "en": {
         "name": "Playas Reservoir",
@@ -1004,7 +1057,8 @@
         "extraA": "Construction dates to 1987; the reservoir entered operation the following year.",
         "photo": "Include land and water from an authorised bank to show scale. From the path change the angle to frame an inlet.",
         "caption": "Reservoir water and hillsides",
-        "photoQ": "Where on the shore can I photograph the reservoir?"
+        "photoQ": "Where on the shore can I photograph the reservoir?",
+        "address": "Playas Reservoir, shoreline approach from San Rafael"
       },
       "zh": {
         "name": "普拉亚斯水库",
@@ -1019,7 +1073,8 @@
         "extraA": "1987年建成，次年投入运行。",
         "photo": "在允许进入的岸边拍水面与陆地来交代尺度，沿开放小径变换角度拍水湾。",
         "caption": "水库与两岸山坡",
-        "photoQ": "从哪种岸段可以取景拍摄水库？"
+        "photoQ": "从哪种岸段可以取景拍摄水库？",
+        "address": "普拉亚斯水库，从圣拉斐尔前往开放的岸边入口"
       }
     },
     "profile": "lake",
@@ -1028,7 +1083,7 @@
   "parque-de-la-madre-o-de-la-raza": {
     "name": "Parque de la Madre o de la Raza",
     "town": "San Rafael",
-    "map": "Parque de la Madre o de la Raza, San Rafael, Antioquia, Colombia",
+    "map": "Parque de la Madre o de la Raza, Carrera 21 con calle 19, frente a la Casa de la Cultura, San Rafael, San Rafael, Antioquia, Colombia",
     "image": "/oriente/parque-de-la-madre-o-de-la-raza.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/parque-de-la-madre-o-de-la-raza/",
     "credit": "Alcaldía de San Rafael",
@@ -1046,7 +1101,8 @@
         "extraA": "La plaza sirve de antesala, pero cultura y hospital tienen entradas y reglas independientes.",
         "photo": "Desde la esquina de Carrera 21 muestra la relación del parque con el centro cultural. Acércate desde el paseo sin incluir el acceso de pacientes.",
         "caption": "Plaza y edificios vecinos",
-        "photoQ": "¿Cómo fotografiar el parque respetando el acceso al hospital?"
+        "photoQ": "¿Cómo fotografiar el parque respetando el acceso al hospital?",
+        "address": "Carrera 21 con calle 19, frente a la Casa de la Cultura, San Rafael"
       },
       "en": {
         "name": "Mother's Park",
@@ -1061,7 +1117,8 @@
         "extraA": "They share a forecourt, but each has its own entrance and access rules.",
         "photo": "From the Carrera 21 corner show the park beside the cultural centre. Move closer along the walkway while keeping the hospital entrance out of frame.",
         "caption": "Square and adjoining buildings",
-        "photoQ": "How can I photograph the park while respecting the hospital entrance?"
+        "photoQ": "How can I photograph the park while respecting the hospital entrance?",
+        "address": "Carrera 21 at Calle 19, opposite the Casa de la Cultura, San Rafael"
       },
       "zh": {
         "name": "圣拉斐尔母亲公园",
@@ -1076,7 +1133,8 @@
         "extraA": "两栋楼共享前方的开放空间，文化之家和医院的入口及使用规则各自独立。",
         "photo": "从21大道街角拍公园与文化中心，再沿人行道靠近，避开医院接诊出入口。",
         "caption": "广场与相邻建筑",
-        "photoQ": "怎样在拍公园时避开医院患者？"
+        "photoQ": "怎样在拍公园时避开医院患者？",
+        "address": "圣拉斐尔 Carrera 21 与 Calle 19 交叉口，文化之家对面"
       }
     },
     "profile": "square",
@@ -1085,7 +1143,7 @@
   "casa-museo-el-totumito": {
     "name": "Casa Museo El Totumito",
     "town": "San Rafael",
-    "map": "Casa Museo El Totumito, San Rafael, Antioquia, Colombia",
+    "map": "Casa Museo El Totumito, Casco urbano de San Rafael, entrada de la Casa Museo El Totumito, San Rafael, Antioquia, Colombia",
     "image": "/oriente/casa-museo-el-totumito.webp",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/casa-museo-el-totumito/",
     "credit": "Casa Museo El Totumito",
@@ -1103,7 +1161,8 @@
         "extraA": "Además de exposiciones, la casa sirve para actividades de danza, teatro y otras expresiones locales.",
         "photo": "Desde la acera encuadra el árbol de totumo con la casa. Junto a la entrada busca la forma de su tronco sin bloquear el paso.",
         "caption": "Árbol frente a la casa museo",
-        "photoQ": "¿Dónde se ve el árbol que da nombre a El Totumito?"
+        "photoQ": "¿Dónde se ve el árbol que da nombre a El Totumito?",
+        "address": "Casco urbano de San Rafael, entrada de la Casa Museo El Totumito"
       },
       "en": {
         "name": "El Totumito House Museum",
@@ -1118,7 +1177,8 @@
         "extraA": "The house also accommodates dance, theatre and other forms of local cultural expression.",
         "photo": "Frame the calabash tree and the house from the pavement. From the entrance look for a detail of the trunk while keeping the doorway clear.",
         "caption": "Tree outside the museum house",
-        "photoQ": "Where can I see the tree that gives El Totumito its name?"
+        "photoQ": "Where can I see the tree that gives El Totumito its name?",
+        "address": "Central San Rafael, El Totumito house museum entrance"
       },
       "zh": {
         "name": "小葫芦树宅邸博物馆",
@@ -1133,7 +1193,8 @@
         "extraA": "馆舍也举办舞蹈、戏剧等地方文化活动。",
         "photo": "从人行道拍葫芦树与老宅，在门边近拍树干纹理，留下通行空间。",
         "caption": "博物馆老宅前的树木",
-        "photoQ": "从哪里看得清给老宅起名的葫芦树？"
+        "photoQ": "从哪里看得清给老宅起名的葫芦树？",
+        "address": "圣拉斐尔镇区，埃尔托图米托故居博物馆入口"
       }
     },
     "profile": "museum",
@@ -1142,7 +1203,7 @@
   "museo-de-los-cristos-y-las-cruces": {
     "name": "Museo de los Cristos y las Cruces",
     "town": "Marinilla",
-    "map": "Museo de los Cristos y las Cruces, Marinilla, Antioquia, Colombia",
+    "map": "Museo de los Cristos y las Cruces, Casa de la Cultura, carrera 29 #30-20, Marinilla, Marinilla, Antioquia, Colombia",
     "image": "/oriente/museo-de-los-cristos-y-las-cruces.webp",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/museo-de-los-cristos-y-las-cruces/",
     "credit": "Jorge Bela",
@@ -1160,7 +1221,8 @@
         "extraA": "Lee primero el material y después el lugar de procedencia de dos piezas con la misma composición.",
         "photo": "En la entrada encuadra la Casa de la Cultura. Si la sala lo permite, fotografía de frente dos crucifijos de materiales distintos sin flash.",
         "caption": "Vitrinas con crucifijos",
-        "photoQ": "¿Está permitido fotografiar los crucifijos de las vitrinas?"
+        "photoQ": "¿Está permitido fotografiar los crucifijos de las vitrinas?",
+        "address": "Casa de la Cultura, carrera 29 #30-20, Marinilla"
       },
       "en": {
         "name": "Museum of Christs and Crosses",
@@ -1175,7 +1237,8 @@
         "extraA": "Read the material first, then the place of origin, on two pieces with a similar composition.",
         "photo": "Frame the cultural centre at its entrance. If permitted, photograph two crucifixes in different materials head-on without flash.",
         "caption": "Display cases of crucifixes",
-        "photoQ": "May I photograph the crucifixes in the display cases?"
+        "photoQ": "May I photograph the crucifixes in the display cases?",
+        "address": "Casa de la Cultura, Carrera 29 #30-20, Marinilla"
       },
       "zh": {
         "name": "基督像与十字架博物馆",
@@ -1190,7 +1253,8 @@
         "extraA": "选两件构图相近的作品，先比较材料，再看产地标签。",
         "photo": "在入口拍文化中心门面，获准后在展柜正面拍两件材质不同的苦像，关闭闪光灯。",
         "caption": "陈列十字苦像的展柜",
-        "photoQ": "能给展柜里的十字苦像拍照吗？"
+        "photoQ": "能给展柜里的十字苦像拍照吗？",
+        "address": "马里尼亚文化之家，Carrera 29 #30-20"
       }
     },
     "profile": "museum",
@@ -1199,7 +1263,7 @@
   "parroquia-nuestra-senora-de-la-asuncion": {
     "name": "Parroquia Nuestra Señora de la Asunción",
     "town": "Marinilla",
-    "map": "Parroquia Nuestra Señora de la Asunción, Marinilla, Antioquia, Colombia",
+    "map": "Parroquia Nuestra Señora de la Asunción, Atrio frente al parque principal de Marinilla, Marinilla, Antioquia, Colombia",
     "image": "/oriente/parroquia-nuestra-senora-de-la-asuncion.webp",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/parroquia-nuestra-senora-de-la-asuncion/",
     "credit": "Juan Carlos Cadavid Marulanda",
@@ -1217,7 +1281,8 @@
         "extraA": "El arquitecto Carlos Carré intervino tras detectarse grietas en la fachada.",
         "photo": "Desde la plaza centra la fachada; desde una entrada lateral autorizada enfoca la profundidad de las naves evitando los rostros.",
         "caption": "Iglesia junto al parque",
-        "photoQ": "¿Dónde comparar la fachada y la profundidad de las naves?"
+        "photoQ": "¿Dónde comparar la fachada y la profundidad de las naves?",
+        "address": "Atrio frente al parque principal de Marinilla"
       },
       "en": {
         "name": "Church of Our Lady of the Assumption",
@@ -1232,7 +1297,8 @@
         "extraA": "Architect Carlos Carré worked on the church after cracks appeared in its facade.",
         "photo": "Centre the facade from the square. From an open side entrance frame the depth of the naves while avoiding faces.",
         "caption": "Church beside the park",
-        "photoQ": "Where can I compare the facade with the depth of the church interior?"
+        "photoQ": "Where can I compare the facade with the depth of the church interior?",
+        "address": "Church forecourt opposite Marinilla Main Square"
       },
       "zh": {
         "name": "马里尼利亚圣母升天堂",
@@ -1247,7 +1313,8 @@
         "extraA": "旧立面出现裂缝后，建筑师卡洛斯·卡雷主持了改建。",
         "photo": "在广场中央拍立面对称关系，再从开放的侧门拍中殿纵深，避开人脸。",
         "caption": "公园旁的教堂",
-        "photoQ": "在哪里能比较教堂立面和中殿纵深？"
+        "photoQ": "在哪里能比较教堂立面和中殿纵深？",
+        "address": "马里尼亚主广场对面的教堂前庭"
       }
     },
     "profile": "church",
@@ -1256,7 +1323,7 @@
   "parque-principal-de-marinilla": {
     "name": "Parque principal de Marinilla",
     "town": "Marinilla",
-    "map": "Parque principal de Marinilla, Marinilla, Antioquia, Colombia",
+    "map": "Parque principal de Marinilla, Centro de Marinilla, frente a la parroquia de la Asunción, Marinilla, Antioquia, Colombia",
     "image": "/oriente/parque-principal-de-marinilla.webp",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/parque-principal-de-marinilla/",
     "credit": "Byga Mene",
@@ -1274,7 +1341,8 @@
         "extraA": "A José Joaquín de Hoyos, ejecutado en 1816.",
         "photo": "Desde la iglesia enmarca el parque y sus monumentos. Junto al relieve de Bolívar cambia de ángulo para que destaquen los contornos de bronce.",
         "caption": "Vista del parque en el centro urbano",
-        "photoQ": "¿Desde dónde observar el relieve en bronce de Bolívar?"
+        "photoQ": "¿Desde dónde observar el relieve en bronce de Bolívar?",
+        "address": "Centro de Marinilla, frente a la parroquia de la Asunción"
       },
       "en": {
         "name": "Marinilla Main Square",
@@ -1289,7 +1357,8 @@
         "extraA": "José Joaquín de Hoyos, executed in 1816.",
         "photo": "Frame park and monuments from the church. Beside the Bolívar relief change the angle to pick out the bronze contours.",
         "caption": "Park in the town centre",
-        "photoQ": "Where can I see the contours of the Bolívar bronze relief?"
+        "photoQ": "Where can I see the contours of the Bolívar bronze relief?",
+        "address": "Central Marinilla, opposite the Church of the Assumption"
       },
       "zh": {
         "name": "马里尼利亚主广场",
@@ -1304,7 +1373,8 @@
         "extraA": "何塞·华金·德奥约斯，他于1816年被处决。",
         "photo": "从教堂前拍公园与纪念物，在玻利瓦尔浮雕旁调整角度，突出青铜线条。",
         "caption": "镇中心的广场",
-        "photoQ": "从哪一侧看玻利瓦尔青铜浮雕的轮廓？"
+        "photoQ": "从哪一侧看玻利瓦尔青铜浮雕的轮廓？",
+        "address": "马里尼亚镇中心，圣母升天堂前"
       }
     },
     "profile": "square",
@@ -1313,7 +1383,7 @@
   "capilla-de-jesus-nazareno": {
     "name": "Capilla de Jesús Nazareno",
     "town": "Marinilla",
-    "map": "Capilla de Jesús Nazareno, Marinilla, Antioquia, Colombia",
+    "map": "Capilla de Jesús Nazareno, Centro histórico de Marinilla, puerta pública de la capilla, Marinilla, Antioquia, Colombia",
     "image": "/oriente/capilla-de-jesus-nazareno.webp",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/capilla-de-jesus-nazareno/",
     "credit": "Turismo Marinilla",
@@ -1331,7 +1401,8 @@
         "extraA": "Acoge el tradicional Festival Nacional de Música Religiosa en Semana Santa; consulta el programa de la edición correspondiente.",
         "photo": "En la puerta encuadra las filas de pilares con el retablo al fondo. Si se permite, desde una nave lateral registra una pintura sin flash.",
         "caption": "Exterior de la capilla",
-        "photoQ": "¿Dónde se aprecia la perspectiva de los pilares y el retablo?"
+        "photoQ": "¿Dónde se aprecia la perspectiva de los pilares y el retablo?",
+        "address": "Centro histórico de Marinilla, puerta pública de la capilla"
       },
       "en": {
         "name": "Jesús Nazareno Chapel",
@@ -1346,7 +1417,8 @@
         "extraA": "It hosts the traditional National Festival of Religious Music during Holy Week. Consult the programme for the year of your visit.",
         "photo": "Frame the rows of pillars and the altarpiece from the doorway. If permitted, photograph a mural from a side aisle without flash.",
         "caption": "Chapel exterior",
-        "photoQ": "Where can I see the line of pillars leading to the altarpiece?"
+        "photoQ": "Where can I see the line of pillars leading to the altarpiece?",
+        "address": "Marinilla historic centre, public entrance of the chapel"
       },
       "zh": {
         "name": "拿撒勒耶稣小堂",
@@ -1361,7 +1433,8 @@
         "extraA": "圣周期间这里举办传统的全国宗教音乐节，具体场次应查当年节目单。",
         "photo": "从门口拍两排木柱与尽头的祭坛屏，获准后到侧廊关闭闪光灯拍壁画。",
         "caption": "小堂外观",
-        "photoQ": "从哪里拍木柱通向祭坛屏的纵深？"
+        "photoQ": "从哪里拍木柱通向祭坛屏的纵深？",
+        "address": "马里尼亚历史镇区，从礼拜堂开放的入口进入"
       }
     },
     "profile": "church",
@@ -1370,7 +1443,7 @@
   "parque-lineal-quebrada-la-marinilla": {
     "name": "Parque Lineal Quebrada La Marinilla",
     "town": "Marinilla",
-    "map": "Parque Lineal Quebrada La Marinilla, Marinilla, Antioquia, Colombia",
+    "map": "Parque Lineal Quebrada La Marinilla, Andén de la quebrada junto a la Institución Educativa Simona Duque, Marinilla, Marinilla, Antioquia, Colombia",
     "image": "/oriente/parque-lineal-quebrada-la-marinilla.webp",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/parque-lineal-quebrada-la-marinilla/",
     "credit": "Oriente Antioqueño",
@@ -1388,7 +1461,8 @@
         "extraA": "Durante los alumbrados navideños la ribera se convierte en un paseo de luces; las fechas y horarios dependen del programa municipal.",
         "photo": "Desde el extremo de la escuela incluye la quebrada y la acera; cerca del centro cultural toma una vista de la curva del sendero sin ocupar la ciclorruta.",
         "caption": "Andén y ciclorruta",
-        "photoQ": "¿En qué extremo fotografiar la quebrada sin entrar a la ciclorruta?"
+        "photoQ": "¿En qué extremo fotografiar la quebrada sin entrar a la ciclorruta?",
+        "address": "Andén de la quebrada junto a la Institución Educativa Simona Duque, Marinilla"
       },
       "en": {
         "name": "La Marinilla Creek Walk",
@@ -1403,7 +1477,8 @@
         "extraA": "Christmas light displays turn the creek into an evening stroll. Dates and times depend on the municipal programme.",
         "photo": "Include creek and pavement from the school end. Near the cultural centre frame the bend in the path while keeping off the cycleway.",
         "caption": "Pavement and cycleway",
-        "photoQ": "Where can I photograph the creek without standing on the cycleway?"
+        "photoQ": "Where can I photograph the creek without standing on the cycleway?",
+        "address": "Streamside path by Simona Duque School, Marinilla"
       },
       "zh": {
         "name": "马里尼利亚溪畔步道",
@@ -1418,7 +1493,8 @@
         "extraA": "圣诞灯饰季会把河岸变成夜间观灯路线，日期和点灯时间以市政活动日历为准。",
         "photo": "在学校一端拍溪流与人行道，到文化中心附近沿步道弯曲处取景，避开自行车道。",
         "caption": "人行道与自行车道",
-        "photoQ": "在哪一端能拍到溪流又不占用自行车道？"
+        "photoQ": "在哪一端能拍到溪流又不占用自行车道？",
+        "address": "马里尼亚西莫娜·杜克学校旁的沿溪步道"
       }
     },
     "profile": "bank",
