@@ -1427,7 +1427,7 @@
   "anticuario-pasaje-del-recuerdo": {
     "name": "Anticuario Pasaje del Recuerdo",
     "town": "Guatapé",
-    "map": "Anticuario Pasaje del Recuerdo, Guatapé, Antioquia, Colombia",
+    "map": "Anticuario Pasaje del Recuerdo, Centro de Guatapé, entrada de puerta azul y escalera de ladrillo, Antioquia, Colombia",
     "image": "/oriente/anticuario-pasaje-del-recuerdo.webp",
     "source": "https://turismoguatape.com/imperdibles/#anticuario",
     "credit": "Turismo Guatapé",
@@ -1446,7 +1446,9 @@
         "extraA": "Pregunta por una pieza de uso cotidiano y pide que te expliquen para qué servía.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Encuadra la puerta azul desde un costado, con la escalera debajo.",
-        "caption": "Anticuario Pasaje del Recuerdo"
+        "caption": "Anticuario Pasaje del Recuerdo",
+        "observation": "Compara el objeto antiguo que elijas con el relieve de una fachada cercana. Uno conserva el utensilio y el otro muestra cómo una familia convirtió su oficio en parte visible de la calle. Si vas justo de tiempo, deja la compra de recuerdos para después de mirar la colección.",
+        "managementContext": "La Alcaldía de Guatapé incluye este espacio cultural en su guía del casco urbano."
       },
       "en": {
         "name": "Pasaje del Recuerdo Antiques",
@@ -1460,7 +1462,9 @@
         "extraA": "Ask about one everyday object and what it was used for.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the blue door from the side with the staircase below it.",
-        "caption": "Pasaje del Recuerdo Antiques"
+        "caption": "Pasaje del Recuerdo Antiques",
+        "observation": "Compare an old object you pick out with a relief on a nearby façade. One preserves the tool itself, while the other shows how a family made its trade visible on the street. On a short visit, see the collection before shopping for souvenirs.",
+        "managementContext": "Guatapé’s municipal tourism office lists this cultural venue in its town guide."
       },
       "zh": {
         "name": "回忆街古物馆",
@@ -1474,14 +1478,17 @@
         "extraA": "可以请馆方挑一件日常物件，讲讲它原本的用途。",
         "photoQ": "站在哪里拍照？",
         "photo": "从侧边斜拍蓝门，把下方砖阶带入画面。",
-        "caption": "回忆街古物馆"
+        "caption": "回忆街古物馆",
+        "observation": "把馆里挑中的老物件和附近墙裙上的浮雕对照着看。一个保留真实用具，一个把当地家庭的手艺留在街上。时间紧的话，先看藏品，再去买纪念品。",
+        "managementContext": "瓜塔佩市政府的旅游指南将这处文化空间列为镇内游览点。"
       }
-    }
+    },
+    "managementSource": "https://turismoguatape.com/imperdibles/#anticuario"
   },
   "mirador-san-jose": {
     "name": "Mirador San José",
     "town": "Guatapé",
-    "map": "Mirador San José, Guatapé, Antioquia, Colombia",
+    "map": "Mirador San José, Zona rural de Guatapé, Mirador San José, Antioquia, Colombia",
     "image": "/oriente/mirador-san-jose.webp",
     "source": "https://turismoguatape.com/imperdibles/#mirador-san-jose",
     "credit": "Turismo Guatapé",
@@ -1500,7 +1507,9 @@
         "extraA": "La guía turística de Guatapé recomienda el final de la tarde. Deja margen para bajar con luz.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Por la tarde, usa un encuadre ancho con el pueblo delante y el Peñón detrás.",
-        "caption": "Mirador San José"
+        "caption": "Mirador San José",
+        "observation": "Desde el malecón se ven los brazos del embalse casi a ras del agua. En San José se distinguen mejor las lenguas de tierra que los separan. Lleva una foto del casco urbano para localizarlo desde arriba antes de buscar el Peñón.",
+        "managementContext": "La Alcaldía de Guatapé publica la orientación turística del mirador."
       },
       "en": {
         "name": "San José Viewpoint",
@@ -1514,7 +1523,9 @@
         "extraA": "Guatapé’s tourism guide recommends late afternoon. Leave enough daylight for the descent.",
         "photoQ": "Where should I frame the photo?",
         "photo": "In the afternoon, frame the town in front with the rock beyond it.",
-        "caption": "San José Viewpoint"
+        "caption": "San José Viewpoint",
+        "observation": "From the waterfront, you see the inlets almost at water level. San José makes the strips of land between them easier to read. Bring a photo of the town centre to help spot it from above before looking for the rock.",
+        "managementContext": "Guatapé’s municipal tourism office provides visitor information for the viewpoint."
       },
       "zh": {
         "name": "圣何塞观景台",
@@ -1528,14 +1539,17 @@
         "extraA": "瓜塔佩旅游指南推荐傍晚，记得给天黑前下山留出余量。",
         "photoQ": "站在哪里拍照？",
         "photo": "下午用横幅构图，把镇区放在前景、巨岩放在远处。",
-        "caption": "圣何塞观景台"
+        "caption": "圣何塞观景台",
+        "observation": "从湖滨长廊看，支湾几乎与视线齐平。在圣何塞的高处，分开水面的狭长陆地看得更清楚。可带一张镇中心的照片，先在全景里找镇区，再找巨岩。",
+        "managementContext": "瓜塔佩市政府的旅游部门提供观景台的到访资讯。"
       }
-    }
+    },
+    "managementSource": "https://turismoguatape.com/imperdibles/#mirador-san-jose"
   },
   "parque-ecologico": {
     "name": "Parque Ecológico de El Peñol",
     "town": "El Peñol",
-    "map": "Parque Ecológico de El Peñol, El Peñol, Antioquia, Colombia",
+    "map": "Parque Ecológico de El Peñol, Sector Tres, El Peñol, Antioquia, Colombia",
     "image": "/oriente/parque-ecologico.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-el-penol/parque-ecologico/",
     "credit": "Oriente Antioqueño",
@@ -1554,7 +1568,9 @@
         "extraA": "Desde el centro indica Sector Tres. Recorre las áreas habilitadas y vuelve a la entrada antes de continuar por el pueblo.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Usa el borde del recorrido para enmarcar el arbolado sin pisar la vegetación.",
-        "caption": "Parque Ecológico de El Peñol"
+        "caption": "Parque Ecológico de El Peñol",
+        "observation": "En el Sector Tres, compara la luz de las áreas abiertas con la sombra del recorrido arbolado. Si también visitas la Fénix de América, deja la escultura para el regreso al centro y dedica aquí el tiempo a observar el paisaje del parque.",
+        "managementContext": "La Alcaldía de El Peñol impulsa la recuperación del paisaje y la dotación del Parque Ecológico del Sector Tres."
       },
       "en": {
         "name": "El Peñol Ecological Park",
@@ -1568,7 +1584,9 @@
         "extraA": "From the centre ask for Sector Tres. Walk the areas open to visitors and return to the entrance before continuing into town.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the trees from the edge of the path and keep off the vegetation.",
-        "caption": "El Peñol Ecological Park"
+        "caption": "El Peñol Ecological Park",
+        "observation": "In Sector Tres, compare the light in the open areas with the shade along the trees. If you are also visiting the Phoenix of America, save the sculpture for the return to town and spend your time here looking at the park landscape.",
+        "managementContext": "El Peñol’s municipal government leads the Ecological Park’s landscape restoration and facilities project in Sector Tres."
       },
       "zh": {
         "name": "埃尔佩尼奥尔生态公园",
@@ -1582,14 +1600,17 @@
         "extraA": "从镇中心前往第三区，走一圈当天开放的区域，回到入口后再继续逛镇区。",
         "photoQ": "站在哪里拍照？",
         "photo": "站在步道边缘框入树冠，避开地面植被。",
-        "caption": "埃尔佩尼奥尔生态公园"
+        "caption": "埃尔佩尼奥尔生态公园",
+        "observation": "在第三区走进园内，留意开阔地和树荫下的光线变化。如果还要看美洲凤凰雕塑，可以回镇中心时再去，在这里把时间留给公园景观。",
+        "managementContext": "埃尔佩尼奥尔市政府负责推进第三区生态公园的景观修复和设施配备。"
       }
-    }
+    },
+    "managementSource": "https://colombialicita.com/licitacion/288665253"
   },
   "balneario-el-trocadero": {
     "name": "Balneario El Trocadero",
     "town": "San Rafael",
-    "map": "Balneario El Trocadero, San Rafael, Antioquia, Colombia",
+    "map": "Balneario El Trocadero, Vereda La Honda, vía El Arenal, San Rafael, Antioquia, Colombia",
     "image": "/oriente/balneario-el-trocadero.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/balneario-el-trocadero/",
     "credit": "Oriente Antioqueño",
@@ -1608,7 +1629,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Deja la Piedra del Amor a un lado del cuadro para mostrar el giro del cauce.",
-        "caption": "Balneario El Trocadero"
+        "caption": "Balneario El Trocadero",
+        "observation": "En Piedra del Amor, mira cómo la corriente bordea el bloque y cambia de aspecto a cada lado. Usa ese punto como referencia al pedir la bajada en La Honda, porque Las Tangas también está sobre el Arenal.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "El Trocadero River Pool",
@@ -1622,7 +1645,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Set Piedra del Amor to one side of the frame to show the river bend.",
-        "caption": "El Trocadero River Pool"
+        "caption": "El Trocadero River Pool",
+        "observation": "At Piedra del Amor, watch how the current bends around the boulder and looks different on either side. Use the rock as a landmark when asking for the descent in La Honda, because Las Tangas is also on the Arenal.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "特罗卡德罗河潭",
@@ -1636,14 +1661,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "把爱之石放在画面一侧，留出河道弯曲的线条。",
-        "caption": "特罗卡德罗河潭"
+        "caption": "特罗卡德罗河潭",
+        "observation": "到爱之石旁，看看水流如何绕开大石，两侧水面怎样变化。在拉翁达问下河入口时可以报这个地标，因为拉斯坦加斯也位于阿雷纳尔河上。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "balneario-las-tangas": {
     "name": "Balneario Las Tangas",
     "town": "San Rafael",
-    "map": "Balneario Las Tangas, San Rafael, Antioquia, Colombia",
+    "map": "Balneario Las Tangas, Río Arenal, a unos 2 km del casco urbano de San Rafael, Antioquia, Colombia",
     "image": "/oriente/balneario-las-tangas.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/balneario-las-tangas/",
     "credit": "Oriente Antioqueño",
@@ -1662,7 +1690,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde una orilla firme, encuadra el cambio de agua lisa a corriente.",
-        "caption": "Balneario Las Tangas"
+        "caption": "Balneario Las Tangas",
+        "observation": "Fíjate en la textura de la superficie para localizar el paso de agua calma a corriente. Si haces la salida desde el pueblo a pie, guarda el pin del mismo acceso para el regreso y toma el camino de tierra firme.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "Las Tangas River Pool",
@@ -1676,7 +1706,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From a firm bank, frame the change from smooth to moving water.",
-        "caption": "Las Tangas River Pool"
+        "caption": "Las Tangas River Pool",
+        "observation": "Read the texture on the surface to see where quiet water turns into moving current. If walking from town, save the same entrance pin for the return and stick to the route on firm ground.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "拉斯坦加斯河潭",
@@ -1690,14 +1722,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "从稳固岸边拍出平静水面过渡到急流的变化。",
-        "caption": "拉斯坦加斯河潭"
+        "caption": "拉斯坦加斯河潭",
+        "observation": "从水面的纹理找平水转成急流的位置。若从镇上步行来，先存下同一个入口的定位，返程走稳固的陆路。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-la-honda": {
     "name": "Cascada La Honda",
     "town": "San Rafael",
-    "map": "Cascada La Honda, San Rafael, Antioquia, Colombia",
+    "map": "Cascada La Honda, Cuenca del río Arenal, San Rafael, Antioquia, Colombia",
     "image": "/oriente/cascada-la-honda.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/cascada-la-honda/",
     "credit": "Oriente Antioqueño",
@@ -1716,7 +1751,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde terreno seco, usa un encuadre vertical que incluya caída y poza.",
-        "caption": "Cascada La Honda"
+        "caption": "Cascada La Honda",
+        "observation": "Antes de acercarte a la poza, haz una pausa en el bosque que rodea el acceso. Al ver la caída, fíjate en cómo se abre el agua al llegar al fondo. En un día húmedo, el spray se ve mejor en contraluz desde terreno seco.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "La Honda Waterfall",
@@ -1730,7 +1767,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From dry ground, use a vertical frame showing both the drop and the pool.",
-        "caption": "La Honda Waterfall"
+        "caption": "La Honda Waterfall",
+        "observation": "Pause in the forest along the approach before walking up to the pool. At the falls, watch how the water spreads as it reaches the bottom. On a damp day, look for mist backlit from a dry vantage point.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "拉翁达瀑布",
@@ -1744,14 +1783,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "站在干燥地面竖拍，把落水和水潭同时收进去。",
-        "caption": "拉翁达瀑布"
+        "caption": "拉翁达瀑布",
+        "observation": "接近水潭前，在入口附近的林间停一会儿。看到瀑布后，留意水打到下方怎样散开。空气湿润时，可在干燥位置逆光观察水雾。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-y-charco-el-salto-del-indio": {
     "name": "Salto del Indio",
     "town": "San Rafael",
-    "map": "Salto del Indio, San Rafael, Antioquia, Colombia",
+    "map": "Salto del Indio, Vereda La Araña, río Guatapé, San Rafael, Antioquia, Colombia",
     "image": "/oriente/cascada-y-charco-el-salto-del-indio.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/cascada-y-charco-el-salto-del-indio/",
     "credit": "Oriente Antioqueño",
@@ -1770,7 +1812,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Usa un encuadre lateral para mostrar la salida del agua hacia la poza.",
-        "caption": "Salto del Indio"
+        "caption": "Salto del Indio",
+        "observation": "En La Araña pide por el salto completo, porque el mismo río forma varias pozas. La transición de agua espumosa a remanso ayuda a reconocer el conjunto desde un punto alto de la orilla.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "Salto del Indio Waterfall and Pool",
@@ -1784,7 +1828,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the water from the side as it runs toward the pool.",
-        "caption": "Salto del Indio Waterfall and Pool"
+        "caption": "Salto del Indio Waterfall and Pool",
+        "observation": "In La Araña, ask for the waterfall and pool together because the river forms several pools. From a higher point on the bank, the shift from white water to a calm pool helps you recognise the site.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "印第安人之跃瀑布与水潭",
@@ -1798,14 +1844,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "从侧面拍水流汇入水潭的方向。",
-        "caption": "印第安人之跃瀑布与水潭"
+        "caption": "印第安人之跃瀑布与水潭",
+        "observation": "在拉阿拉尼亚问路时，把瀑布和水潭一起说清，同一条河上有好几处水潭。从岸边较高处看，白色落水过渡到平静潭面，便于辨认这一站。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-y-charco-los-simios": {
     "name": "Cascada y charco Los Simios",
     "town": "San Rafael",
-    "map": "Cascada y charco Los Simios, San Rafael, Antioquia, Colombia",
+    "map": "Cascada y charco Los Simios, Vereda Falditas, río Churimo, San Rafael, Antioquia, Colombia",
     "image": "/oriente/cascada-y-charco-los-simios.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/cascada-y-charco-los-simios/",
     "credit": "Oriente Antioqueño",
@@ -1824,7 +1873,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Incluye la vegetación del Churimo en los bordes de la foto de la caída.",
-        "caption": "Cascada y charco Los Simios"
+        "caption": "Cascada y charco Los Simios",
+        "observation": "Los caminos de arriería de Falditas forman parte del atractivo. Compara el tramo sombreado del bosque con la apertura junto al Churimo y deja tiempo para volver por el mismo camino antes de perder luz.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "Los Simios Waterfall and Pool",
@@ -1838,7 +1889,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the waterfall with the Churimo’s riverside vegetation at the edges.",
-        "caption": "Los Simios Waterfall and Pool"
+        "caption": "Los Simios Waterfall and Pool",
+        "observation": "Falditas’s old mule paths are part of the visit. Compare the shaded forest with the opening by the Churimo, and give yourself time to retrace the approach before the light fades.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "洛斯西米奥斯瀑布与水潭",
@@ -1852,14 +1905,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "给瀑布取景时，让丘里莫河岸的植被留在画面边缘。",
-        "caption": "洛斯西米奥斯瀑布与水潭"
+        "caption": "洛斯西米奥斯瀑布与水潭",
+        "observation": "法尔迪塔斯的旧驮运小径本身就是看点。对比林中阴影与丘里莫河边突然展开的视野，并给天色转暗前原路返回留出时间。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cerro-pan-de-azucar": {
     "name": "Cerro Pan de Azúcar de San Rafael",
     "town": "San Rafael",
-    "map": "Cerro Pan de Azúcar de San Rafael, San Rafael, Antioquia, Colombia",
+    "map": "Cerro Pan de Azúcar de San Rafael, Paraje La Araña, vereda El Bizcocho, San Rafael, Antioquia, Colombia",
     "image": "/oriente/cerro-pan-de-azucar.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/cerro-pan-de-azucar/",
     "credit": "Oriente Antioqueño",
@@ -1878,7 +1934,9 @@
         "extraA": "Acuerda un punto de recogida y cuenta con volver por el mismo sendero antes de que oscurezca.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Busca un claro autorizado para mostrar el bosque por debajo de la cresta.",
-        "caption": "Cerro Pan de Azúcar de San Rafael"
+        "caption": "Cerro Pan de Azúcar de San Rafael",
+        "observation": "Desde el paraje La Araña, mira el perfil del cerro antes de que la vegetación de la subida lo oculte. Acuerda un punto de retorno con la persona que te orienta y deja el tramo de mayor pendiente para un día seco.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "San Rafael’s Pan de Azúcar Hill",
@@ -1892,7 +1950,9 @@
         "extraA": "Arrange a pickup point and allow time to retrace the trail before dark.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Use a permitted clearing to frame the forest below the ridge.",
-        "caption": "San Rafael’s Pan de Azúcar Hill"
+        "caption": "San Rafael’s Pan de Azúcar Hill",
+        "observation": "From La Araña, look at the outline of the hill before vegetation on the way up hides it. Agree on a turnaround point with your local contact, and save the steepest part for a dry day.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "圣拉斐尔糖面包山",
@@ -1906,14 +1966,17 @@
         "extraA": "提前约定接车点，给天黑前原路往返留足时间。",
         "photoQ": "站在哪里拍照？",
         "photo": "在允许停留的开阔处取景，把山脊下方的大片林地带入画面。",
-        "caption": "圣拉斐尔糖面包山"
+        "caption": "圣拉斐尔糖面包山",
+        "observation": "从拉阿拉尼亚先看清山丘的轮廓，开始爬坡后树木会挡住视线。向当地向导问清折返点，坡度最大的路段留到干燥天气走。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-los-cuervos": {
     "name": "Cascada Los Cuervos",
     "town": "San Rafael",
-    "map": "Cascada Los Cuervos, San Rafael, Antioquia, Colombia",
+    "map": "Cascada Los Cuervos, Camino veredal próximo al primer puente sobre el río Guatapé, San Rafael, Antioquia, Colombia",
     "image": "/oriente/cascada-los-cuervos.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-rafael/cascada-los-cuervos/",
     "credit": "Oriente Antioqueño",
@@ -1932,7 +1995,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde la orilla, deja espacio alrededor del agua para mostrar la escala de la poza.",
-        "caption": "Cascada Los Cuervos"
+        "caption": "Cascada Los Cuervos",
+        "observation": "Mira primero el borde de la poza y después las dos caídas. El orden permite identificar el sitio aun si la vegetación oculta parte de un salto. Usa el primer puente sobre el río Guatapé como referencia de carretera para pedir el desvío.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Rafael."
       },
       "en": {
         "name": "Los Cuervos Waterfall",
@@ -1946,7 +2011,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From the bank, leave space around the water to show the breadth of the pool.",
-        "caption": "Los Cuervos Waterfall"
+        "caption": "Los Cuervos Waterfall",
+        "observation": "Look at the edge of the pool first, then the two drops. This order helps you recognise the site even when vegetation covers part of a drop. Use the first bridge over the Guatapé River as your road landmark when asking for the turn.",
+        "managementContext": "Cornare is the regional environmental authority in San Rafael."
       },
       "zh": {
         "name": "乌鸦瀑布",
@@ -1960,14 +2027,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "从岸边取景时，给水面四周留白，拍出水潭的宽度。",
-        "caption": "乌鸦瀑布"
+        "caption": "乌鸦瀑布",
+        "observation": "先看水潭边缘，再辨认两段跌水。枝叶挡住一部分落水时，这个顺序更容易认出景点。问公路岔口时，以瓜塔佩河第一座桥为参照。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-la-chorrera": {
     "name": "Cascada La Chorrera de San Carlos",
     "town": "San Carlos",
-    "map": "Cascada La Chorrera de San Carlos, San Carlos, Antioquia, Colombia",
+    "map": "Cascada La Chorrera de San Carlos, Vereda Puerto Rico, San Carlos, Antioquia, Colombia",
     "image": "/oriente/cascada-la-chorrera.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/cascada-la-chorrera/",
     "credit": "Oriente Antioqueño",
@@ -1986,7 +2056,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Un encuadre vertical con árboles a ambos lados ayuda a mostrar los niveles de la cascada.",
-        "caption": "Cascada La Chorrera de San Carlos"
+        "caption": "Cascada La Chorrera de San Carlos",
+        "observation": "En Puerto Rico, organiza la salida como visita a los escalones de la cascada. Mira cómo cada caída se apoya en un resalte distinto de la ladera y reserva el paseo por Cielo Escondido para su propio acceso en Alcatraz.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "La Chorrera Waterfall in San Carlos",
@@ -2000,7 +2072,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "A vertical frame with trees on both edges helps show the waterfall’s tiers.",
-        "caption": "La Chorrera Waterfall in San Carlos"
+        "caption": "La Chorrera Waterfall in San Carlos",
+        "observation": "In Puerto Rico, plan your visit around the waterfall’s tiers. See how each drop falls across a different ledge on the slope. For Cielo Escondido, use its separate approach in Alcatraz.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "圣卡洛斯拉乔雷拉瀑布",
@@ -2014,14 +2088,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "用两侧树木做边框，竖拍不同的落水层次。",
-        "caption": "圣卡洛斯拉乔雷拉瀑布"
+        "caption": "圣卡洛斯拉乔雷拉瀑布",
+        "observation": "在波多黎各村按多级瀑布安排游览。看看每一段水流怎样越过不同高度的坡面岩台。若还想去隐天峡谷，另从阿尔卡特拉斯地带的入口走。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cascada-los-patios": {
     "name": "Cascada Los Patios",
     "town": "San Carlos",
-    "map": "Cascada Los Patios, San Carlos, Antioquia, Colombia",
+    "map": "Cascada Los Patios, Por el sendero ecológico San Antonio, San Carlos, Antioquia, Colombia",
     "image": "/oriente/cascada-los-patios.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/cascada-los-patios/",
     "credit": "Oriente Antioqueño",
@@ -2040,7 +2117,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Si se ven dos saltos desde el mismo punto, incluye ambos y la roca que los separa.",
-        "caption": "Cascada Los Patios"
+        "caption": "Cascada Los Patios",
+        "observation": "Toma los quioscos de San Antonio como referencia para el inicio. Al llegar a Los Patios, mira por separado las pozas entre saltos y los resaltes de roca. Deja tiempo para desandar el sendero si también quieres descansar junto al balneario.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "Los Patios Waterfall",
@@ -2054,7 +2133,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "If two drops are visible from one spot, frame both with the rock ledge between.",
-        "caption": "Los Patios Waterfall"
+        "caption": "Los Patios Waterfall",
+        "observation": "Use the San Antonio kiosks as a landmark for the start. At Los Patios, look at the pools between drops and the rock steps separately. Leave time to retrace the trail if you also want a rest by the riverside park.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "洛斯帕蒂奥斯瀑布",
@@ -2068,14 +2149,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "同一位置能看到两级落水时，把中间的岩台也拍进去。",
-        "caption": "洛斯帕蒂奥斯瀑布"
+        "caption": "洛斯帕蒂奥斯瀑布",
+        "observation": "起步可记住圣安东尼奥的凉亭。到了洛斯帕蒂奥斯，把两级落水之间的水潭和岩台分开看。若还想在河滨游憩区休息，记得给折返留时间。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "charco-canon-cielo-escondido": {
     "name": "Charco y cañón Cielo Escondido",
     "town": "San Carlos",
-    "map": "Charco y cañón Cielo Escondido, San Carlos, Antioquia, Colombia",
+    "map": "Charco y cañón Cielo Escondido, Sector Alcatraz, San Carlos, Antioquia, Colombia",
     "image": "/oriente/charco-canon-cielo-escondido.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/charco-canon-cielo-escondido/",
     "credit": "Oriente Antioqueño",
@@ -2094,7 +2178,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Coloca un bloque grande en un lado del encuadre y deja que el río guíe la vista.",
-        "caption": "Charco y cañón Cielo Escondido"
+        "caption": "Charco y cañón Cielo Escondido",
+        "observation": "En Alcatraz, localiza primero el borde de bosque y después la línea de bloques junto al agua. El paisaje cambia cuando se encuadra un bloque cercano con toda la ribera al fondo. Usa el camino veredal para ir y volver.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "Cielo Escondido Canyon and Pool",
@@ -2108,7 +2194,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Set a large boulder to one side of the frame and let the river lead the eye.",
-        "caption": "Cielo Escondido Canyon and Pool"
+        "caption": "Cielo Escondido Canyon and Pool",
+        "observation": "In Alcatraz, locate the forest edge first and then the line of boulders by the water. Frame one nearby rock against the far bank to show the scale. Use the rural path in both directions.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "隐天峡谷与水潭",
@@ -2122,14 +2210,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "把大石放在画面一侧，让河道带出视线。",
-        "caption": "隐天峡谷与水潭"
+        "caption": "隐天峡谷与水潭",
+        "observation": "在阿尔卡特拉斯先看林地边界，再看水边成排的巨石。用一块近处岩石衬托远岸，峡谷的尺度就更清楚。来回都走村道。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "charco-la-quiebra": {
     "name": "Charco La Quiebra",
     "town": "San Carlos",
-    "map": "Charco La Quiebra, San Carlos, Antioquia, Colombia",
+    "map": "Charco La Quiebra, Carretera veredal hacia la Piedra El Tabor, San Carlos, Antioquia, Colombia",
     "image": "/oriente/charco-la-quiebra.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/charco-la-quiebra/",
     "credit": "Oriente Antioqueño",
@@ -2148,7 +2239,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Retrocede en el área verde para incluir la poza y el margen abierto.",
-        "caption": "Charco La Quiebra"
+        "caption": "Charco La Quiebra",
+        "observation": "Reserva esta parada si quieres combinar una poza visible con un descanso en una zona abierta. La vía hacia El Tabor da la referencia de llegada. Para apreciar el tamaño del área verde, mira hacia atrás desde el borde de camino al salir.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "La Quiebra Pool",
@@ -2162,7 +2255,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Step back on the green to frame the pool and its open bank.",
-        "caption": "La Quiebra Pool"
+        "caption": "La Quiebra Pool",
+        "observation": "Choose this stop for a pool and a break in open ground. The road toward El Tabor is the arrival landmark. To get a sense of the size of the green space, look back from the path on the way out.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "拉基耶夫拉水潭",
@@ -2176,14 +2271,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "在绿地往后退一些，让潭面和开阔河岸一起入镜。",
-        "caption": "拉基耶夫拉水潭"
+        "caption": "拉基耶夫拉水潭",
+        "observation": "想同时看水潭和在开阔处歇脚，可以安排这一站。到达时认准通往塔沃尔的道路，离开时从步道边回看，能看清绿地的范围。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "charco-redondo": {
     "name": "Charco Redondo de San Carlos",
     "town": "San Carlos",
-    "map": "Charco Redondo de San Carlos, San Carlos, Antioquia, Colombia",
+    "map": "Charco Redondo de San Carlos, Vereda La María, San Carlos, Antioquia, Colombia",
     "image": "/oriente/charco-redondo.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/charco-redondo/",
     "credit": "Oriente Antioqueño",
@@ -2202,7 +2300,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde la ribera busca un encuadre amplio con vegetación en ambos márgenes.",
-        "caption": "Charco Redondo de San Carlos"
+        "caption": "Charco Redondo de San Carlos",
+        "observation": "Haz de los puentes veredales parte de la caminata. Mira el cambio entre el bosque cerrado de La María y el espacio que se abre junto al agua. Si algún cruce está cerrado, regresa por el último puente habilitado.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "Charco Redondo in San Carlos",
@@ -2216,7 +2316,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From the bank, find a wide frame with vegetation on both edges.",
-        "caption": "Charco Redondo in San Carlos"
+        "caption": "Charco Redondo in San Carlos",
+        "observation": "Make the rural bridges part of the walk. Watch for the change from La María’s enclosed forest to the space that opens beside the pool. If a crossing is closed, return by the last open bridge.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "圣卡洛斯圆潭",
@@ -2230,14 +2332,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "从岸上用横幅构图，让两侧的植被围住水潭。",
-        "caption": "圣卡洛斯圆潭"
+        "caption": "圣卡洛斯圆潭",
+        "observation": "把村桥也当成沿途看点。留意拉马里亚浓密林地如何过渡到潭边的开阔水面。遇到封闭的过河点，就从最后一座开放的桥折返。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "plaza-de-bolivar-san-carlos": {
     "name": "Plaza de Bolívar de San Carlos",
     "town": "San Carlos",
-    "map": "Plaza de Bolívar de San Carlos, San Carlos, Antioquia, Colombia",
+    "map": "Plaza de Bolívar de San Carlos, Parque principal, casco urbano de San Carlos, Antioquia, Colombia",
     "image": "/oriente/plaza-de-bolivar-san-carlos.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/plaza-de-bolivar-san-carlos/",
     "credit": "Oriente Antioqueño",
@@ -2256,7 +2361,8 @@
         "extraA": "Llega al parque principal de San Carlos, rodea el monumento por los pasos peatonales y termina bajo la sombra antes de explorar las calles comerciales.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Haz una toma amplia con el monumento y el arbolado, desde el borde del paso peatonal.",
-        "caption": "Plaza de Bolívar de San Carlos"
+        "caption": "Plaza de Bolívar de San Carlos",
+        "observation": "El papel comercial de la plaza se entiende al recorrer el borde donde desembocan las calles de tiendas. Después de observar los quioscos, cruza hacia las jardineras y busca el mango desde un paso lateral antes de encuadrar la estatua."
       },
       "en": {
         "name": "Bolívar Square in San Carlos",
@@ -2270,7 +2376,8 @@
         "extraA": "Reach San Carlos’s main square, circle the monument along the pedestrian paths and finish in the shade before exploring the shopping streets.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Take a wide photo of the monument and trees from the edge of the pedestrian path.",
-        "caption": "Bolívar Square in San Carlos"
+        "caption": "Bolívar Square in San Carlos",
+        "observation": "Walk the edge where shopping streets meet the square to see its role as a trading centre. After looking at the kiosks, cross toward the planted beds and find the mango tree from a side path before framing the statue."
       },
       "zh": {
         "name": "圣卡洛斯玻利瓦尔广场",
@@ -2284,14 +2391,15 @@
         "extraA": "到圣卡洛斯主广场，沿人行通道绕过纪念像，在树荫下稍坐，再走周围的商业街。",
         "photoQ": "站在哪里拍照？",
         "photo": "站在人行步道边，用横幅拍雕像和树木。",
-        "caption": "圣卡洛斯玻利瓦尔广场"
+        "caption": "圣卡洛斯玻利瓦尔广场",
+        "observation": "沿周边商业街汇入广场的边缘走一圈，更容易理解这里过去的集市功能。看完凉亭，再走向花坛，从侧边步道找芒果树，最后拍纪念像。"
       }
     }
   },
   "sendero-ecologico-y-balneario-san-antonio": {
     "name": "Sendero ecológico y balneario San Antonio",
     "town": "San Carlos",
-    "map": "Sendero ecológico y balneario San Antonio, San Carlos, Antioquia, Colombia",
+    "map": "Sendero ecológico y balneario San Antonio, A unas siete cuadras del parque principal de San Carlos, Antioquia, Colombia",
     "image": "/oriente/sendero-ecologico-y-balneario-san-antonio.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-san-carlos/sendero-ecologico-y-balneario-san-antonio/",
     "credit": "Oriente Antioqueño",
@@ -2310,7 +2418,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Encuadra los quioscos y el agua desde el camino, dejando libre la zona de paso.",
-        "caption": "Sendero ecológico y balneario San Antonio"
+        "caption": "Sendero ecológico y balneario San Antonio",
+        "observation": "Desde la plaza, el recorrido cambia de calles de comercio a quioscos junto al agua. Usa el balneario como punto de retorno para una visita corta. Si sigues a Los Patios, deja margen para volver al parque por el mismo sendero.",
+        "managementContext": "Cornare es la autoridad ambiental regional en San Carlos."
       },
       "en": {
         "name": "San Antonio Ecological Trail and Riverside Park",
@@ -2324,7 +2434,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the kiosks and water from the path while keeping the walkway clear.",
-        "caption": "San Antonio Ecological Trail and Riverside Park"
+        "caption": "San Antonio Ecological Trail and Riverside Park",
+        "observation": "From the square, the route shifts from shopping streets to kiosks by the water. Use the riverside park as your turnaround for a short visit. If continuing to Los Patios, leave time to come back to the park by the same trail.",
+        "managementContext": "Cornare is the regional environmental authority in San Carlos."
       },
       "zh": {
         "name": "圣安东尼奥生态步道与河滨游憩区",
@@ -2338,14 +2450,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "从步道把凉亭和水面一同拍进去，给来往行人留出通道。",
-        "caption": "圣安东尼奥生态步道与河滨游憩区"
+        "caption": "圣安东尼奥生态步道与河滨游憩区",
+        "observation": "从主广场出发，沿路从商业街进入水边凉亭区。短线走到河滨游憩区即可折返，若继续去洛斯帕蒂奥斯瀑布，要留出沿同一条步道回来的时间。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "monasterio-la-visitacion": {
     "name": "Monasterio La Visitación",
     "town": "Marinilla",
-    "map": "Monasterio La Visitación, Marinilla, Antioquia, Colombia",
+    "map": "Monasterio La Visitación, Salida de Marinilla, carretera hacia El Peñol, Antioquia, Colombia",
     "image": "/oriente/monasterio-la-visitacion.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/monasterio-la-visitacion/",
     "credit": "Oriente Antioqueño",
@@ -2364,7 +2479,8 @@
         "extraA": "Indica el monasterio al salir de Marinilla hacia El Peñol, baja en un punto autorizado y pregunta a la comunidad si hay atención a visitantes.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Fotografía el exterior desde terreno seguro, sin detenerte en la calzada.",
-        "caption": "Monasterio La Visitación"
+        "caption": "Monasterio La Visitación",
+        "observation": "El vino de consagrar da contexto a la vida de esta comunidad de clausura. Si enlazas con El Peñol, acuerda una parada y recogida fuera de la calzada. Mira primero la relación entre la fachada y la carretera desde el acceso peatonal."
       },
       "en": {
         "name": "Visitation Monastery",
@@ -2378,7 +2494,8 @@
         "extraA": "Ask for the monastery when leaving Marinilla toward El Peñol, get out at a permitted stopping point and ask the community about visitor access.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Photograph the exterior from a safe spot clear of the roadway.",
-        "caption": "Visitation Monastery"
+        "caption": "Visitation Monastery",
+        "observation": "The sacramental wine gives a glimpse of this enclosed community’s work. If continuing toward El Peñol, arrange a stop and pickup off the road. Look at the façade in relation to the road from the pedestrian approach."
       },
       "zh": {
         "name": "圣母往见修道院",
@@ -2392,14 +2509,15 @@
         "extraA": "从马里尼亚往埃尔佩尼奥尔出镇时，向司机说明修院名称，在允许停车的地方下车，再向修会询问接待安排。",
         "photoQ": "站在哪里拍照？",
         "photo": "在安全的路外位置拍建筑外观，别停在车道上。",
-        "caption": "圣母往见修道院"
+        "caption": "圣母往见修道院",
+        "observation": "弥撒酒是认识这座隐修院日常劳作的一条线索。如果还要前往埃尔佩尼奥尔，提前约好在车道外停靠、接车。从行人入口先看建筑立面和公路之间的关系。"
       }
     }
   },
   "parroquia-sagrado-corazon": {
     "name": "Parroquia del Sagrado Corazón de Jesús de Marinilla",
     "town": "Marinilla",
-    "map": "Parroquia del Sagrado Corazón de Jesús de Marinilla, Marinilla, Antioquia, Colombia",
+    "map": "Parroquia del Sagrado Corazón de Jesús de Marinilla, Barrio La Dalia, Marinilla, Antioquia, Colombia",
     "image": "/oriente/parroquia-sagrado-corazon.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/parroquia-sagrado-corazon/",
     "credit": "Oriente Antioqueño",
@@ -2418,7 +2536,8 @@
         "extraA": "Mira primero el exterior y consulta en la parroquia cuándo se permite recorrer la nave.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde un punto peatonal al frente, encuadra la fachada completa sin ocupar la puerta.",
-        "caption": "Parroquia del Sagrado Corazón de Jesús de Marinilla"
+        "caption": "Parroquia del Sagrado Corazón de Jesús de Marinilla",
+        "observation": "La historia del barrio La Dalia se puede leer en dos escalas. Desde enfrente mira la torre con las calles del barrio alrededor. Si el templo está abierto, pregunta por el padre Luis María Arcila para entender qué papel tuvo en el sector."
       },
       "en": {
         "name": "Sacred Heart of Jesus Parish, Marinilla",
@@ -2432,7 +2551,8 @@
         "extraA": "See the exterior first and ask the parish when visitors can walk through the nave.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the full façade from a pedestrian spot opposite and leave the doorway clear.",
-        "caption": "Sacred Heart of Jesus Parish, Marinilla"
+        "caption": "Sacred Heart of Jesus Parish, Marinilla",
+        "observation": "See La Dalia’s history at two scales. From across the street, take in the tower and the streets of the neighbourhood around it. If the church is open, ask about Father Luis María Arcila and his role in the district."
       },
       "zh": {
         "name": "马里尼亚耶稣圣心堂",
@@ -2446,14 +2566,15 @@
         "extraA": "先看建筑外观，再向堂区询问何时可参观中殿。",
         "photoQ": "站在哪里拍照？",
         "photo": "从对面的人行位置拍完整立面，把门口通道留出来。",
-        "caption": "马里尼亚耶稣圣心堂"
+        "caption": "马里尼亚耶稣圣心堂",
+        "observation": "从两个尺度看拉达利亚的街区历史。站在对面，先把教堂塔楼和周围街道一并看进去。教堂开放时，可问问路易斯·马里亚·阿西拉神父在这一带的故事。"
       }
     }
   },
   "santuario-maria-auxiliadora": {
     "name": "Santuario María Auxiliadora de Marinilla",
     "town": "Marinilla",
-    "map": "Santuario María Auxiliadora de Marinilla, Marinilla, Antioquia, Colombia",
+    "map": "Santuario María Auxiliadora de Marinilla, Santuario María Auxiliadora, casco urbano de Marinilla, Antioquia, Colombia",
     "image": "/oriente/santuario-maria-auxiliadora.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-marinilla/santuario-maria-auxiliadora/",
     "credit": "Oriente Antioqueño",
@@ -2472,7 +2593,8 @@
         "extraA": "Mira primero el exterior y consulta en la parroquia cuándo se permite recorrer la nave.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde fuera, busca un ángulo que alinee los arcos y conserve la forma de la cubierta.",
-        "caption": "Santuario María Auxiliadora de Marinilla"
+        "caption": "Santuario María Auxiliadora de Marinilla",
+        "observation": "La condición de santuario diocesano desde 2018 le da contexto a las visitas de peregrinos. Empieza viendo el dibujo de los arcos desde fuera y, si se permite entrar, deja que se adapten los ojos para ver el color del vidrio sin flash."
       },
       "en": {
         "name": "María Auxiliadora Shrine, Marinilla",
@@ -2486,7 +2608,8 @@
         "extraA": "See the exterior first and ask the parish when visitors can walk through the nave.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From outside, find an angle that lines up the arches and keeps the roof shape in view.",
-        "caption": "María Auxiliadora Shrine, Marinilla"
+        "caption": "María Auxiliadora Shrine, Marinilla",
+        "observation": "Its designation as a diocesan shrine in 2018 gives context to pilgrimage visits. Start with the pattern of the arches outside. If indoor visits are allowed, give your eyes time to adjust so you can see the colours in the glass without flash."
       },
       "zh": {
         "name": "马里尼亚进教之佑圣母朝圣堂",
@@ -2500,14 +2623,15 @@
         "extraA": "先看建筑外观，再向堂区询问何时可参观中殿。",
         "photoQ": "站在哪里拍照？",
         "photo": "外拍时选能看到成排拱形的位置，同时保留屋顶形状。",
-        "caption": "马里尼亚进教之佑圣母朝圣堂"
+        "caption": "马里尼亚进教之佑圣母朝圣堂",
+        "observation": "这里于 2018 年成为教区朝圣堂，是理解当地朝圣活动的一条线索。先在外面看拱形排列，开放入内时等眼睛适应室内光线，再看彩色玻璃，无需闪光灯。"
       }
     }
   },
   "alto-de-la-virgen-concepcion": {
     "name": "Alto de la Virgen de Concepción",
     "town": "Concepción",
-    "map": "Alto de la Virgen de Concepción, Concepción, Antioquia, Colombia",
+    "map": "Alto de la Virgen de Concepción, Sendero del Alto de la Virgen, Concepción, Antioquia, Colombia",
     "image": "/oriente/alto-de-la-virgen-concepcion.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/alto-de-la-virgen-concepcion/",
     "credit": "Oriente Antioqueño",
@@ -2526,7 +2650,9 @@
         "extraA": "Acuerda un punto de recogida y cuenta con volver por el mismo sendero antes de que oscurezca.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Encuadra el casco urbano desde el alto y deja la imagen de la Virgen para una segunda foto.",
-        "caption": "Alto de la Virgen de Concepción"
+        "caption": "Alto de la Virgen de Concepción",
+        "observation": "Busca primero la imagen que está en el alto desde 1942 y desplázate al lado con vista al pueblo. Antes de bajar, trata de localizar la iglesia de la plaza. En día de procesión, deja pasar a la comitiva en los tramos estrechos.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Concepción."
       },
       "en": {
         "name": "Alto de la Virgen Viewpoint",
@@ -2540,7 +2666,9 @@
         "extraA": "Arrange a pickup point and allow time to retrace the trail before dark.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the town from the hilltop and save the statue for a second photo.",
-        "caption": "Alto de la Virgen Viewpoint"
+        "caption": "Alto de la Virgen Viewpoint",
+        "observation": "Find the image that has stood on the hill since 1942, then move to the side overlooking town. Try to pick out the main-square church before descending. If a procession is under way, give it room on narrow sections.",
+        "managementContext": "Cornare is the regional environmental authority in Concepción."
       },
       "zh": {
         "name": "孔塞普西翁圣母山观景台",
@@ -2554,14 +2682,17 @@
         "extraA": "提前约定接车点，给天黑前原路往返留足时间。",
         "photoQ": "站在哪里拍照？",
         "photo": "先从山顶拍镇区，再给圣母像单独拍一张。",
-        "caption": "孔塞普西翁圣母山观景台"
+        "caption": "孔塞普西翁圣母山观景台",
+        "observation": "先找自 1942 年就立在山顶的圣母像，再走到能俯瞰镇区的一侧。下山前试着辨认主广场旁的教堂。遇见宗教巡游时，在狭窄路段给队伍让行。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "casa-museo-jose-maria-cordova": {
     "name": "Casa Museo José María Córdova",
     "town": "Concepción",
-    "map": "Casa Museo José María Córdova, Concepción, Antioquia, Colombia",
+    "map": "Casa Museo José María Córdova, A unas dos cuadras del Parque Principal de Concepción, Antioquia, Colombia",
     "image": "/oriente/casa-museo-jose-maria-cordova.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/casa-museo-jose-maria-cordova/",
     "credit": "Oriente Antioqueño",
@@ -2580,7 +2711,8 @@
         "extraA": "Desde el parque busca la Casa de la Cultura, pregunta por las salas abiertas y deja tiempo para leer el mural antes de volver a la plaza.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Usa la acera de enfrente para la fachada y pide autorización antes de fotografiar las salas.",
-        "caption": "Casa Museo José María Córdova"
+        "caption": "Casa Museo José María Córdova",
+        "observation": "Para unir la casa y su historia, pasa primero por las piezas familiares y deja el mural de Ayacucho para el final. Al volver al parque principal, mira la estatua de Córdova después de haber visto su casa natal."
       },
       "en": {
         "name": "José María Córdova House Museum",
@@ -2594,7 +2726,8 @@
         "extraA": "Find the Casa de la Cultura from the main square, ask which rooms are open and allow time to study the mural before returning to the square.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Use the opposite pavement for the façade and ask permission before photographing inside.",
-        "caption": "José María Córdova House Museum"
+        "caption": "José María Córdova House Museum",
+        "observation": "To connect the house to its history, look at the family objects first and save the Ayacucho mural for last. Back in the main square, look at Córdova’s statue after seeing his birthplace."
       },
       "zh": {
         "name": "何塞·马里亚·科尔多瓦故居博物馆",
@@ -2608,14 +2741,15 @@
         "extraA": "从主广场找文化之家，先问哪些房间开放，回广场前留点时间细看壁画。",
         "photoQ": "站在哪里拍照？",
         "photo": "从对面人行道拍外观，拍摄展室前先询问馆方。",
-        "caption": "何塞·马里亚·科尔多瓦故居博物馆"
+        "caption": "何塞·马里亚·科尔多瓦故居博物馆",
+        "observation": "先看家族物件，最后看阿亚库乔战役壁画，从故居里的日常走到历史事件。回到主广场后再看科尔多瓦雕像，会更容易把人物与这座小镇联系起来。"
       }
     }
   },
   "charco-de-los-payasos": {
     "name": "Charco de Los Payasos",
     "town": "Concepción",
-    "map": "Charco de Los Payasos, Concepción, Antioquia, Colombia",
+    "map": "Charco de Los Payasos, A cuatro cuadras del parque principal de Concepción, Antioquia, Colombia",
     "image": "/oriente/charco-de-los-payasos.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/charco-de-los-payasos/",
     "credit": "Oriente Antioqueño",
@@ -2634,7 +2768,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Encuadra las estructuras de guadua con el río al fondo desde el área de descanso.",
-        "caption": "Charco de Los Payasos"
+        "caption": "Charco de Los Payasos",
+        "observation": "Mira los nudos y las uniones de la guadua en el mobiliario de la ribera. Son detalles fáciles de pasar por alto si vas directo al agua. Desde la salida al sendero se entiende la relación del balneario con el río Concepción.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Concepción."
       },
       "en": {
         "name": "Los Payasos Riverside Park",
@@ -2648,7 +2784,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Frame the bamboo structures with the river behind them from the rest area.",
-        "caption": "Los Payasos Riverside Park"
+        "caption": "Los Payasos Riverside Park",
+        "observation": "Look at the nodes and joints in the bamboo furnishings on the bank. They are easy to miss if you head straight to the water. At the connection with the trail, you can see how the park sits alongside the Concepción River.",
+        "managementContext": "Cornare is the regional environmental authority in Concepción."
       },
       "zh": {
         "name": "洛斯帕亚索斯河滨水潭",
@@ -2662,14 +2800,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "在休息区把竹制设施和背景河流同框。",
-        "caption": "洛斯帕亚索斯河滨水潭"
+        "caption": "洛斯帕亚索斯河滨水潭",
+        "observation": "在河岸先看竹制设施的竹节和接合处，径直走向水边容易错过这些细节。走到河畔步道连接处，再看游憩区与孔塞普西翁河的位置关系。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "concepcion-parroquia-la-inmaculada-concepcion": {
     "name": "Parroquia Nuestra Señora de la Inmaculada Concepción",
     "town": "Concepción",
-    "map": "Parroquia Nuestra Señora de la Inmaculada Concepción, Concepción, Antioquia, Colombia",
+    "map": "Parroquia Nuestra Señora de la Inmaculada Concepción, Parque Principal José María Córdova, Concepción, Antioquia, Colombia",
     "image": "/oriente/concepcion-parroquia-la-inmaculada-concepcion.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/concepcion-parroquia-la-inmaculada-concepcion/",
     "credit": "Oriente Antioqueño",
@@ -2688,7 +2829,8 @@
         "extraA": "Mira primero el exterior y consulta en la parroquia cuándo se permite recorrer la nave.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde la plaza puedes incluir el frente completo sin bloquear la puerta.",
-        "caption": "Parroquia Nuestra Señora de la Inmaculada Concepción"
+        "caption": "Parroquia Nuestra Señora de la Inmaculada Concepción",
+        "observation": "Desde el parque mira el volumen de la fachada antes de entrar. Dentro, si la visita coincide con horario de acceso, observa la talla y profundidad del altar de madera. La visita exterior se enlaza con una vuelta por los balcones de la plaza."
       },
       "en": {
         "name": "Our Lady of the Immaculate Conception Church",
@@ -2702,7 +2844,8 @@
         "extraA": "See the exterior first and ask the parish when visitors can walk through the nave.",
         "photoQ": "Where should I frame the photo?",
         "photo": "The square offers room to frame the full frontage without blocking the doorway.",
-        "caption": "Our Lady of the Immaculate Conception Church"
+        "caption": "Our Lady of the Immaculate Conception Church",
+        "observation": "From the square, take in the mass of the façade before going inside. If the church is open to visitors, look at the depth of the wood carving on the altar. Connect the exterior visit with a circuit of the square’s balconies."
       },
       "zh": {
         "name": "孔塞普西翁圣母无原罪堂",
@@ -2716,14 +2859,15 @@
         "extraA": "先看建筑外观，再向堂区询问何时可参观中殿。",
         "photoQ": "站在哪里拍照？",
         "photo": "广场上有足够空间拍完整立面，也能避开教堂入口。",
-        "caption": "孔塞普西翁圣母无原罪堂"
+        "caption": "孔塞普西翁圣母无原罪堂",
+        "observation": "从广场上先看立面的体量，再往里走。开放参观时，留意木雕祭坛的层次和深浅。看完外观，还可沿广场绕一圈看周边阳台。"
       }
     }
   },
   "parque-principal-jose-maria-cordova-de-concepcion": {
     "name": "Parque Principal José María Córdova de Concepción",
     "town": "Concepción",
-    "map": "Parque Principal José María Córdova de Concepción, Concepción, Antioquia, Colombia",
+    "map": "Parque Principal José María Córdova de Concepción, Casco histórico de Concepción, Antioquia, Colombia",
     "image": "/oriente/parque-principal-jose-maria-cordova-de-concepcion.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/parque-principal-jose-maria-cordova-de-concepcion/",
     "credit": "Oriente Antioqueño",
@@ -2742,7 +2886,8 @@
         "extraA": "Empieza en la estatua, recorre el perímetro para ver los balcones y toma la calle hacia la Casa Museo si quieres seguir la historia de Córdova.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Coloca la estatua en primer plano y enmarca los balcones al fondo.",
-        "caption": "Parque Principal José María Córdova de Concepción"
+        "caption": "Parque Principal José María Córdova de Concepción",
+        "observation": "Haz la vuelta por dos lados: uno para ver los balcones sobre el empedrado y otro para colocar la estatua y la iglesia en el mismo campo de visión. La Casa Museo completa el paseo si te interesa seguir la historia de Córdova."
       },
       "en": {
         "name": "José María Córdova Main Square, Concepción",
@@ -2756,7 +2901,8 @@
         "extraA": "Start at the statue, circle the square to see the balconies and take the street toward the house museum to continue Córdova’s story.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Place the statue in the foreground with the balconies beyond.",
-        "caption": "José María Córdova Main Square, Concepción"
+        "caption": "José María Córdova Main Square, Concepción",
+        "observation": "Walk two sides of the square: one to see balconies above the cobbles, the other to bring the statue and church into view together. The house museum completes the walk if you want to follow Córdova’s story."
       },
       "zh": {
         "name": "孔塞普西翁科尔多瓦主广场",
@@ -2770,14 +2916,15 @@
         "extraA": "从雕像出发，绕广场看阳台。对科尔多瓦生平感兴趣，可再沿街走去故居博物馆。",
         "photoQ": "站在哪里拍照？",
         "photo": "将雕像置于前景，彩色阳台留作背景。",
-        "caption": "孔塞普西翁科尔多瓦主广场"
+        "caption": "孔塞普西翁科尔多瓦主广场",
+        "observation": "分两侧绕广场，一边看石铺街上方的彩色阳台，另一边找雕像与教堂同框的位置。想继续认识科尔多瓦，再步行接故居博物馆。"
       }
     }
   },
   "charco-del-aguacate": {
     "name": "Charco del Aguacate",
     "town": "Concepción",
-    "map": "Charco del Aguacate, Concepción, Antioquia, Colombia",
+    "map": "Charco del Aguacate, Vereda Palmichal, paraje San Antonio, Concepción, Antioquia, Colombia",
     "image": "/oriente/charco-del-aguacate.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-concepcion/charco-del-aguacate/",
     "credit": "Oriente Antioqueño",
@@ -2796,7 +2943,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Busca una roca visible desde la orilla para mostrar cómo se abre la corriente alrededor.",
-        "caption": "Charco del Aguacate"
+        "caption": "Charco del Aguacate",
+        "observation": "Al entrar por Palmichal, mira primero el tramo abierto de ribera y luego busca dónde las rocas dividen la corriente. El nombre conserva la memoria de los aguacates que crecían aquí. Es una salida propia desde el pueblo, con acceso por San Antonio.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Concepción."
       },
       "en": {
         "name": "El Aguacate Pool",
@@ -2810,7 +2959,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Pick a rock you can see from the bank to show the current splitting around it.",
-        "caption": "El Aguacate Pool"
+        "caption": "El Aguacate Pool",
+        "observation": "On the Palmichal approach, look at the open bank first and then find where rocks split the current. The name remembers avocado trees that once grew here. This is its own outing from town, via San Antonio.",
+        "managementContext": "Cornare is the regional environmental authority in Concepción."
       },
       "zh": {
         "name": "鳄梨水潭",
@@ -2824,14 +2975,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "选一块从岸边清楚可见的岩石，拍水流在它两侧分开的样子。",
-        "caption": "鳄梨水潭"
+        "caption": "鳄梨水潭",
+        "observation": "从帕尔米查尔过来，先看开阔河岸，再找岩石分开水流的位置。水潭的名字保留了过去岸边鳄梨树的记忆。从镇上前往时，是一条经圣安东尼奥的独立短线。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "puente-de-sirpes": {
     "name": "Puente de Sirpes",
     "town": "Alejandría",
-    "map": "Puente de Sirpes, Alejandría, Antioquia, Colombia",
+    "map": "Puente de Sirpes, Río Nare, límite entre Alejandría y Concepción, Antioquia, Colombia",
     "image": "/oriente/puente-de-sirpes.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-alejandria/puente-de-sirpes/",
     "credit": "Oriente Antioqueño",
@@ -2850,7 +3004,9 @@
         "extraA": "Pide el acceso al Puente de Sirpes, llega a un punto permitido junto al estribo y observa el Nare antes de volver por el mismo lado.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde el acceso toma un encuadre oblicuo del puente y la línea del río.",
-        "caption": "Puente de Sirpes"
+        "caption": "Puente de Sirpes",
+        "observation": "Entre Alejandría y Concepción, el Nare funciona como referencia territorial. Desde el acceso, localiza los apoyos a ambos lados para entender el cruce. Un encuadre diagonal muestra el puente en relación con la curva del río.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Alejandría."
       },
       "en": {
         "name": "Sirpes Bridge",
@@ -2864,7 +3020,9 @@
         "extraA": "Ask for the Sirpes Bridge approach, reach a permitted spot near the abutment and look out over the Nare before returning along the same bank.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From the approach, take an angled view of the bridge and the river’s line.",
-        "caption": "Sirpes Bridge"
+        "caption": "Sirpes Bridge",
+        "observation": "Between Alejandría and Concepción, the Nare marks the boundary. From the approach, locate the supports on both sides to understand the crossing. A diagonal view shows the bridge in relation to the bend of the river.",
+        "managementContext": "Cornare is the regional environmental authority in Alejandría."
       },
       "zh": {
         "name": "锡尔佩斯桥",
@@ -2878,14 +3036,17 @@
         "extraA": "问清锡尔佩斯桥入口，到桥台旁允许停留的位置看看纳雷河，然后从同一侧返回。",
         "photoQ": "站在哪里拍照？",
         "photo": "从入口斜拍，让桥身与河道走向同时入镜。",
-        "caption": "锡尔佩斯桥"
+        "caption": "锡尔佩斯桥",
+        "observation": "在亚历杭德里亚与孔塞普西翁之间，纳雷河是辨认镇界的地理标志。从入口看两侧桥台，能理解桥怎样跨过河道。斜拍可以同时交代桥和河弯。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "salto-de-sabina": {
     "name": "Salto de Sabina",
     "town": "Alejandría",
-    "map": "Salto de Sabina, Alejandría, Antioquia, Colombia",
+    "map": "Salto de Sabina, Vereda Remolino, Alejandría, Antioquia, Colombia",
     "image": "/oriente/salto-de-sabina.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-alejandria/salto-de-sabina/",
     "credit": "Oriente Antioqueño",
@@ -2904,7 +3065,9 @@
         "extraA": "Usa una orilla firme fuera del cauce y retrocede si el nivel empieza a subir.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Usa un encuadre vertical con la vegetación en los laterales para mostrar la altura.",
-        "caption": "Salto de Sabina"
+        "caption": "Salto de Sabina",
+        "observation": "En Remolino, la altura de la caída se aprecia mejor si primero buscas la abertura entre los árboles. Desde el punto de observación, toma un plano completo y luego mira cómo el agua se deshace en el descenso. La pared húmeda se disfruta desde el acceso firme.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Alejandría."
       },
       "en": {
         "name": "Sabina Waterfall",
@@ -2918,7 +3081,9 @@
         "extraA": "Use a firm bank out of the channel and move back if the level begins to rise.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Use a vertical frame with vegetation along the edges to show the height.",
-        "caption": "Sabina Waterfall"
+        "caption": "Sabina Waterfall",
+        "observation": "In Remolino, look for the opening between the trees to take in the full height of the waterfall. From the viewpoint, frame the whole fall first and then watch the water break apart on the way down. View the wet rock face from the firm approach.",
+        "managementContext": "Cornare is the regional environmental authority in Alejandría."
       },
       "zh": {
         "name": "萨维纳瀑布",
@@ -2932,14 +3097,17 @@
         "extraA": "站在河道外稳固的岸上，水位开始上涨时及时后退。",
         "photoQ": "站在哪里拍照？",
         "photo": "用竖幅表现高度，让草木保留在画面两边。",
-        "caption": "萨维纳瀑布"
+        "caption": "萨维纳瀑布",
+        "observation": "到雷莫利诺后，先找树木之间的开口，才容易看清整段落差。站在观景处先拍全景，再看水流下降途中如何散开。在稳固的入口一带看湿润岩壁即可。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "alto-de-cruces": {
     "name": "Alto de Cruces",
     "town": "Alejandría",
-    "map": "Alto de Cruces, Alejandría, Antioquia, Colombia",
+    "map": "Alto de Cruces, Vereda Cruces, Alejandría, Antioquia, Colombia",
     "image": "/oriente/alto-de-cruces.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-alejandria/alto-de-cruces/",
     "credit": "Oriente Antioqueño",
@@ -2958,7 +3126,9 @@
         "extraA": "Acuerda un punto de recogida y cuenta con volver por el mismo sendero antes de que oscurezca.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Usa un plano horizontal que muestre el agua y las laderas, dejando el cielo en segundo plano.",
-        "caption": "Alto de Cruces"
+        "caption": "Alto de Cruces",
+        "observation": "El agua del embalse de San Lorenzo es el mejor punto para ordenar la panorámica. Una vez situado el embalse, desplaza la mirada hacia las laderas vecinas y la parte visible de San Rafael. Para el regreso, guarda la referencia de la vereda Cruces.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Alejandría."
       },
       "en": {
         "name": "Alto de Cruces Viewpoint",
@@ -2972,7 +3142,9 @@
         "extraA": "Arrange a pickup point and allow time to retrace the trail before dark.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Use a wide frame for the water and slopes, giving the sky less space.",
-        "caption": "Alto de Cruces Viewpoint"
+        "caption": "Alto de Cruces Viewpoint",
+        "observation": "San Lorenzo Reservoir is a useful anchor for reading the panorama. Once you spot the water, follow the neighbouring slopes toward the visible part of San Rafael. Save the Cruces hamlet as a reference for the return.",
+        "managementContext": "Cornare is the regional environmental authority in Alejandría."
       },
       "zh": {
         "name": "克鲁塞斯山观景点",
@@ -2986,14 +3158,17 @@
         "extraA": "提前约定接车点，给天黑前原路往返留足时间。",
         "photoQ": "站在哪里拍照？",
         "photo": "用横幅把水面和山坡放进去，天空少留一点。",
-        "caption": "克鲁塞斯山观景点"
+        "caption": "克鲁塞斯山观景点",
+        "observation": "用圣洛伦索水库给全景定位。找到水面后，沿相邻山坡看向圣拉斐尔露出的一部分。返程时保留克鲁塞斯村作为定位参照。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "lago-de-perucho": {
     "name": "Lago de Perucho",
     "town": "Alejandría",
-    "map": "Lago de Perucho, Alejandría, Antioquia, Colombia",
+    "map": "Lago de Perucho, Vega urbana del río Nare, Alejandría, Antioquia, Colombia",
     "image": "/oriente/lago-de-perucho.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-alejandria/lago-de-perucho/",
     "credit": "Oriente Antioqueño",
@@ -3012,7 +3187,9 @@
         "extraA": "Desde la zona urbana pide el Lago de Perucho, baja solo por un acceso habilitado y realiza la visita desde la orilla antes de regresar al centro.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Busca los reflejos de la vegetación desde una posición seca y baja en la orilla.",
-        "caption": "Lago de Perucho"
+        "caption": "Lago de Perucho",
+        "observation": "Desde la vega urbana, fija la vista primero en el agua quieta y luego en el paisaje fluvial del Nare. Los reflejos de la vegetación resultan más fáciles de ver desde una orilla baja. Pregunta en el acceso por las actividades habilitadas ese día.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Alejandría."
       },
       "en": {
         "name": "Perucho Lake",
@@ -3026,7 +3203,9 @@
         "extraA": "From town ask for Lago de Perucho, use an open approach and visit from the bank before returning to the centre.",
         "photoQ": "Where should I frame the photo?",
         "photo": "Look for reflections from a low, dry position on the bank.",
-        "caption": "Perucho Lake"
+        "caption": "Perucho Lake",
+        "observation": "From the urban floodplain, look at the still lake first, then at the surrounding Nare river landscape. Plant reflections are easier to see from a low bank. Ask at the entrance which activities are open that day.",
+        "managementContext": "Cornare is the regional environmental authority in Alejandría."
       },
       "zh": {
         "name": "佩鲁乔湖",
@@ -3040,14 +3219,17 @@
         "extraA": "从镇区问佩鲁乔湖的入口，只走开放路段，在岸边游览后回镇中心。",
         "photoQ": "站在哪里拍照？",
         "photo": "在干燥的岸边用稍低角度找植物倒影。",
-        "caption": "佩鲁乔湖"
+        "caption": "佩鲁乔湖",
+        "observation": "到镇区河漫地，先看平静的湖，再看纳雷河塑造的周边景观。岸边较低的位置更容易看见草木倒影。到入口再问当天开放的活动。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   },
   "cavernas-rio-san-lorenzo": {
     "name": "Cavernas del río San Lorenzo",
     "town": "Alejandría",
-    "map": "Cavernas del río San Lorenzo, Alejandría, Antioquia, Colombia",
+    "map": "Cavernas del río San Lorenzo, Vereda San Lorenzo, Alejandría, Antioquia, Colombia",
     "image": "/oriente/cavernas-rio-san-lorenzo.jpg",
     "source": "https://orienteantioqueno.com/turismo-en-alejandria/cavernas-rio-san-lorenzo/",
     "credit": "Oriente Antioqueño",
@@ -3066,7 +3248,9 @@
         "extraA": "Acuerda un punto de recogida y cuenta con volver por el mismo sendero antes de que oscurezca.",
         "photoQ": "¿Desde dónde hago la foto?",
         "photo": "Desde fuera encuadra dos o tres rocas superpuestas para explicar visualmente la formación.",
-        "caption": "Cavernas del río San Lorenzo"
+        "caption": "Cavernas del río San Lorenzo",
+        "observation": "En El Chere, observa los puntos donde se apoyan los bloques redondeados y los huecos que dejan entre ellos. Ese detalle permite reconocer el organal desde el exterior. Si la ribera está mojada o crece el río, quédate en el punto firme del acceso.",
+        "managementContext": "Cornare es la autoridad ambiental regional en Alejandría."
       },
       "en": {
         "name": "San Lorenzo River Boulder Caves",
@@ -3080,7 +3264,9 @@
         "extraA": "Arrange a pickup point and allow time to retrace the trail before dark.",
         "photoQ": "Where should I frame the photo?",
         "photo": "From outside, frame two or three overlapping boulders to show how the formation works.",
-        "caption": "San Lorenzo River Boulder Caves"
+        "caption": "San Lorenzo River Boulder Caves",
+        "observation": "At El Chere, look for the places where rounded boulders rest against one another and the gaps they leave. That is how to recognise the rock formation from outside. If the bank is wet or the river rises, remain on firm ground at the approach.",
+        "managementContext": "Cornare is the regional environmental authority in Alejandría."
       },
       "zh": {
         "name": "圣洛伦索河叠石洞穴",
@@ -3094,8 +3280,11 @@
         "extraA": "提前约定接车点，给天黑前原路往返留足时间。",
         "photoQ": "站在哪里拍照？",
         "photo": "从外侧框入两三块相叠的巨石，看清空隙是怎样形成的。",
-        "caption": "圣洛伦索河叠石洞穴"
+        "caption": "圣洛伦索河叠石洞穴",
+        "observation": "在埃尔切雷看圆石彼此叠压的位置，以及石块之间留下的空隙。从外侧就能辨认这种叠石地貌。岸边湿滑或涨水时，留在入口的稳固地面。",
+        "managementContext": "科尔纳雷（Cornare）是这一市镇的区域环境主管机构。"
       }
-    }
+    },
+    "managementSource": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=68473"
   }
 }

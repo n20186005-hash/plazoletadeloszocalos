@@ -48,8 +48,17 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
     en: ['How much time should I allow?', 'How do I check access for my visit?', 'Visitor advice'],
     zh: ['游览需预留多长时间？', '当天参观如何安排？', '游览建议'],
   }[lang];
+  const aboutLabels={
+    es: {about:'Acerca de', manager:'Gestión y acceso', observe:'En qué fijarse', approach:'Punto de llegada', conditions:'Antes de salir', link:'Información de gestión y acceso'},
+    en: {about:'About', manager:'Management and access', observe:'What to look for', approach:'Visitor approach', conditions:'Before setting out', link:'Management and access information'},
+    zh: {about:'关于', manager:'管理主体与参观范围', observe:'现场观察重点', approach:'到达与入口', conditions:'游览须知', link:'管理与参观信息'},
+  }[lang];
   const duration=`${c.minutes} ${minutes}`;
   const faq=[[c.q,c.a],[c.extraQ,c.extraA],[c.photoQ,c.photo],[visitLabels[0],duration],[visitLabels[1],hours]];
+  if (c.observation) {
+    const q={es:'¿En qué detalle vale la pena detenerse?',en:'What detail is worth stopping for?',zh:'到了现场最值得停下来观察什么？'}[lang];
+    faq.push([q,firstSentence(c.observation)]);
+  }
   const url=`${SITE_URL}/${lang}/${slug}`;
   const pageData={
     '@context':'https://schema.org', '@type':'WebPage', url, name:c.name, inLanguage:lang,
@@ -61,7 +70,8 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
     },
   };
   const steps=c.walk.split(/(?:\s*→\s*|(?<=[.!?])\s+|(?<=。))/u).filter(Boolean);
-  if (!c.features && steps.length === 1) steps.unshift(c.address);
+  if (c.observation) steps.unshift(`${aboutLabels.approach} · ${c.address}`);
+  else if (!c.features && steps.length === 1) steps.unshift(c.address);
   if (c.finish) steps.push(c.finish);
   const data={'@context':'https://schema.org','@type':'FAQPage',mainEntity:faq.map(([name,answer])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text:answer}}))};
   const related=relatedPlaces(c.town,slug);
@@ -75,16 +85,33 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
         <div className="flex flex-wrap gap-5 mb-3"><a className="underline" href={dest}>{map}</a><a className="underline" href={reviewDest}>{rating?.summary ?? reviews}</a></div>
         <p>{open} · {firstSentence(hours)}</p></header>
       <section className="rounded-2xl p-6 sm:p-8 mb-10" style={{background:'var(--bg-tertiary)'}}>
-        <h2 className="font-display text-2xl font-semibold mb-4">{explore} {c.name}</h2><p>{c.features ? `${entry} ${c.features}` : entry}</p>
-        <h3 className="font-semibold mt-5 mb-2">{management}</h3><p>{c.manager}</p>
+        <h2 className="font-display text-2xl font-semibold mb-4">{c.observation ? aboutLabels.about : explore}{lang==='zh' ? '' : ' '}{c.name}</h2>
+        {c.observation ? <>
+          <h3 className="font-semibold mb-2">{aboutLabels.manager}</h3>
+          {c.managementContext && <p className="mb-2">{c.managementContext}</p>}
+          <p>{c.manager}</p>
+          <p className="mt-3">{c.body}</p>
+          {c.managementSource && <a className="underline text-sm inline-block mt-3" href={c.managementSource}>{aboutLabels.link}</a>}
+        </> : <>
+          <p>{c.features ? `${entry} ${c.features}` : entry}</p>
+          <h3 className="font-semibold mt-5 mb-2">{management}</h3><p>{c.manager}</p>
+        </>}
       </section>
       <Section title={visitLabels[2]}><p>{c.tip ?? p.access}</p></Section>
       <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,c.address],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,p.price]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
       <Section title={open}><p>{hours}</p></Section>
       <Section title={tickets}><p>{p.price}</p></Section>
-      <Section title={transport}><p>{arrival}</p><p>{c.address}</p><p>{entry}</p></Section>
-      <Section title={history}><p>{c.body}</p></Section>
+      <Section title={transport}>
+        <p>{arrival}</p>
+        <p>{c.observation && <strong>{aboutLabels.approach} · </strong>}{c.address}</p>
+        <p>{entry}</p>
+        {c.observation && <a className="underline" href={dest}>{map} · {c.localName}</a>}
+      </Section>
+      <Section title={history}>
+        {c.observation ? <><h3 className="font-semibold">{aboutLabels.observe}</h3><p>{c.observation}</p></> : <p>{c.body}</p>}
+      </Section>
       <Section title={route}><ol className="list-decimal pl-6 space-y-2">{steps.map((step,index)=><li key={index}>{step}</li>)}</ol></Section>
+      {c.observation && <Section title={aboutLabels.conditions}><p>{p.access}</p></Section>}
       <Section title={spots}><p>{c.photo}</p></Section>
       <Section title={lodging}><p>{sleep}</p></Section>
       <Section title={gallery}>{c.photos.map((src,i)=><figure key={src}><img className="w-full rounded-xl" src={src} alt={c.caption === c.name ? `${c.caption} · ${town}` : `${c.caption} · ${c.name} (${i+1})`} loading="lazy"/><figcaption className="text-sm mt-2">{c.caption} · {town}{c.credit ? ` · ${photograph} · ${c.credit}`:''}</figcaption></figure>)}</Section>
