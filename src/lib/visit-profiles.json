@@ -3,19 +3,19 @@
     "es": {
       "kind": "Museo y colección",
       "hours": "Consulta la recepción para conocer las salas abiertas, la última admisión y las visitas de grupo.",
-      "price": "No se ha confirmado una tarifa vigente para la colección. Pregunta en recepción antes de entrar o reservar visita guiada.",
+      "price": "Pregunta en recepción antes de entrar o reservar visita guiada.",
       "access": "Comprueba con recepción si hay desniveles entre la calle y las salas."
     },
     "en": {
       "kind": "Museum and collection",
       "hours": "Contact reception for open galleries, last entry and arrangements for groups.",
-      "price": "No current admission price has been confirmed for the collection. Ask reception before entering or booking a guide.",
+      "price": "Ask reception before entering or booking a guide.",
       "access": "Check with reception about changes of level between the street and the galleries."
     },
     "zh": {
       "kind": "博物馆与馆藏",
       "hours": "向接待处确认当天开放展室、最后入馆时间和团体安排。",
-      "price": "目前没有核实到馆藏参观的现行票价。进馆或预约讲解前向接待处询价。",
+      "price": "进馆或预约讲解前向接待处询价。",
       "access": "从街面到展室是否有高差，可在预约时向馆方确认。"
     }
   },
@@ -23,19 +23,19 @@
     "es": {
       "kind": "Parque recreativo",
       "hours": "Confirma con la administración la apertura del recinto y de sus instalaciones antes de desplazarte.",
-      "price": "La tarifa del recinto no está confirmada. Pregunta por separado por entradas y actividades comerciales.",
+      "price": "Pregunta por separado por entradas y actividades comerciales.",
       "access": "El acceso a los recorridos y servicios depende de las zonas habilitadas ese día."
     },
     "en": {
       "kind": "Recreation park",
       "hours": "Confirm opening of the grounds and individual facilities with park staff before travelling.",
-      "price": "The current grounds admission charge is unconfirmed. Ask separately about entry and commercial activities.",
+      "price": "Ask separately about entry and commercial activities.",
       "access": "Day-to-day access depends on the paths and facilities open to visitors."
     },
     "zh": {
       "kind": "游憩园区",
       "hours": "出发前向园区确认主入口和独立设施的开放时段。",
-      "price": "尚未确认园区现行票价，入园和商业活动应分别询价。",
+      "price": "入园和园内收费活动分别向入口询价。",
       "access": "步道和附属设施以当日允许进入的范围为准。"
     }
   },
@@ -63,19 +63,19 @@
     "es": {
       "kind": "Templo católico",
       "hours": "La apertura interior depende de la parroquia y del culto. Confirma el acceso antes de una visita de arte o arquitectura.",
-      "price": "No hay tarifa turística vigente verificada. Consulta al personal si se trata de visita con guía o de un concierto.",
+      "price": "Consulta al personal si se trata de visita con guía o de un concierto.",
       "access": "Durante el culto observa desde el exterior y consulta antes de fotografiar dentro."
     },
     "en": {
       "kind": "Catholic church",
       "hours": "The parish opens the interior around worship. Confirm access before making a special visit for art or architecture.",
-      "price": "A current visitor fee has not been verified. Ask staff about guided visits or special concert admission.",
+      "price": "Ask staff about guided visits or special concert admission.",
       "access": "During worship view the building from outside. Ask before taking photographs indoors."
     },
     "zh": {
       "kind": "天主教堂",
       "hours": "内部随堂区礼仪开放。专程看艺术品或建筑内部时，出发前先向堂区确认。",
-      "price": "未核实到现行旅游参观价格。导览或音乐会是否收费应向现场确认。",
+      "price": "导览或音乐会是否收费应向现场确认。",
       "access": "礼仪期间从外面观看，进堂拍照先征求同意。"
     }
   },
@@ -103,19 +103,19 @@
     "es": {
       "kind": "Infraestructura hidroeléctrica",
       "hours": "No hay horario turístico garantizado para el vertedero. Consulta los avisos de EPM y las condiciones del mirador.",
-      "price": "No se ha verificado entrada para visitar las instalaciones; observar desde un acceso autorizado no equivale a una visita técnica.",
+      "price": "Para visitas técnicas a las instalaciones, consulta con el operador.",
       "access": "La descarga puede cambiar. No entres al canal ni cruces barreras."
     },
     "en": {
       "kind": "Hydroelectric spillway",
       "hours": "The spillway has no guaranteed visitor schedule. Check EPM notices and whether the viewpoint is accessible.",
-      "price": "No admission arrangement for the plant has been verified. A view from an authorised access point does not include a technical tour.",
+      "price": "Ask the operator about technical tours of the facilities.",
       "access": "Discharge can change. Keep out of the channel and behind barriers."
     },
     "zh": {
       "kind": "水电泄洪设施",
       "hours": "泄洪设施没有可保证的旅游开放时段，应留意 EPM 公告和观景点当日通行情况。",
-      "price": "未核实到内部参观票务，从允许停留的位置观看不包含设施参观。",
+      "price": "设施参观及费用可向运营方询问。",
       "access": "泄流量会变化，禁止进入水道或越过护栏。"
     }
   },
@@ -143,19 +143,19 @@
     "es": {
       "kind": "Santuario rural",
       "hours": "Confirma con los custodios el horario de culto y el acceso por carretera antes de ir a El Marial.",
-      "price": "No hay tarifa vigente de visita confirmada. Acuerda aparte el transporte rural de ida y regreso.",
+      "price": "Acuerda aparte el transporte rural de ida y regreso.",
       "access": "Utiliza el acceso señalado al santuario; las rocas no forman un itinerario de escalada."
     },
     "en": {
       "kind": "Rural shrine",
       "hours": "Confirm worship times and road access with the custodians before travelling to El Marial.",
-      "price": "A current visitor fee is unconfirmed. Arrange rural transport and the return fare separately.",
+      "price": "Arrange rural transport and the return fare separately.",
       "access": "Follow the marked approach to the shrine. The rocks are outside the visitor walking route."
     },
     "zh": {
       "kind": "乡村圣地",
       "hours": "前往埃尔马里亚尔前，与看护方核对礼拜时段和乡村道路情况。",
-      "price": "未核实到现行参观费，乡村往返交通另行议价。",
+      "price": "乡村往返交通另行议价。",
       "access": "沿标明的入口走到圣龛，游览不用攀岩。"
     }
   },
@@ -203,19 +203,19 @@
     "es": {
       "kind": "Embalse hidroeléctrico",
       "hours": "Confirma desde San Rafael qué acceso de ribera está autorizado y la hora de recogida; no hay horario único para las fincas.",
-      "price": "No existe una tarifa única verificada para las orillas. Consulta al titular del acceso y al transportista por separado.",
+      "price": "Consulta al titular del acceso y al transportista por separado.",
       "access": "Las instalaciones y terrenos privados tienen límites propios. No des por autorizado el baño ni el acceso por cualquier finca."
     },
     "en": {
       "kind": "Hydroelectric reservoir",
       "hours": "Confirm an authorised shoreline access and pickup time in San Rafael. Properties around the water have different arrangements.",
-      "price": "There is no verified single shoreline tariff. Ask the access owner and transport provider separately.",
+      "price": "Ask the access owner and transport provider separately.",
       "access": "Plant infrastructure and private land have their own boundaries. Confirm permission before entering land or the water."
     },
     "zh": {
       "kind": "水电水库",
       "hours": "在圣拉斐尔先确认允许进入的岸段和接车时间，不同地块各有安排。",
-      "price": "沿岸没有可核实的统一票价，分别向岸边土地管理者和司机询价。",
+      "price": "分别向岸边入口管理方和司机询价。",
       "access": "机组设施与私人土地有独立边界，进地块或水域前必须确认许可。"
     }
   },
@@ -277,6 +277,86 @@
       "hours": "前往埃尔莫罗前向业者确认营业时段，镇内历史博物馆的时间表不适用于这里。",
       "price": "先询问入内与消费条件，乘船交通另付。",
       "access": "进村前确认乡道至建筑的通行情况。"
+    }
+  },
+  "trail": {
+    "es": {
+      "kind": "Sendero o paisaje rural",
+      "hours": "Haz la visita de día y consulta el acceso local antes de salir.",
+      "price": "Pregunta en el acceso por el paso, el estacionamiento y los servicios de guía.",
+      "access": "Usa calzado con agarre y regresa al punto de llegada por la ruta autorizada."
+    },
+    "en": {
+      "kind": "Trail or rural landscape",
+      "hours": "Visit in daylight and ask locally about access before setting out.",
+      "price": "Ask at the entrance about access, parking and guide charges.",
+      "access": "Wear shoes with traction and return to your drop-off along the permitted route."
+    },
+    "zh": {
+      "kind": "乡野步道或自然景观",
+      "hours": "安排白天到访，出发前向当地询问通行情况。",
+      "price": "到入口分别询问通行、停车和向导费用。",
+      "access": "穿防滑鞋，沿允许通行的原路回到下车点。"
+    }
+  },
+  "river": {
+    "es": {
+      "kind": "Río, poza o cascada",
+      "hours": "Programa el recorrido de día y consulta el estado del acceso y del río antes de salir.",
+      "price": "Pregunta por el acceso, el parqueadero y el guía en el punto de llegada.",
+      "access": "Observa desde terreno firme. Si llueve río arriba o sube el nivel del agua, aléjate del cauce."
+    },
+    "en": {
+      "kind": "River, pool or waterfall",
+      "hours": "Visit in daylight and ask about access and river conditions before setting out.",
+      "price": "Ask about access, parking and guides at the drop-off point.",
+      "access": "Watch from firm ground. Move away from the channel if it rains upstream or the water rises."
+    },
+    "zh": {
+      "kind": "河流、水潭或瀑布",
+      "hours": "安排白天到访，出发前询问路况和水情。",
+      "price": "到下车点分别询问通行、停车和向导费用。",
+      "access": "在稳固地面观景。上游降雨或水位上涨时，远离河道。"
+    }
+  },
+  "visitation": {
+    "es": {
+      "kind": "Monasterio de clausura",
+      "hours": "Organiza la parada exterior con luz natural y pregunta a la comunidad por su atención a visitantes.",
+      "price": "Pregunta directamente a la comunidad por productos o servicios para visitantes.",
+      "access": "Respeta la clausura y utiliza solo los espacios abiertos a visitantes."
+    },
+    "en": {
+      "kind": "Enclosed monastery",
+      "hours": "Plan the exterior stop in daylight and ask the community about visitor arrangements.",
+      "price": "Ask the community directly about products or services for visitors.",
+      "access": "Respect the enclosure and use only areas open to visitors."
+    },
+    "zh": {
+      "kind": "隐修院",
+      "hours": "建议白天看外观，到访安排可向修女团体询问。",
+      "price": "如需购买物品或使用来访服务，直接询问修女团体。",
+      "access": "遵守隐修区边界，只在开放区域停留。"
+    }
+  },
+  "riverbridge": {
+    "es": {
+      "kind": "Puente sobre el río Nare",
+      "hours": "Programa la parada de día y comprueba el paso en el acceso.",
+      "price": "Pregunta al transportista por el coste de ida y regreso.",
+      "access": "Deja el tablero libre y observa desde un punto firme."
+    },
+    "en": {
+      "kind": "Bridge over the Nare River",
+      "hours": "Plan a daylight stop and check crossing conditions on arrival.",
+      "price": "Ask your driver for the round-trip fare.",
+      "access": "Keep the bridge deck clear and view it from firm ground."
+    },
+    "zh": {
+      "kind": "纳雷河桥梁",
+      "hours": "安排白天到访，到入口确认通行情况。",
+      "price": "往返接驳费用向司机询问。",
+      "access": "让出桥面通道，在稳固地面观景。"
     }
   }
 }
