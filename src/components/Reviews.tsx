@@ -1,9 +1,11 @@
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { placeReview, zocalosMaps } from '@/lib/place-reviews';
+import type { Language } from '@/lib/regional';
 
 export default function Reviews() {
   const t = useTranslations('reviews');
   const tHero = useTranslations('hero');
-  const mapsUrl = 'https://maps.app.goo.gl/sR2JPeqT844vKHFr8';
+  const rating = placeReview('zocalos-de-guatape', useLocale() as Language)!;
 
   return (
     <section id="reviews" className="section-padding">
@@ -54,14 +56,14 @@ export default function Reviews() {
               {tHero('rating')} / 5
             </p>
             <p className="text-sm" style={{ color: 'var(--text-secondary)' }}>
-              {t('ratingNote', { count: tHero('reviewCount') })}
+              <a className="underline" href={rating.source}>{rating.label}</a>
             </p>
           </div>
         </div>
 
         <div className="flex justify-center">
           <a
-            href={mapsUrl}
+            href={zocalosMaps}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-medium transition-all"

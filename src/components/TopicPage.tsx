@@ -1,5 +1,7 @@
 import { TOPICS, SITE_URL, type Topic, type TopicSlug } from '@/lib/topics';
 import { VISIT_DETAILS, mapLink } from '@/lib/visit-details';
+import { placeReview, zocalosMaps } from '@/lib/place-reviews';
+import { listing, relatedPlaces } from '@/lib/regional';
 import { useTranslations } from 'next-intl';
 
 type Locale = 'es' | 'en';
@@ -8,6 +10,8 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
   const t = useTranslations('topicUi');
   const c = topic[locale];
   const detail = VISIT_DETAILS[topic.slug];
+  const rating = placeReview(topic.slug, locale);
+  const reviewsUrl = topic.slug === 'zocalos-de-guatape' ? zocalosMaps : mapLink(detail.mapQuery);
   const homeUrl = `${SITE_URL}/${locale}`;
   const topicUrl = `${SITE_URL}/${locale}/${topic.slug}`;
   const isRock = topic.slug === 'piedra-del-penol';
@@ -55,6 +59,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
   };
 
   const related = TOPICS.filter((t) => t.slug !== topic.slug) as Topic[];
+  const nearby = relatedPlaces('Guatapé', topic.slug);
 
   return (
     <>
@@ -112,8 +117,8 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
             {t('viewMap')}
           </a>
 
-          <a href={mapLink(detail.mapQuery)} target="_blank" rel="noopener noreferrer" className="inline-flex ml-0 sm:ml-4 underline font-semibold mb-12" style={{ color: 'var(--accent)' }}>
-            {t('reviewsLink')}
+          <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex ml-0 sm:ml-4 underline font-semibold mb-12" style={{ color: 'var(--accent)' }}>
+            {rating?.summary ?? t('reviewsLink')}
           </a>
 
           <section className="rounded-2xl p-6 sm:p-8 mb-12" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
@@ -227,7 +232,8 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
           <section className="mb-12 rounded-xl p-6" style={{ background: 'var(--bg-secondary)', border: '1px solid var(--border-color)' }}>
             <h2 className="font-display text-2xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{t('visitorReviews')}</h2>
             <p className="leading-relaxed mb-3" style={{ color: 'var(--text-secondary)' }}>{t('reviewNotice')}</p>
-            <a href={mapLink(detail.mapQuery)} target="_blank" rel="noopener noreferrer" className="font-semibold underline" style={{ color: 'var(--accent)' }}>{t('readReviews')}</a>
+            {rating && <p className="mb-3">{rating.summary} · <a className="underline" href={rating.source}>{rating.label}</a></p>}
+            <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold underline" style={{ color: 'var(--accent)' }}>{t('readReviews')}</a>
           </section>
 
           <section className="mb-10">
@@ -267,6 +273,11 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
               {t('related')}
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              {nearby.map(slug => (
+                <a key={slug} href={`/${locale}/${slug}`} className="rounded-xl p-4 underline" style={{ background: 'var(--bg-secondary)' }}>
+                  {listing(slug, locale).name}
+                </a>
+              ))}
               {related.map((t) => (
                 <a
                   key={t.slug as TopicSlug}
