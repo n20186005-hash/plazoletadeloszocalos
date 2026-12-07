@@ -49,6 +49,7 @@ export const TOPICS: Topic[] = [
         { question: '¿Es lo mismo que la Calle del Recuerdo?', answer: 'Son referencias turísticas muy próximas que a veces aparecen asociadas. La Calle del Recuerdo destaca por su memoria y sus fachadas; la Calle de las Sombrillas se busca por su cubierta de paraguas.' },
         { question: '¿Hay que pagar para hacer fotos?', answer: 'No hay boleto para caminar por el espacio público. Respeta la privacidad y los servicios de comercios privados.' },
         { question: '¿Cuánto tiempo se necesita?', answer: 'Calcula 20–40 minutos para observar los detalles y tomar fotos; añade tiempo para la Plazoleta y la Calle del Recuerdo.' },
+        { question: '¿Puedo visitar la calle con un cochecito?', answer: 'La calle es corta, pero tiene adoquines. Entra desde la plazoleta, mantente en el tramo más llano y vuelve por el mismo lado si el firme está mojado.' },
       ],
     },
     en: {
@@ -70,6 +71,7 @@ export const TOPICS: Topic[] = [
         { question: 'Is it the same as Calle del Recuerdo?', answer: 'They are neighboring sightseeing references sometimes mentioned together. Calle del Recuerdo is known for heritage facades, while Umbrella Street is identified by its overhead decorations.' },
         { question: 'Is Umbrella Street free?', answer: 'There is no admission fee for a stroll on the public lane; purchases from nearby shops are separate.' },
         { question: 'How long should I spend here?', answer: 'Allow roughly 20–40 minutes for details and photos, plus time for the adjacent square and Calle del Recuerdo.' },
+        { question: 'Can I visit with a stroller?', answer: 'The street is short but cobbled. Enter from Zócalos Plaza, stay on the flatter stretch and return the same way if the cobbles are wet.' },
       ],
     },
   },
@@ -141,6 +143,7 @@ export const TOPICS: Topic[] = [
           answer:
             'La temporada seca (diciembre a febrero y junio a agosto) suele tener mejor clima, aunque Guatapé se visita todo el año.',
         },
+        { question: '¿Qué paradas elijo si prefiero evitar las escaleras?', answer: 'Empieza ante la iglesia del Parque Principal y baja al malecón por una calle sin escalones. Mira los relieves de la Plazoleta desde abajo y deja la subida al Peñón fuera de ese paseo.' },
       ],
     },
     en: {
@@ -209,6 +212,7 @@ export const TOPICS: Topic[] = [
           answer:
             'The dry season (December to February and June to August) usually has better weather, though Guatapé is visited year-round.',
         },
+        { question: 'Which stops work if I want to avoid stairs?', answer: 'Start opposite the church at Main Park and take a street without steps down to the waterfront. View the Zócalos Plaza reliefs from the foot of its stairs and keep the rock climb off this walk.' },
       ],
     },
   },
@@ -265,6 +269,7 @@ export const TOPICS: Topic[] = [
           answer:
             'No es necesario; las calles son de libre acceso y se recorren caminando por cuenta propia.',
         },
+        { question: '¿Se ven los zócalos sin subir las escaleras?', answer: 'Sí. Quédate en la parte baja de la plaza para ver los primeros peldaños y los paneles que bordean las fachadas. Después sigue a la Calle del Recuerdo para ver más relieves a pie de calle.' },
       ],
     },
     en: {
@@ -318,6 +323,7 @@ export const TOPICS: Topic[] = [
           answer:
             'Not really; the streets are open to the public and can be walked on your own.',
         },
+        { question: 'Can I see the panels without climbing the stairs?', answer: 'Yes. Stay on the lower plaza to see the first painted steps and the panels along the facades. Then continue to Calle del Recuerdo for more reliefs at street level.' },
       ],
     },
   },
@@ -369,6 +375,7 @@ export const TOPICS: Topic[] = [
           answer:
             'Mediados de semana y por la mañana suelen tener menos gente que los fines de semana.',
         },
+        { question: '¿Cómo organizo el paseo cuando llueve?', answer: 'Recorre el empedrado despacio y toma los detalles desde un tramo firme, sin refugiarte en puertas particulares. Si el museo está abierto, dedica parte de la visita a sus salas y vuelve a la calle al escampar.' },
       ],
     },
     en: {
@@ -417,6 +424,7 @@ export const TOPICS: Topic[] = [
           answer:
             'Midweek and mornings usually have fewer people than weekends.',
         },
+        { question: 'How should I plan the walk in the rain?', answer: 'Take the cobbles slowly and photograph details from firm ground, keeping private doorways clear. If the museum is open, spend part of the visit inside and return to the street when the rain eases.' },
       ],
     },
   },
@@ -483,6 +491,7 @@ export const TOPICS: Topic[] = [
           answer:
             'Sí, en taxi o moto-taxi desde Guatapé; muchos tours también la incluyen.',
         },
+        { question: '¿Compro una entrada conjunta para la roca y el pueblo?', answer: 'Compra en la taquilla de la roca el acceso a la escalera. El paseo por las calles y plazas públicas de Guatapé es libre. Organiza aparte el traslado de la roca al centro.' },
       ],
     },
     en: {
@@ -546,6 +555,7 @@ export const TOPICS: Topic[] = [
           answer:
             'Yes, by taxi or moto-taxi from Guatapé; many tours also include it.',
         },
+        { question: 'Do I need a combined ticket for the rock and the town?', answer: 'Buy stair access at the rock’s ticket office. Guatapé’s public streets and squares are free to walk. Arrange the ride from the rock to the town center separately.' },
       ],
     },
   },
@@ -563,12 +573,12 @@ export const TOPICS: Topic[] = [
         {
           id: 'bus',
           heading: 'En bus desde el Terminal del Norte',
-          body: 'Desde el Terminal del Norte de Medellín salen buses frecuentes a Guatapé. El viaje dura aproximadamente dos horas, dependiendo del tráfico.',
+          body: 'Desde la Terminal del Norte de Medellín salen buses frecuentes a Guatapé. La estación Caribe de la línea A del metro tiene conexión con la terminal. El viaje por carretera dura unas dos horas. Compra el tiquete para el casco urbano o para el Peñón, según dónde quieras empezar.',
         },
         {
           id: 'carro',
           heading: 'En carro',
-          body: 'Por la autopista, la ruta en carro toma cerca de dos horas. En el pueblo hay zonas de parqueo cerca del centro; llégalo temprano en temporada alta.',
+          body: 'Por la autopista, la ruta en carro toma cerca de dos horas. En el pueblo hay zonas de parqueo cerca del centro. Llega temprano en temporada alta y termina el recorrido a pie.',
         },
         {
           id: 'tour',
@@ -600,8 +610,9 @@ export const TOPICS: Topic[] = [
         {
           question: '¿Dónde se compra el tiquete?',
           answer:
-            'En la terminal de Medellín; confirma horarios y tarifas en fuentes oficiales antes de tu viaje.',
+            'En la Terminal del Norte. Busca la taquilla de Sotrapeñol o la de Sotrasanvicente–Guatapé La Piedra. Al llegar al pueblo, comprueba dónde sale el último bus de regreso.',
         },
+        { question: '¿El acceso a la Piedra y el centro son la misma parada?', answer: 'Son dos puntos de llegada distintos. Para subir primero, pide la parada del Peñón al comprar el tiquete. Para ver las plazas, continúa hasta Guatapé centro y usa el Parque Principal para orientarte.' },
       ],
     },
     en: {
@@ -616,12 +627,12 @@ export const TOPICS: Topic[] = [
         {
           id: 'bus',
           heading: 'By bus from Terminal del Norte',
-          body: 'Frequent buses to Guatapé leave from Medellín’s Terminal del Norte. The trip takes about two hours, depending on traffic.',
+          body: 'Frequent buses to Guatapé leave from Medellín’s North Terminal, connected to Caribe station on metro line A. Allow about two hours on the road. Buy a ticket to the town center or the rock entrance, depending on where you want to start.',
         },
         {
           id: 'carro',
           heading: 'By car',
-          body: 'Via the highway, the drive takes around two hours. In town there is parking near the center; arrive early in high season.',
+          body: 'Via the highway, the drive takes around two hours. In town there is parking near the center. Arrive early in high season and finish the route on foot.',
         },
         {
           id: 'tour',
@@ -653,8 +664,9 @@ export const TOPICS: Topic[] = [
         {
           question: 'Where do you buy the ticket?',
           answer:
-            'At the Medellín terminal; confirm schedules and fares on official sources before your trip.',
+            'At the North Terminal. Look for the Sotrapeñol or Sotrasanvicente–Guatapé La Piedra counter. When you arrive in town, find out where the last return bus leaves from.',
         },
+        { question: 'Are the rock entrance and town center the same bus stop?', answer: 'They are separate stops. If climbing first, ask for the rock stop when buying your ticket. For the squares, stay on to central Guatapé and use Main Park as your landmark.' },
       ],
     },
   },
@@ -667,33 +679,35 @@ export const TOPICS: Topic[] = [
       title: 'Iglesia de Nuestra Señora del Carmen',
       intro: 'La iglesia preside el Parque Principal de Guatapé y sirve de referencia para orientarse por el centro histórico. Su fachada, la plaza y las casas con zócalos permiten observar en un solo paseo la relación entre arquitectura religiosa y vida cotidiana.',
       sections: [
-        { id: 'historia', heading: 'Historia y contexto del templo', body: 'La devoción a Nuestra Señora del Carmen ocupa un lugar importante en el patrimonio religioso local. El edificio se integra en el centro tradicional del municipio; conviene distinguir la historia de la comunidad parroquial de las reformas que pueda haber tenido el templo a lo largo del tiempo.' },
+        { id: 'historia', heading: 'Historia y contexto del templo', body: 'La construcción del templo comenzó en 1865. Su primera etapa se inauguró en 1867, coincidiendo con la erección del municipio. La devoción a Nuestra Señora del Carmen sigue presente en la vida local, y el edificio conserva elementos de distintas etapas constructivas.' },
         { id: 'arquitectura', heading: 'Fachada y espacio urbano', body: 'Observa la composición simétrica del frente, las torres y el acceso principal. Desde la plaza se aprecia cómo su volumen contrasta con las edificaciones bajas, coloridas y decoradas con zócalos que forman el entorno.' },
-        { id: 'interior', heading: 'Qué observar durante la visita', body: 'Si hay acceso y no se celebra un oficio, mira la disposición de la nave, la iluminación y los elementos devocionales. Mantén silencio y evita el uso de flash durante las ceremonias.' },
+        { id: 'interior', heading: 'Qué observar durante la visita', body: 'Fuera de los oficios, mira desde el acceso cómo la nave lleva la vista al altar. Busca los zócalos interiores de cemento con motivos romboidales y flores de lis, y compáralos con los relieves de las casas de la plaza. Mantén silencio y guarda el flash.' },
         { id: 'ruta', heading: 'Un paseo cultural desde la plaza', body: 'Empieza frente a la fachada, camina alrededor del Parque Principal, compara los zócalos de las calles contiguas y continúa hacia la Calle del Recuerdo y la Plazoleta de los Zócalos.' },
       ],
       faq: [
         { question: '¿Se puede visitar el interior?', answer: 'Depende de las celebraciones y del horario parroquial. Confirma la apertura en el lugar y respeta los oficios.' },
         { question: '¿Hay que pagar entrada?', answer: 'La observación exterior desde el Parque Principal es gratuita. Las actividades religiosas y eventuales visitas especiales se rigen por las disposiciones de la parroquia.' },
         { question: '¿Cuál es el mejor punto para fotografiar?', answer: 'El frente del Parque Principal permite encuadrar las torres y el conjunto urbano; evita bloquear la entrada.' },
+        { question: '¿Dónde encuentro los zócalos del templo?', answer: 'Durante el horario de visita, fíjate en la parte baja de los muros interiores. Busca los rombos y las flores de lis, y compáralos después con los motivos cotidianos de las fachadas vecinas.' },
       ],
     },
     en: {
-      label: 'Our Lady of Carmen Church',
-      metaTitle: 'Our Lady of Carmen Church, Guatapé: heritage and visitor guide',
+      label: 'Our Lady of Mount Carmel Church',
+      metaTitle: 'Our Lady of Mount Carmel Church, Guatapé: heritage and visitor guide',
       metaDescription: 'Explore Guatapé’s central church: architectural details, historic context, access, photos and a short walking route.',
-      title: 'Our Lady of Carmen Church',
-      intro: 'Facing Guatapé’s Main Park, Our Lady of Carmen Church is a natural landmark for exploring the historic center. Its facade, the square and the surrounding zócalo-covered houses reveal the relationship between religious architecture and everyday town life.',
+      title: 'Our Lady of Mount Carmel Church',
+      intro: 'Facing Guatapé’s Main Park, Our Lady of Mount Carmel Church is a natural landmark for exploring the historic center. Its facade, the square and the surrounding zócalo-covered houses reveal the relationship between religious architecture and everyday town life.',
       sections: [
-        { id: 'historia', heading: 'The church in local history', body: 'Devotion to Our Lady of Carmen forms part of the town’s religious heritage. The church sits at the heart of the traditional center; the history of the parish and any subsequent building alterations are distinct stories worth exploring.' },
+        { id: 'historia', heading: 'The church in local history', body: 'Construction began in 1865, and the first phase opened in 1867, the year Guatapé became a municipality. Devotion to Our Lady of Mount Carmel remains part of local life, and the building preserves features from several construction phases.' },
         { id: 'arquitectura', heading: 'Facade and townscape', body: 'Look at the balanced front elevation, towers and entrance. From the park, the church’s scale contrasts with the lower, brightly painted facades and decorative zócalos around it.' },
-        { id: 'interior', heading: 'Details to notice inside', body: 'If entry is permitted and no service is underway, observe the nave, light and devotional features. Keep quiet and avoid flash photography during ceremonies.' },
+        { id: 'interior', heading: 'Details to notice inside', body: 'Between services, look from the doorway along the nave to the altar. Find the indoor cement panels with diamond and fleur-de-lis motifs, and compare them with the reliefs on houses around the square. Keep voices low and turn off your flash.' },
         { id: 'ruta', heading: 'A cultural walk from the park', body: 'Begin opposite the church facade, stroll around the Main Park, compare zócalos on adjacent streets and continue toward Calle del Recuerdo and Zócalos Plaza.' },
       ],
       faq: [
         { question: 'Can you go inside?', answer: 'Access depends on parish hours and services. Check locally and respect worship activities.' },
         { question: 'Is there an admission fee?', answer: 'Viewing the exterior from the Main Park is free. Parish activities and any special visits follow the church’s own arrangements.' },
         { question: 'Where is the best photo spot?', answer: 'The opposite side of Main Park frames the towers and surrounding streets; do not block the entrance.' },
+        { question: 'Where can I see the church’s decorative panels?', answer: 'During visiting hours, look at the lower interior walls. Find the diamonds and fleur-de-lis, then compare them with the everyday scenes on nearby houses.' },
       ],
     },
   },
@@ -716,6 +730,7 @@ export const TOPICS: Topic[] = [
         { question: '¿El paseo es gratuito?', answer: 'Caminar por los sectores públicos del malecón no requiere boleto; paseos en barco y servicios comerciales tienen tarifas propias.' },
         { question: '¿Cuánto tiempo se necesita?', answer: 'Reserva entre 45 y 90 minutos para caminar y tomar fotos, más tiempo si contratas una actividad acuática.' },
         { question: '¿Cómo llegar desde el centro?', answer: 'El malecón se alcanza a pie desde el Parque Principal y la Plazoleta; utiliza la ubicación específica para elegir la entrada más conveniente.' },
+        { question: '¿Cómo vuelvo del malecón al Parque Principal?', answer: 'Sal por una de las calles públicas que suben desde la avenida del malecón y busca las torres de la iglesia. Si esperas un barco, acuerda antes con el operador el muelle exacto y la hora de encuentro.' },
       ],
     },
     en: {
@@ -735,6 +750,7 @@ export const TOPICS: Topic[] = [
         { question: 'Is the waterfront free?', answer: 'Walking through public promenade areas is free; boat rides and commercial services charge separately.' },
         { question: 'How long should I allow?', answer: 'Allow 45–90 minutes for a stroll and photos, longer if booking an activity on the water.' },
         { question: 'How do I get there from downtown?', answer: 'Walk from the Main Park or Zócalos Plaza, using the dedicated map link to pick a suitable access point.' },
+        { question: 'How do I get back to Main Park from the waterfront?', answer: 'Take a public street uphill from the waterfront road and look for the church towers. If you have a boat booking, agree on the exact pier and meeting time before leaving the shore.' },
       ],
     },
   },

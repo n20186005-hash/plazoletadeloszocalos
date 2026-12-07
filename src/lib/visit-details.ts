@@ -98,12 +98,12 @@ export const VISIT_DETAILS: Record<TopicSlug, VisitDetail> = {
     visitTime: { es: '1½–2 horas, según el ritmo de ascenso', en: '1½–2 hours, depending on climbing pace' },
   },
   'como-llegar-desde-medellin': {
-    place: 'Terminal del Norte de Medellín', address: 'Terminal del Norte, Medellín, Antioquia, Colombia',
-    mapQuery: 'Terminal de Transporte del Norte Medellín Antioquia Colombia',
+    place: 'Terminal del Norte de Medellín', address: 'Carrera 64C #78-580, Terminal del Norte, Medellín, Antioquia, Colombia',
+    mapQuery: 'Terminal del Norte, Carrera 64C #78-580, Medellín, Antioquia, Colombia',
     images: ['/nearby/embalse-guatape.jpg', '/nearby/plazoleta-zocalos.jpg'],
     management: {
-      es: 'La Terminal del Norte es una infraestructura de transporte con su propia administración y compañías operadoras. Las calles y plazas de destino en Guatapé son espacio público municipal; la Piedra del Peñol cuenta con administración privada.',
-      en: 'Medellín’s North Terminal has its own transport administration and bus operators. Streets and squares at the Guatapé destination are municipal public spaces, while El Peñol Rock is privately managed.',
+      es: 'Terminales de Transporte de Medellín S. A. administra la Terminal del Norte. Cada empresa de transporte gestiona sus rutas y vende sus tiquetes. Las calles y plazas de destino en Guatapé son espacio público municipal; la Piedra del Peñol cuenta con administración privada.',
+      en: 'Terminales de Transporte de Medellín S. A. manages the North Terminal. Each bus company operates its own routes and sells its own tickets. Streets and squares at the Guatapé destination are municipal public spaces, while El Peñol Rock is privately managed.',
     },
     highlight: { es: 'El trayecto cruza paisajes de montaña y llega al entorno del embalse. Identifica la terminal de salida, el punto de bajada en Guatapé y el acceso independiente a la roca.', en: 'The route crosses mountain scenery toward the reservoir. Distinguish the departure terminal, Guatapé drop-off and separate access to the rock.' },
     walk: { es: 'Terminal del Norte → Guatapé centro → Parque Principal y Plazoleta → malecón. Para la roca utiliza transporte local y confirma el regreso.', en: 'North Terminal → Guatapé center → Main Park and Zócalos Plaza → waterfront. Arrange local transport to the rock and confirm your return.' },

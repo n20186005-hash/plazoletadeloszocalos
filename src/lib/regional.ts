@@ -1,6 +1,7 @@
 import regional from './regional-places.json';
 import oriente from './nearby-oriente-places.json';
 import nearbyDetails from './nearby-visit-details.json';
+import legacyDetails from './legacy-visit-details.json';
 import chinese from './topics-zh.json';
 import { getTopic, TOPIC_SLUGS } from './topics';
 import { VISIT_DETAILS } from './visit-details';
@@ -26,7 +27,7 @@ function localizeTown(town: string, lang: Language) {
 
 type Copy = {
   name: string; address?: string; town?: string; hours?: string; price?: string; arrival?: string; body: string; walk: string; manager: string; q: string; a: string;
-  features?: string; history?: string; finish?: string; q2?: string; a2?: string; extraQ: string; extraA: string; photo: string; photoQ:string; caption: string; tip?: string; observation?: string; managementContext?: string;
+  features?: string; history?: string; finish?: string; q2?: string; a2?: string; extraQ: string; extraA: string; photo: string; photoQ:string; caption: string; tip?: string; extraTip?: string; observation?: string; managementContext?: string;
 };
 type Entry = {
   name: string; town: string; map: string; image: string; source: string; credit: string; managementSource?: string;
@@ -38,7 +39,7 @@ type Supplement = {
   managementSource?: string;
   extraPhotos?: { src: string; caption: Record<Language, string> }[];
 };
-const supplements: Record<string, Supplement> = nearbyDetails;
+const supplements: Record<string, Supplement> = { ...legacyDetails, ...nearbyDetails };
 const places: Record<string, Entry> = { ...regional, ...oriente };
 export const allSlugs = [...TOPIC_SLUGS, ...Object.keys(places)];
 export const newNearbySlugs = [
@@ -75,7 +76,7 @@ export function contentFor(slug: string, lang: Language) {
   const info = VISIT_DETAILS[old.slug];
   const town = old.slug === 'como-llegar-desde-medellin' ? 'Medellín' : 'Guatapé';
   return {...chinese[old.slug], localName: info.place, address: info.address, town, map: info.mapQuery,
-    photos: info.images, photoCaptions: undefined, source: 'https://turismoguatape.com/', managementSource: undefined, hours: undefined, price: undefined, arrival: undefined, localizedTown: localizeTown(town, lang), observation: undefined, managementContext: undefined, history: undefined, q2: undefined, a2: undefined, credit: ''};
+    photos: info.images, photoCaptions: undefined, source: 'https://turismoguatape.com/', managementSource: undefined, hours: undefined, price: undefined, arrival: undefined, localizedTown: localizeTown(town, lang), observation: undefined, managementContext: undefined, history: undefined, extraTip: undefined, credit: ''};
 }
 export function listing(slug: string, lang: Language) {
   const copy = contentFor(slug, lang);

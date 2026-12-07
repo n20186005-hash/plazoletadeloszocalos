@@ -3,7 +3,7 @@ import { contentFor, listing, relatedPlaces, type Language } from '@/lib/regiona
 import profiles from '@/lib/visit-profiles.json';
 import { SITE_URL } from '@/lib/topics';
 import { placeReview, zocalosMaps } from '@/lib/place-reviews';
-import { planningQuestion, visitFacts } from '@/lib/visit-practical';
+import { planningQuestion, terminalArrival, visitFacts } from '@/lib/visit-practical';
 import { mapLink } from '@/lib/visit-details';
 
 const labels = {
@@ -31,7 +31,8 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   const facts=visitFacts(slug,lang);
   const hours=c.hours ?? facts.hours ?? p.hours;
   const price=c.price ?? facts.price ?? p.price;
-  const arrival=c.arrival ?? (c.profile==='bus' ? c.walk : {
+  const terminal = c.profile === 'bus' ? undefined : terminalArrival(c.town, lang);
+  const arrival=c.arrival ?? (c.profile==='bus' ? c.walk : terminal ?? {
     es:`Desde Medellín organiza el trayecto por carretera hasta ${town}. Antes de salir de la cabecera, muestra al conductor el nombre local «${c.localName}» y acuerda el regreso si te deja fuera del casco urbano.`,
     en:`From Medellín arrange road transport to ${town}. Give the driver the local name “${c.localName}” before leaving town. If dropped outside the urban centre, agree on a return pickup.`,
     zh:`从麦德林出发可走公路前往${town}。接驳前向司机出示当地名称“${c.localName}”，若下车点在镇外，应先约定返程接车地点。`
@@ -71,6 +72,7 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   const planning=planningQuestion(c.profile,lang);
   faq.push([planning.question,planning.answer]);
   faq.push([sectionNames.prep,entry]);
+  faq.push([{ es: '¿Qué gastos debo prever?', en: 'What should I budget for?', zh: '参观有哪些费用要预留？' }[lang], price]);
   const url=`${SITE_URL}/${lang}/${slug}`;
   const pageData={
     '@context':'https://schema.org', '@type':'WebPage', url, name:c.name, inLanguage:lang,
@@ -97,6 +99,8 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
         <div className="flex flex-wrap gap-5 mb-3"><a className="underline" href={dest}>{namedMap}</a><a className="underline" href={reviewDest}>{rating?.summary ?? reviews}</a></div>
         <p>{open} · {firstSentence(hours)}</p></header>
       <Section title={sectionNames.intro}><p>{c.body}</p></Section>
+      <Section title={visitLabels[2]}>{c.tip && <p>{c.tip}</p>}<p>{c.extraTip ?? planning.answer}</p></Section>
+      <Section title={sectionNames.highlights}><p>{c.features ?? firstSentence(c.history ?? c.observation ?? c.body)}</p></Section>
       <section id="about" className="rounded-2xl p-6 sm:p-8 mb-10" style={{background:'var(--bg-tertiary)'}}>
         <h2 className="font-display text-2xl font-semibold mb-4">{aboutLabels.about}{lang==='zh' ? '' : ' '}{c.name}</h2>
         <h3 className="font-semibold mb-2">{aboutLabels.manager}</h3>
@@ -104,13 +108,12 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
         <p>{c.manager}</p>
         <a className="underline text-sm inline-block mt-3" href={c.managementSource ?? c.source}>{aboutLabels.link}</a>
       </section>
-      <Section title={visitLabels[2]}><p>{c.tip ?? planning.answer}</p></Section>
-      <Section title={sectionNames.highlights}><p>{c.features ?? firstSentence(c.history ?? c.observation ?? c.body)}</p></Section>
-      <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,`${c.address} · ${sectionNames.province}`],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,price]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
+      <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,`${c.address} · ${sectionNames.province}`],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,price],[aboutLabels.manager,c.manager]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
       <Section title={open}><p>{hours}</p>{facts.source && <a className="underline" href={facts.source}>{source}</a>}</Section>
       <Section title={tickets}><p>{price}</p></Section>
       <Section title={transport}>
         <p>{arrival}</p>
+        {terminal && !c.arrival && <a href="https://terminalesmedellin.com/rutas-de-transportes/sotrapenol/" className="underline">{lang === 'zh' ? '麦德林北站班车信息' : lang === 'es' ? 'Rutas desde Terminal del Norte' : 'Routes from the North Bus Terminal'}</a>}
         <p><strong>{aboutLabels.approach} · </strong>{c.address}</p>
         <p>{entry}</p>
         <a className="underline" href={dest}>{namedMap}</a>

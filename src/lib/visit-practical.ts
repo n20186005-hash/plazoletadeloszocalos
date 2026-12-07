@@ -4,6 +4,32 @@ type Localized = Record<Language, string>;
 type VisitFacts = { hours?: Localized; price?: Localized; source: string };
 
 const facts: Record<string, VisitFacts> = {
+  'como-llegar-desde-medellin': {
+    hours: {
+      es: 'Sotrapeñol publica salidas desde la taquilla 9 de Terminal del Norte cada 30 minutos, de 5:00 a 20:00. Consulta el regreso al comprar el tiquete.',
+      en: 'Sotrapeñol lists departures every 30 minutes from 5 am to 8 pm at ticket window 9, Terminal del Norte. Check the return time when buying your ticket.',
+      zh: '索特拉佩尼奥尔公司的班车从麦德林北站9号窗口售票，公布发车时段为05:00至20:00，每30分钟一班。购票时一并问清返程班次。',
+    },
+    price: {
+      es: 'La terminal publica COP 20.000 por trayecto de Medellín a Guatapé con Sotrapeñol.',
+      en: 'The terminal lists COP 20,000 for a one-way Sotrapeñol ticket from Medellín to Guatapé.',
+      zh: '北站公布的索特拉佩尼奥尔公司麦德林至瓜塔佩单程票价为20,000哥伦比亚比索。',
+    },
+    source: 'https://terminalesmedellin.com/rutas-de-transportes/sotrapenol/',
+  },
+  'museo-de-los-cristos-y-las-cruces': {
+    hours: {
+      es: 'La ficha de Minciencias indica visita con cita previa en el Museo Histórico y Arqueológico.',
+      en: 'The Minciencias listing says to book your visit to the Historical and Archaeological Museum in advance.',
+      zh: '哥伦比亚科学部的场馆资料列明，历史与考古博物馆须提前预约参观。',
+    },
+    price: {
+      es: 'La ficha del museo indica entrada gratuita.',
+      en: 'The museum listing shows free admission.',
+      zh: '场馆资料列明免费参观。',
+    },
+    source: 'https://apropiaconsentido.minciencias.gov.co/conectar-para-fortalecer/',
+  },
   'parque-comfama-guatape': {
     hours: {
       es: 'Martes a domingo y festivos, 9:00–17:00. Las actividades tienen horarios propios.',
@@ -51,6 +77,18 @@ const facts: Record<string, VisitFacts> = {
 export function visitFacts(slug: string, lang: Language) {
   const current = facts[slug];
   return { hours: current?.hours?.[lang], price: current?.price?.[lang], source: current?.source };
+}
+
+export function terminalArrival(town: string, lang: Language) {
+  if (town !== 'Guatapé' && town !== 'El Peñol' && town !== 'San Rafael') return undefined;
+  const destination = lang === 'zh'
+    ? { 'Guatapé': '瓜塔佩', 'El Peñol': '埃尔佩尼奥尔', 'San Rafael': '圣拉斐尔' }[town]
+    : town;
+  return {
+    es: `En Medellín, compra el tiquete a ${destination} en la taquilla 9 de la Terminal del Norte. Al bajar, usa el acceso indicado abajo para el último tramo. Si el destino está en una vereda, acuerda primero el viaje de regreso.`,
+    en: `In Medellín, buy a ticket to ${destination} at window 9 of the North Bus Terminal. Use the entrance below for the final leg. Arrange the return trip before continuing to a rural site.`,
+    zh: `从麦德林出发，可在北站9号窗口购买前往${destination}的车票。下车后参照下方入口走最后一段。前往村道景点时，先约好返程接驳。`,
+  }[lang];
 }
 
 const openAir = {

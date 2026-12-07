@@ -23,11 +23,11 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
   const ticketText = facts.price ?? t(isRock ? 'rockPrice' : isTransport ? 'transportPrice' : 'publicPrice');
   const routeLabels = locale === 'es' ? {
     intro: 'Explora el lugar', advice: 'Consejos de visita', highlights: 'Lo más destacado',
-    guide: 'Guía de llegada', source: 'Horario y tarifa de Turismo Guatapé',
+    guide: 'Guía de llegada', source: 'Fuente de horarios y tarifas',
     arrivalQuestion: '¿Qué referencia uso para llegar?', accessQuestion: '¿Cómo se organiza el acceso?',
   } : {
     intro: 'Explore the site', advice: 'Visitor advice', highlights: 'Highlights',
-    guide: 'Arrival and directions', source: 'Hours and admission from Guatapé Tourism',
+    guide: 'Arrival and directions', source: 'Opening hours and price source',
     arrivalQuestion: 'What landmark should I use to get there?', accessQuestion: 'How does admission work?',
   };
   const profile = isRock ? 'rock' : isTransport ? 'bus' : isChurch ? 'church' : topic.slug === 'malecon-de-guatape' ? 'bank' : 'square';
@@ -37,6 +37,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
     planning,
     { question: routeLabels.arrivalQuestion, answer: detail.address },
     { question: routeLabels.accessQuestion, answer: detail.access[locale] },
+    { question: locale === 'es' ? '¿Qué debo pagar?' : 'What should I budget for?', answer: ticketText },
   ];
   const routeSteps = detail.walk[locale].split('→').map((step) => step.trim()).filter(Boolean);
 
@@ -129,7 +130,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
             ))}
           </div>
           <a href={mapLink(detail.mapQuery)} target="_blank" rel="noopener noreferrer" className="inline-flex rounded-lg px-5 py-3 font-semibold mb-12" style={{ background: 'var(--accent)', color: 'white' }}>
-            {t('viewMap')}
+            {t('viewMap')} · {c.label}
           </a>
 
           <a href={reviewsUrl} target="_blank" rel="noopener noreferrer" className="inline-flex ml-0 sm:ml-4 underline font-semibold mb-12" style={{ color: 'var(--accent)' }}>
@@ -170,7 +171,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
             <h2 className="font-display text-2xl font-semibold mb-5" style={{ color: 'var(--text-primary)' }}>
               {t('essentials')}
             </h2>
-            <div className="rounded-xl overflow-hidden" style={{ border: '1px solid var(--border-color)' }}>
+            <dl className="rounded-xl overflow-hidden" style={{ border: '1px solid var(--border-color)' }}>
               {[
                 [t('place'), detail.place],
                 [t('location'), detail.address],
@@ -180,11 +181,11 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
                 [t('price'), ticketText],
               ].map(([label, value], index) => (
                 <div key={label} className="grid grid-cols-1 sm:grid-cols-[165px_1fr] gap-1 sm:gap-5 p-4" style={{ background: index % 2 ? 'var(--bg-primary)' : 'var(--bg-secondary)', borderBottom: '1px solid var(--border-color)' }}>
-                  <span className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>{label}</span>
-                  <span className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{value}</span>
+                  <dt className="font-semibold text-sm" style={{ color: 'var(--text-primary)' }}>{label}</dt>
+                  <dd className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{value}</dd>
                 </div>
               ))}
-            </div>
+            </dl>
           </section>
 
           <section className="mb-12 grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -204,7 +205,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
             <h2 className="font-display text-2xl font-semibold mb-4">{t('gettingHere')}</h2>
             {!isTransport && <p>{t('fromMedellin')}</p>}
             <p className="mt-2">{detail.address}</p>
-            <a href={mapLink(detail.mapQuery)} className="underline">{t('viewMap')}</a>
+            <a href={mapLink(detail.mapQuery)} className="underline">{t('viewMap')} · {c.label}</a>
           </section>
 
           {c.sections.map((section) => (
@@ -274,7 +275,7 @@ export default function TopicPage({ topic, locale }: { topic: Topic; locale: Loc
             <h2 className="font-display text-2xl font-semibold mb-4">{routeLabels.guide}</h2>
             <p className="mb-3">{detail.walk[locale]}</p>
             <p className="mb-3" style={{ color: 'var(--text-secondary)' }}>{detail.address}</p>
-            <a href={mapLink(detail.mapQuery)} target="_blank" rel="noopener noreferrer" className="font-semibold underline" style={{ color: 'var(--accent)' }}>{t('openLocation')}</a>
+            <a href={mapLink(detail.mapQuery)} target="_blank" rel="noopener noreferrer" className="font-semibold underline" style={{ color: 'var(--accent)' }}>{t('openLocation')} · {c.label}</a>
           </section>
 
           <section className="mb-10">

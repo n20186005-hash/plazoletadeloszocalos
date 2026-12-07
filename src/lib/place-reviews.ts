@@ -22,6 +22,20 @@ const snapshots: Record<string, typeof zocalos & { publisher?: string; accessed?
     publisher: 'Wanderlog',
     accessed: '2026-12-07',
   },
+  'iglesia-nuestra-senora-del-carmen': {
+    score: '4.8',
+    count: 311,
+    source: 'https://wanderlog.com/place/details/227883/parroquia-nuestra-se%C3%B1ora-del-carmen-guatape',
+    publisher: 'Wanderlog',
+    accessed: '2026-12-07',
+  },
+  'monasterio-de-los-benedictinos': {
+    score: '4.9',
+    count: 711,
+    source: 'https://wanderlog.com/place/details/6301771/monasterio-santa-maria-de-la-epifania',
+    publisher: 'Wanderlog',
+    accessed: '2026-12-07',
+  },
   'piedra-del-penol': {
     score: '4.8',
     count: 56855,

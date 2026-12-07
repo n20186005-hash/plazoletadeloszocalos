@@ -1,0 +1,1073 @@
+{
+  "museo-historico-y-comunitario-de-guatape": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué miro antes de entrar en la primera sala?",
+        "a2": "En la fachada localiza el entramado de madera y el relleno entre las piezas. Luego compara ese modo de construir con los objetos domésticos del interior.",
+        "extraTip": "Reserva unos minutos para ver el museo y los zócalos de la calle como dos partes de la misma visita."
+      },
+      "en": {
+        "q2": "What should I see before entering the first room?",
+        "a2": "Find the wooden framework and the infill between the timbers on the façade. Then compare the building technique with the household objects indoors.",
+        "extraTip": "Allow time for the museum and the street reliefs as two parts of the same visit."
+      },
+      "zh": {
+        "q2": "进第一间展室前先看什么？",
+        "a2": "先找外墙的木骨架和木条之间的填充材料，再入内看展出的家用物件。",
+        "extraTip": "把博物馆和同一条街上的彩绘墙饰放在一起看。"
+      }
+    }
+  },
+  "parque-la-culebra": {
+    "langs": {
+      "es": {
+        "q2": "¿Dónde me detengo si no puedo cruzar la pasarela?",
+        "a2": "Quédate en el primer tramo abierto del sendero. Desde la orilla compara el brazo del embalse con la punta de la segunda península.",
+        "extraTip": "Orienta primero la vista hacia La Viborita antes de avanzar por el sendero."
+      },
+      "en": {
+        "q2": "Where can I pause if I cannot cross the footbridge?",
+        "a2": "Stay on the first open stretch of path. Compare the reservoir inlet with the tip of the second peninsula from the shore.",
+        "extraTip": "Locate La Viborita across the water before continuing along the path."
+      },
+      "zh": {
+        "q2": "不能过步桥时在哪里停留？",
+        "a2": "留在开放的第一段步道，从岸边比较水库支湾和对岸半岛的尖端。",
+        "extraTip": "沿步道前行前，先认出水对面的拉维沃里塔半岛。"
+      }
+    }
+  },
+  "monasterio-de-los-benedictinos": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo recorrer el claustro después de visitar la capilla?",
+        "a2": "La capilla y la tienda tienen accesos de visita propios. Mantente en el recorrido señalizado y deja el claustro para la comunidad.",
+        "extraTip": "Si vienes a un oficio, llega por la capilla; para comprar artesanías, organiza la parada en la tienda aparte."
+      },
+      "en": {
+        "q2": "Can I explore the cloister after visiting the chapel?",
+        "a2": "The chapel and shop have their own visitor access. Follow the marked approach and leave the cloister to the monastery community.",
+        "extraTip": "For worship, plan around the chapel; treat a stop at the craft shop as a separate visit."
+      },
+      "zh": {
+        "q2": "参观礼拜堂后可以去回廊吗？",
+        "a2": "礼拜堂和商店各有访客入口。沿标示路线走，将回廊留给修院团体使用。",
+        "extraTip": "参加礼拜走礼拜堂入口，购买手工艺品可另留一段时间去商店。"
+      }
+    }
+  },
+  "vertedero-santa-rita": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué puedo observar cuando no corre agua?",
+        "a2": "Desde el punto permitido, sigue con la vista la pendiente del aliviadero y el canal de salida. La forma de la obra se distingue sin caudal.",
+        "extraTip": "Sitúate en el punto de observación autorizado y conserva la misma ruta de regreso, lejos del canal."
+      },
+      "en": {
+        "q2": "What is there to see when no water is flowing?",
+        "a2": "From the permitted viewpoint, trace the slope of the spillway and its outlet channel. The shape of the works remains visible without flow.",
+        "extraTip": "Use the authorised viewing point and retrace the same route away from the channel."
+      },
+      "zh": {
+        "q2": "没有水流的时候看什么？",
+        "a2": "从允许停留的位置观察泄洪坡面和出水渠，干燥时也能看清设施轮廓。",
+        "extraTip": "只在开放的观察位置停留，沿原路返回，全程避开泄洪渠。"
+      }
+    }
+  },
+  "parque-principal-guatape": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo enlazo la plaza con la Calle del Recuerdo?",
+        "a2": "Desde el atrio del templo pasa por la fuente y bordea los jardines; continúa por la salida hacia la Calle del Recuerdo.",
+        "extraTip": "Mira primero la iglesia de frente y regresa por el lado opuesto de la plaza para ver cómo se abren las calles laterales."
+      },
+      "en": {
+        "q2": "How do I connect the square with Calle del Recuerdo?",
+        "a2": "From the church forecourt, pass the fountain and skirt the planted beds before taking the exit toward Calle del Recuerdo.",
+        "extraTip": "Face the church first, then return along the opposite side of the square to see where the side streets branch off."
+      },
+      "zh": {
+        "q2": "怎样从主广场接上回忆街？",
+        "a2": "从教堂前庭经过喷泉、绕过花坛，再从通向回忆街的街口离开。",
+        "extraTip": "先正面看教堂，回程走广场另一侧，找一找几条侧街从哪里岔开。"
+      }
+    }
+  },
+  "parque-y-escultura-la-fenix-de-america": {
+    "langs": {
+      "es": {
+        "q2": "¿Por dónde sigo si quiero ver otra pieza del nuevo El Peñol?",
+        "a2": "Después de rodear la escultura por la acera, continúa hacia la plaza El Tomatero. Allí cambia el tema de la reconstrucción urbana al trabajo agrícola.",
+        "extraTip": "Compara primero la silueta frontal con las alas de perfil desde la acera."
+      },
+      "en": {
+        "q2": "Where should I go next for another landmark of the new El Peñol?",
+        "a2": "After circling the sculpture on the pavement, continue toward El Tomatero Square. The focus shifts from rebuilding the town to agricultural work.",
+        "extraTip": "Compare the figure head-on with the sweep of its wings in profile from the pavement."
+      },
+      "zh": {
+        "q2": "还想看新埃尔佩尼奥尔的另一处地标，往哪走？",
+        "a2": "沿人行道绕完凤凰雕塑，再去番茄种植者广场。两处分别表现城镇重建与农业劳动。",
+        "extraTip": "站在人行道先看人物正面，再换到侧面看展开的翅膀。"
+      }
+    }
+  },
+  "museo-historico-de-el-penol": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué empiezo a ver si tengo poco tiempo?",
+        "a2": "En el Centro de Desarrollo Comunitario empieza por las fotografías del casco antiguo. Escoge una calle o edificio y compáralo con los objetos de la sala.",
+        "extraTip": "Distingue el museo del casco nuevo y el recinto de la réplica antes de elegir el destino en el mapa."
+      },
+      "en": {
+        "q2": "What should I see first on a short visit?",
+        "a2": "At the Community Development Centre, start with pictures of the old town. Pick a street or building and compare it with the objects displayed nearby.",
+        "extraTip": "Distinguish the new-town museum from the replica complex before choosing the map destination."
+      },
+      "zh": {
+        "q2": "时间有限，进馆先看哪部分？",
+        "a2": "在社区发展中心先看旧镇照片，选一条街或一栋建筑，再结合附近的物件展陈理解旧镇生活。",
+        "extraTip": "选地图目的地时，先分清新镇历史博物馆和旧镇复建景区。"
+      }
+    }
+  },
+  "casa-museo-viejo-penol": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué le indico al conductor para llegar a la casa?",
+        "a2": "Pide el desvío hacia El Morro en la vía El Peñol–Guatapé y muestra el nombre Casa Museo Viejo Peñol.",
+        "extraTip": "Mira la fachada antes de entrar y busca luego su relación con las fotografías del casco desaparecido."
+      },
+      "en": {
+        "q2": "What should I tell the driver to reach the house?",
+        "a2": "Ask for the turn toward El Morro on the El Peñol–Guatapé road and show the name Casa Museo Viejo Peñol.",
+        "extraTip": "Look at the façade before going inside, then relate the surviving building to the photographs of the lost town centre."
+      },
+      "zh": {
+        "q2": "怎么跟司机说明去这座故居？",
+        "a2": "请司机从埃尔佩尼奥尔至瓜塔佩公路转向埃尔莫罗，并出示故居博物馆的当地名称。",
+        "extraTip": "进门前先看房屋外墙，再把现存建筑和馆内失去的旧镇街景联系起来。"
+      }
+    }
+  },
+  "cruz-del-viejo-penol": {
+    "langs": {
+      "es": {
+        "q2": "¿Desde dónde la busco si no quiero navegar?",
+        "a2": "Ve hasta el mirador de la réplica y mira hacia el embalse. Allí puedes localizar la cruz sin bajar al muelle.",
+        "extraTip": "Busca primero la cruz desde tierra; si quieres acercarte, acuerda el recorrido y el regreso con un operador autorizado."
+      },
+      "en": {
+        "q2": "Where do I look for the cross without going by boat?",
+        "a2": "Walk to the replica village overlook and look out over the reservoir. You can locate the cross without going down to the pier.",
+        "extraTip": "Spot the cross from land first. If you want a closer view, arrange the route and return with an authorised operator."
+      },
+      "zh": {
+        "q2": "不坐船，从哪里找十字架？",
+        "a2": "走到旧镇复建区的观景处，朝水库中望，在岸上就可以寻找十字架。",
+        "extraTip": "先从陆地确认十字架方向，需要靠近时再与正规船家约好路线和返程。"
+      }
+    }
+  },
+  "replica-del-viejo-penol": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué recorrido me ayuda a entender la plaza original?",
+        "a2": "Entra por la plaza recreada, sigue los balcones hasta la iglesia y termina en el mirador, con la cruz del casco inundado frente a ti.",
+        "extraTip": "Dedica una parada al mirador para distinguir los edificios reconstruidos de la ubicación del pueblo bajo el agua."
+      },
+      "en": {
+        "q2": "Which route helps me understand the original square?",
+        "a2": "Enter the recreated square, follow the balconies to the church and finish at the lookout facing the cross over the drowned town.",
+        "extraTip": "Pause at the lookout to distinguish the rebuilt buildings from the location of the town under the water."
+      },
+      "zh": {
+        "q2": "怎样走才能看明白原来的广场格局？",
+        "a2": "从复建广场入内，沿阳台走向教堂，最后到观景处辨认水中标示旧镇位置的十字架。",
+        "extraTip": "在观景处停一停，分清眼前的复建建筑和水下旧镇的位置。"
+      }
+    }
+  },
+  "piedra-de-el-marial": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo veo las dos masas de roca sin subirme?",
+        "a2": "Desde la entrada señalizada camina hasta el santuario y mira el encuentro de las rocas desde un costado del recorrido permitido.",
+        "extraTip": "Deja la subida fuera del plan y usa la vista lateral para reconocer el techo natural del santuario."
+      },
+      "en": {
+        "q2": "How can I see the two rock masses without climbing them?",
+        "a2": "Follow the marked approach to the shrine and look at the meeting point of the rocks from the side of the permitted route.",
+        "extraTip": "Keep the visit at ground level and look from the side to recognise the shrine’s natural canopy."
+      },
+      "zh": {
+        "q2": "不上岩石，怎么看清两块巨石？",
+        "a2": "从标示入口走到圣所，在允许通行的路线侧面观察两块巨石相接的位置。",
+        "extraTip": "全程走地面，从侧面最容易看清巨石为圣所形成的天然顶棚。"
+      }
+    }
+  },
+  "parroquia-nuestra-senora-de-chiquinquira": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué parte del recorrido puedo hacer si hay misa?",
+        "a2": "Observa primero el perfil de roca desde la acera. Regresa a la puerta pública después del oficio para ver el altar.",
+        "extraTip": "Desde El Tomatero, separa la parada exterior del tiempo que quieras dedicar al interior."
+      },
+      "en": {
+        "q2": "What part of the visit works during Mass?",
+        "a2": "Look at the rock-shaped profile from the pavement first. Return to the public door after the service to see the altar.",
+        "extraTip": "From El Tomatero, treat the exterior stop separately from the time you want to spend inside."
+      },
+      "zh": {
+        "q2": "碰到弥撒时可以先看什么？",
+        "a2": "先在人行道看教堂如巨石的外轮廓。礼拜结束后回到公共入口，再看祭坛。",
+        "extraTip": "从番茄种植者广场走来时，把外观停留和室内参观分别安排。"
+      }
+    }
+  },
+  "plaza-el-tomatero": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué parada puedo sumar a pie desde la plaza?",
+        "a2": "Continúa hasta el Templo Roca y compara el espacio comercial de la plaza con el acceso de la iglesia.",
+        "extraTip": "Entra por el lado comercial y localiza la figura del agricultor antes de avanzar por las zonas ajardinadas."
+      },
+      "en": {
+        "q2": "What can I add on foot from the square?",
+        "a2": "Continue to Templo Roca and compare the square’s trading space with the church approach.",
+        "extraTip": "Enter from the commercial side and locate the farmer sculpture before walking along the planted areas."
+      },
+      "zh": {
+        "q2": "从广场步行还能接着去哪？",
+        "a2": "接着走到巨石教堂，对照广场的商业空间与教堂入口。",
+        "extraTip": "从商业街一侧进场，先找到农夫雕像，再沿绿化区域向前走。"
+      }
+    }
+  },
+  "museo-de-los-cristos-y-las-cruces": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo comparo las piezas en una visita breve?",
+        "a2": "Elige una vitrina y fíjate en dos crucifijos de materiales distintos. Luego busca una pieza de otro país para ampliar la comparación.",
+        "extraTip": "Al llegar al centro cultural, pide la sala de Cristos y Cruces por su nombre."
+      },
+      "en": {
+        "q2": "How can I compare pieces on a short visit?",
+        "a2": "Pick one case and look at two crucifixes made from different materials. Then find a piece from another country to widen the comparison.",
+        "extraTip": "At the cultural centre, ask for the Cristos y Cruces gallery by name."
+      },
+      "zh": {
+        "q2": "时间不多时，怎样比较藏品？",
+        "a2": "先在同一个展柜比较两个不同材质的十字架，再找一件来自另一国家的作品作对照。",
+        "extraTip": "到文化中心后，直接询问基督像与十字架展厅。",
+        "walk": "到马里尼亚文化中心后询问十字架展室，先沿一个展柜按材料观察，回程再留意不同国家的作品。"
+      }
+    }
+  },
+  "parroquia-nuestra-senora-de-la-asuncion": {
+    "langs": {
+      "es": {
+        "q2": "¿Desde dónde se entienden mejor las tres naves?",
+        "a2": "Empieza mirando la fachada desde la plaza. Entre celebraciones, sitúate en el acceso público e identifica la nave central y las laterales.",
+        "extraTip": "Mira la simetría de frente antes de acercarte a la puerta central."
+      },
+      "en": {
+        "q2": "Where can I make out the three aisles most easily?",
+        "a2": "Begin with the façade from the square. Between services, stand at the public entrance to identify the main aisle and those on either side.",
+        "extraTip": "Look at the symmetry head-on before approaching the central doorway."
+      },
+      "zh": {
+        "q2": "从哪里能看清三条纵向通道？",
+        "a2": "先从广场看正立面。礼拜间隙走到公共入口，从中间认出中央通道和左右侧廊。",
+        "extraTip": "先正面看建筑的对称关系，再靠近中央大门。",
+        "name": "马里尼亚圣母升天堂"
+      }
+    }
+  },
+  "parque-principal-de-marinilla": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo distingo el homenaje nacional del local?",
+        "a2": "Busca por separado los relieves de Bolívar y el busto de José Joaquín de Hoyos. Lee la placa del busto antes de volver hacia la iglesia.",
+        "extraTip": "Haz la vuelta por el perímetro comercial, dejando una parada para cada monumento."
+      },
+      "en": {
+        "q2": "How do I distinguish the national and local tributes?",
+        "a2": "Find Bolívar’s reliefs and the bust of José Joaquín de Hoyos separately. Read the bust’s plaque before returning toward the church.",
+        "extraTip": "Walk around the commercial perimeter and allow a separate stop for each monument."
+      },
+      "zh": {
+        "q2": "怎样区分全国性和当地的纪念物？",
+        "a2": "分别找到玻利瓦尔的浮雕与何塞·华金·德奥约斯的半身像，读过底座铭牌再回教堂方向。",
+        "extraTip": "沿广场的商业街边走一圈，给两处纪念物各留一次停顿。",
+        "name": "马里尼亚主广场",
+        "body": "广场上的青铜浮雕表现玻利瓦尔，另一座胸像纪念1816年被处决的马里尼亚人何塞·华金·德奥约斯。两组纪念物并读，国家历史与一位本地人的命运便有了区别。",
+        "manager": "马里尼亚市政府管理这处市民广场及公共活动。"
+      }
+    }
+  },
+  "capilla-de-jesus-nazareno": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué puedo observar desde la entrada?",
+        "a2": "Desde el acceso sigue con la mirada las filas de columnas de madera hasta el retablo rojo y dorado. Después acércate a las pinturas si el paso está abierto.",
+        "extraTip": "Empieza por la vista axial desde la puerta y deja los detalles de las pinturas para la segunda pasada."
+      },
+      "en": {
+        "q2": "What can I see from the entrance?",
+        "a2": "From the doorway, follow the rows of timber posts to the red-and-gold altarpiece. Then approach the paintings if the aisle is open.",
+        "extraTip": "Start with the centred view from the doorway and leave the painted details for a second look."
+      },
+      "zh": {
+        "q2": "站在入口就能看到什么？",
+        "a2": "沿木柱的两排线条向里看，可以看到红金色祭坛屏；通道开放时再近看壁画。",
+        "extraTip": "先在门口看纵向构图，第二遍再观察绘画细节。",
+        "walk": "从马里尼亚镇中心步行到小堂公共入口，先沿木柱的方向看向祭坛，再近看墙画。"
+      }
+    }
+  },
+  "parque-lineal-quebrada-la-marinilla": {
+    "langs": {
+      "es": {
+        "q2": "¿Por qué lado camino cuando hay ciclistas?",
+        "a2": "Usa el espacio peatonal junto al cauce; el carril separado es para bicicletas. Cruza solo donde la circulación y el camino lo permitan.",
+        "extraTip": "Empieza junto a la escuela Simona Duque y toma el centro cultural como referencia de llegada."
+      },
+      "en": {
+        "q2": "Where should I walk when cyclists are passing?",
+        "a2": "Use the pedestrian side of the stream. The separate lane is for bikes. Cross where the route and traffic allow.",
+        "extraTip": "Start by Simona Duque school and use the cultural centre as the arrival landmark."
+      },
+      "zh": {
+        "q2": "有骑行者经过时应该走哪边？",
+        "a2": "沿溪边的行人空间走，把独立车道留给自行车，在有通行条件的路口再过街。",
+        "extraTip": "从西莫娜·杜克学校附近起步，用文化中心作为终点地标。",
+        "name": "马里尼亚溪畔步道"
+      }
+    }
+  },
+  "anticuario-pasaje-del-recuerdo": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué miro primero para reconocer el local?",
+        "a2": "En la Calle del Recuerdo busca la puerta azul y la escalera de ladrillo. Tras ver la fachada, pregunta por el recorrido interior.",
+        "extraTip": "Escoge un objeto del interior y compara su historia con una escena de oficio en los zócalos de la calle."
+      },
+      "en": {
+        "q2": "What should I look for to find the shop?",
+        "a2": "On Calle del Recuerdo, look for the blue door and brick stairs. After seeing the frontage, ask about the indoor visit.",
+        "extraTip": "Choose an object indoors and compare its story with a trade depicted in the street reliefs."
+      },
+      "zh": {
+        "q2": "用什么地标辨认古物店？",
+        "a2": "在回忆街找蓝色门和砖阶，先看外观，再到入口询问室内参观。",
+        "extraTip": "在室内选一件物品，把它的用途和街上某幅表现行业的墙饰放在一起看。"
+      }
+    }
+  },
+  "mirador-san-jose": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué referencias me ayudan a orientarme en la panorámica?",
+        "a2": "Encuentra primero el pueblo, luego las penínsulas del embalse y por último el Peñón al fondo. Esa secuencia separa los planos de la vista.",
+        "extraTip": "Acuerda la recogida antes de subir y reserva luz de día para el descenso."
+      },
+      "en": {
+        "q2": "Which landmarks help me read the panorama?",
+        "a2": "Find the town first, then the reservoir peninsulas and finally the rock in the distance. That order separates the layers of the view.",
+        "extraTip": "Arrange pickup before going up and leave enough daylight for the descent."
+      },
+      "zh": {
+        "q2": "从观景台怎样认清全景里的地标？",
+        "a2": "先找镇区，再找水库里的半岛，最后寻找远处的巨岩，按这个顺序看更容易分清远近。",
+        "extraTip": "上山前先说好返程接车点，给下山留足天光。"
+      }
+    }
+  },
+  "parque-ecologico": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué destino pongo para no ir al parque principal?",
+        "a2": "Busca Parque Ecológico de El Peñol y añade Sector Tres. Desde allí toma como referencia el mismo acceso para volver.",
+        "extraTip": "Camina solo por las zonas abiertas y guarda el punto de entrada antes de continuar a otro sitio del pueblo."
+      },
+      "en": {
+        "q2": "What destination keeps me from being sent to the main square?",
+        "a2": "Search for Parque Ecológico de El Peñol and add Sector Tres. Use the same access point when returning.",
+        "extraTip": "Stay on the open paths and save the entrance location before moving on to another town stop."
+      },
+      "zh": {
+        "q2": "怎样导航才不会走到镇中心主广场？",
+        "a2": "搜索埃尔佩尼奥尔生态公园并加上第三区，进去后记下同一入口作为返回点。",
+        "extraTip": "只走开放步道，离开前记住入口，再接着走镇上的其他景点。"
+      }
+    }
+  },
+  "monasterio-la-visitacion": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo ver dónde se produce el vino sacramental?",
+        "a2": "El monasterio es una comunidad de clausura. Haz la parada desde el exterior y pregunta a la comunidad si tiene un punto de atención al visitante.",
+        "extraTip": "Si vas de Marinilla hacia El Peñol, acuerda un punto permitido de parada antes de llegar."
+      },
+      "en": {
+        "q2": "Can I see where the sacramental wine is made?",
+        "a2": "The monastery is an enclosed community. See the exterior and ask the community about any visitor reception point.",
+        "extraTip": "When driving from Marinilla toward El Peñol, plan a permitted place to stop before arriving."
+      },
+      "zh": {
+        "q2": "可以参观圣餐酒的制作场所吗？",
+        "a2": "修院实行隐修生活，先从外部参观，再向修院团体询问访客接待点。",
+        "extraTip": "从马里尼亚前往埃尔佩尼奥尔时，提前选好允许停车的地方。"
+      }
+    }
+  },
+  "parroquia-sagrado-corazon": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué nombre le doy al conductor para no ir a la iglesia de la plaza principal?",
+        "a2": "Indica Parroquia Sagrado Corazón y añade La Dalia, Marinilla. Es la referencia de barrio para encontrar la fachada.",
+        "extraTip": "Dedica primero tiempo al frente de la iglesia; para ver el interior, pregunta por el intervalo entre celebraciones."
+      },
+      "en": {
+        "q2": "What should I tell the driver to avoid the church on the main square?",
+        "a2": "Use Parroquia Sagrado Corazón and add La Dalia, Marinilla. This identifies the neighbourhood where the church stands.",
+        "extraTip": "See the frontage first, then ask about visiting between services if you want to go inside."
+      },
+      "zh": {
+        "q2": "怎么和司机说，才不会被送到主广场的教堂？",
+        "a2": "出示圣心堂的当地名称，并加上马里尼亚拉达利亚街区。",
+        "extraTip": "先沿教堂外面看正立面，想进室内再问礼拜之间的参观安排。"
+      }
+    }
+  },
+  "santuario-maria-auxiliadora": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué detalle busco si tengo poco tiempo?",
+        "a2": "Desde fuera busca el contorno de corona que dibujan los arcos calados. Si el templo está abierto para visitas, mira cómo cambia la luz al pasar por los vitrales.",
+        "extraTip": "Empieza por una vista exterior completa antes de acercarte a la entrada."
+      },
+      "en": {
+        "q2": "What detail should I look for on a short visit?",
+        "a2": "From outside, find the crown-like outline made by the openwork arches. If visits are underway, see how the light changes through the stained glass.",
+        "extraTip": "Take in the full exterior before approaching the entrance."
+      },
+      "zh": {
+        "q2": "时间很短，先找哪个细节？",
+        "a2": "先从外面看镂空拱券构成的冠状轮廓，室内有开放时再看彩窗滤过的光线。",
+        "extraTip": "到门口前先退到能看见整体外形的位置。"
+      }
+    }
+  },
+  "puente-peatonal-el-jardin": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo cruzo si hay peatones en ambos sentidos?",
+        "a2": "Camina por un lado del tablero, cruza primero y haz las pausas en los extremos para no estrechar el paso.",
+        "extraTip": "Antes de cruzar, fíjate en la diferencia entre el acceso urbano y la llegada al sector del coliseo."
+      },
+      "en": {
+        "q2": "How should I cross when people are walking both ways?",
+        "a2": "Keep to one side of the deck and cross before stopping so the ends remain the places to pause.",
+        "extraTip": "Notice the change from the town-centre approach to the sports arena side as you cross."
+      },
+      "zh": {
+        "q2": "桥面双向都有人走时，怎么通行？",
+        "a2": "靠一侧走完桥面，再到两端停留，给相向行人留出空间。",
+        "extraTip": "过桥时留意两端的变化，一端接镇中心，另一端通向体育馆一带。"
+      }
+    }
+  },
+  "parque-lineal-san-rafael": {
+    "langs": {
+      "es": {
+        "q2": "¿Conviene visitar el parque de camino al centro o al regreso?",
+        "a2": "Si llegas desde Guatapé, haz la parada al entrar al pueblo: el acceso del parque está junto a esa carretera.",
+        "extraTip": "Da la vuelta en el puente pequeño si solo quieres una parada breve junto al río."
+      },
+      "en": {
+        "q2": "Should I visit on my way into town or on the way back?",
+        "a2": "If arriving from Guatapé, stop as you enter town: the park entrance is by that road.",
+        "extraTip": "Use the small bridge as your turnaround point for a short riverside stop."
+      },
+      "zh": {
+        "q2": "适合进镇时顺路去，还是回程再去？",
+        "a2": "从瓜塔佩方向开来时适合先停一下，公园入口就在进镇道路旁。",
+        "extraTip": "只想在河边短暂停留，走到小桥就可折返。"
+      }
+    }
+  },
+  "parque-principal-de-san-rafael": {
+    "langs": {
+      "es": {
+        "q2": "¿Dónde quedamos si cada persona va a recorrer una parte del centro?",
+        "a2": "Elige un punto visible en el perímetro de la plaza; usa el busto y el quiosco como referencias para explicar dónde esperar.",
+        "extraTip": "Lee la placa del busto antes de mirar la torre: te da el contexto del traslado del pueblo."
+      },
+      "en": {
+        "q2": "Where should we meet if the group splits up in the centre?",
+        "a2": "Pick a visible spot around the square and use the bust and bandstand to explain where to wait.",
+        "extraTip": "Read the bust’s plaque before looking at the tower for context on the town’s relocation."
+      },
+      "zh": {
+        "q2": "同行的人分头逛镇中心，在哪里会合？",
+        "a2": "选广场边一个醒目的位置，用半身像和露天音乐亭指明等候方向。",
+        "extraTip": "先看半身像的铭牌，再抬头望教堂塔楼，会更容易理解小镇迁址的背景。"
+      }
+    }
+  },
+  "parroquia-san-rafael-arcangel": {
+    "langs": {
+      "es": {
+        "q2": "¿Cuántas naves tiene el templo y cómo se aprecian?",
+        "a2": "Desde la zona abierta al público, busca el eje central y las dos naves laterales; puedes leer su distribución sin acercarte al presbiterio.",
+        "extraTip": "Al salir, vuelve al borde del parque para ver cómo sobresale la torre sobre el casco urbano."
+      },
+      "en": {
+        "q2": "How many aisles does the church have, and how can I see the layout?",
+        "a2": "From the area open to visitors, look for the central nave and two side aisles. You can read the plan without approaching the sanctuary.",
+        "extraTip": "After leaving, return to the edge of the square to see how the tower rises above the town."
+      },
+      "zh": {
+        "q2": "教堂内部有几条通道，怎样看清布局？",
+        "a2": "从游客可进入的位置辨认中央中殿与两侧通道，站在那里就能看清整体布局。",
+        "extraTip": "离开时回到广场边缘，看看单塔如何从镇区的屋顶之上耸起。"
+      }
+    }
+  },
+  "embalse-playas": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo usar el nombre del embalse como único punto de encuentro?",
+        "a2": "Acuerda un acceso público concreto con tu conductor; el nombre identifica toda la lámina de agua, no el punto de llegada.",
+        "extraTip": "Guarda el pin del acceso autorizado antes de salir del casco urbano."
+      },
+      "en": {
+        "q2": "Can I use the reservoir name as my meeting point?",
+        "a2": "Agree on a specific public access point with your driver. The reservoir name identifies the entire body of water.",
+        "extraTip": "Save the pin for the authorised access before you leave town."
+      },
+      "zh": {
+        "q2": "返程集合点可以只写水库名称吗？",
+        "a2": "和司机约定一个明确的公共入口，水库名称涵盖整片水域。",
+        "extraTip": "离开镇区前保存可通行入口的地图定位。"
+      }
+    }
+  },
+  "parque-de-la-madre-o-de-la-raza": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué dirección le doy al conductor para llegar a la plaza?",
+        "a2": "Pide la esquina de la carrera 21 con la calle 19, frente a la Casa de la Cultura. Allí confluyen los nombres Parque de la Madre y Parque de la Raza.",
+        "extraTip": "En una parada breve, bordea la plaza por el lado cultural para dejar libre la entrada del hospital."
+      },
+      "en": {
+        "q2": "What address should I give my driver for the square?",
+        "a2": "Ask for Carrera 21 at Calle 19, opposite the cultural centre. Both the Mother’s Park and Parque de la Raza names point to that square.",
+        "extraTip": "For a short stop, use the cultural-centre side of the square to keep the hospital approach clear."
+      },
+      "zh": {
+        "q2": "乘车过去时，应该报哪个街口？",
+        "a2": "告诉司机去21大道和19街交会处，目的地在文化中心对面。母亲公园和种族公园是同一处广场的两个名称。",
+        "extraTip": "短暂停留可沿文化中心一侧走，给医院入口留出通道。"
+      }
+    }
+  },
+  "casa-museo-el-totumito": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo distingo la colección local de una exposición invitada?",
+        "a2": "Pregunta por la procedencia de las piezas al comenzar y busca objetos reunidos en los barrios y veredas de San Rafael.",
+        "extraTip": "Mira primero la casa desde la calle y usa el árbol de la entrada para reconocerla al volver."
+      },
+      "en": {
+        "q2": "How can I tell the local collection from a visiting exhibition?",
+        "a2": "Ask where the objects came from, then look for pieces collected in San Rafael’s neighbourhoods and rural settlements.",
+        "extraTip": "Start by looking at the house from the street and use the tree by the entrance to recognise it on your way back."
+      },
+      "zh": {
+        "q2": "怎样分辨本地馆藏和临时展品？",
+        "a2": "参观开始时先问展品来源，再找来自圣拉斐尔街区和乡村的征集物件。",
+        "extraTip": "进馆前先从街上看房屋外观，返程时可用门边的树辨认这栋老宅。"
+      }
+    }
+  },
+  "balneario-el-trocadero": {
+    "langs": {
+      "es": {
+        "q2": "¿El Trocadero y Las Tangas son el mismo acceso?",
+        "a2": "Son dos paradas del río Arenal. Para El Trocadero pide la bajada de La Honda hacia la Piedra del Amor.",
+        "extraTip": "Guarda en el mapa el punto donde dejas la vía El Arenal antes de bajar al río."
+      },
+      "en": {
+        "q2": "Do El Trocadero and Las Tangas share an entrance?",
+        "a2": "They are separate stops on the Arenal River. For El Trocadero, ask for the La Honda descent towards Piedra del Amor.",
+        "extraTip": "Save the point where you leave the El Arenal road before descending to the river."
+      },
+      "zh": {
+        "q2": "特罗卡德罗和拉斯坦加斯用同一个入口吗？",
+        "a2": "两处都在阿雷纳尔河边。去特罗卡德罗时，问拉翁达村通往爱情石的下河小路。",
+        "extraTip": "下到河边前，先在地图上标记离开埃尔阿雷纳尔公路的位置。"
+      }
+    }
+  },
+  "balneario-las-tangas": {
+    "langs": {
+      "es": {
+        "q2": "¿Se disfruta Las Tangas sin entrar al agua?",
+        "a2": "Sí. Desde la orilla firme, busca la transición entre el remanso y la corriente; reserva el paseo para el tramo que puedas recorrer por tierra.",
+        "extraTip": "Si vienes a pie desde el pueblo, guarda la entrada y vuelve por el mismo acceso en lugar de seguir el cauce."
+      },
+      "en": {
+        "q2": "Can I enjoy Las Tangas without going into the water?",
+        "a2": "Yes. From firm ground, look for the change from still water to moving current and keep the walk on land.",
+        "extraTip": "If you walk from town, save the entrance and return the same way instead of following the channel."
+      },
+      "zh": {
+        "q2": "不下水也值得去拉斯坦加斯吗？",
+        "a2": "值得。站在稳固岸边，观察平缓水面如何变成流水，散步可全程走陆地。",
+        "extraTip": "从镇里走来时记下入口，返程沿原路走。"
+      }
+    }
+  },
+  "cascada-la-honda": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué parte del paseo puedo hacer si solo quiero ver el bosque?",
+        "a2": "Recorre la aproximación hasta un punto seco con vista a la caída y deja el borde de la poza para otra visita.",
+        "extraTip": "Lleva la cámara preparada antes de salir del bosque: la bruma se aprecia mejor desde un punto con suelo firme."
+      },
+      "en": {
+        "q2": "Which part of the walk should I do if I mainly want to see the forest?",
+        "a2": "Follow the approach to a dry spot with a view of the falls. Save the pool edge for another visit.",
+        "extraTip": "Prepare your camera before leaving the trees so you can look for mist from firm ground."
+      },
+      "zh": {
+        "q2": "主要想看林景，可以走到哪里？",
+        "a2": "沿进山小路走到能看见瀑布且地面干燥的位置，潭边可留到下次。",
+        "extraTip": "出树林前备好相机，找一处站得稳的位置观察瀑布水雾。"
+      }
+    }
+  },
+  "cascada-y-charco-el-salto-del-indio": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué nombre conviene dar al preguntar por el camino en La Araña?",
+        "a2": "Pide la cascada y el charco El Salto del Indio juntos. El sector tiene otras pozas y el nombre completo orienta mejor.",
+        "extraTip": "Antes de bajar cualquier tramo, localiza desde arriba la unión entre la espuma de la caída y la poza tranquila."
+      },
+      "en": {
+        "q2": "What should I ask for when looking for the path in La Araña?",
+        "a2": "Ask for both El Salto del Indio waterfall and its pool. The area has other pools and the full name helps narrow down the approach.",
+        "extraTip": "Before going down any section, look from above for the place where the white water meets the still pool."
+      },
+      "zh": {
+        "q2": "在拉阿拉尼亚问路，应该报什么地名？",
+        "a2": "把印第安人跳瀑布和水潭一起报出来。附近还有别的潭，完整地名比较好找。",
+        "extraTip": "下坡前先从高处观察白色急流与平静潭水交接的位置。"
+      }
+    }
+  },
+  "cascada-y-charco-los-simios": {
+    "langs": {
+      "es": {
+        "q2": "¿Se puede hacer una versión corta de la caminata?",
+        "a2": "Haz solo el tramo de camino de herradura que puedas desandar con luz. Si no llegas al Churimo con margen, da la vuelta en el sendero.",
+        "extraTip": "En Falditas guarda el punto de inicio del camino de herradura; te servirá de referencia al desandar el tramo boscoso."
+      },
+      "en": {
+        "q2": "Can I do a shorter version of the walk?",
+        "a2": "Walk only as far along the mule path as you can comfortably retrace in daylight. If you lack time to reach the Churimo, turn back on the path.",
+        "extraTip": "In Falditas, save the start of the mule path as a reference for returning through the wooded section."
+      },
+      "zh": {
+        "q2": "可以只走一小段吗？",
+        "a2": "沿旧驮道走到能趁天亮原路返回的位置。时间不足以到舒里莫河边时，就在步道上折返。",
+        "extraTip": "在法尔迪塔斯标记旧驮道的起点，穿过林地返回时就有参照。"
+      }
+    }
+  },
+  "cerro-pan-de-azucar": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué digo para que me indiquen el cerro correcto?",
+        "a2": "Usa el nombre Pan de Azúcar de San Rafael junto con La Araña y la vereda El Bizcocho; esas referencias identifican la aproximación.",
+        "extraTip": "Toma una foto de la silueta desde La Araña antes de subir; los árboles ocultan la forma del cerro más adelante."
+      },
+      "en": {
+        "q2": "What should I ask for so I reach the right hill?",
+        "a2": "Use Pan de Azúcar in San Rafael together with La Araña and El Bizcocho hamlet. Those names identify the approach.",
+        "extraTip": "Photograph the hill’s outline from La Araña before you climb; the trees obscure the shape farther along."
+      },
+      "zh": {
+        "q2": "怎样问路才能找到圣拉斐尔的这座糖面包山？",
+        "a2": "把圣拉斐尔的糖面包山、拉阿拉尼亚地段和埃尔比斯科乔村一起告诉向导，便于辨认进山方向。",
+        "extraTip": "上坡前先在拉阿拉尼亚拍一张山形，走进树林后视线会被树遮住。"
+      }
+    }
+  },
+  "cascada-los-cuervos": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo reconozco la desviación al sendero?",
+        "a2": "Usa como referencia el primer puente sobre el río Guatapé y pregunta allí por el camino veredal a Los Cuervos.",
+        "extraTip": "Para ver la forma completa de la poza y sus dos caídas, empieza por la vista abierta antes de acercarte a la vegetación."
+      },
+      "en": {
+        "q2": "How can I identify the turn onto the trail?",
+        "a2": "Use the first bridge over the Guatapé River as your reference and ask there for the rural path to Los Cuervos.",
+        "extraTip": "Start with the open view to see the shape of the pool and the two drops before going closer to the vegetation."
+      },
+      "zh": {
+        "q2": "怎样辨认步道的转弯口？",
+        "a2": "用瓜塔佩河上的第一座桥作参照，在桥附近问通往洛斯奎尔沃斯瀑布的村道。",
+        "extraTip": "先在视野开阔处看完整潭形及两段落差，再沿岸接近植被较密的区域。"
+      }
+    }
+  },
+  "cascada-la-chorrera": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo llegar a La Chorrera por la entrada de Cielo Escondido?",
+        "a2": "Para las caídas usa el acceso de Puerto Rico. El cañón Cielo Escondido se visita por su entrada separada en Alcatraz.",
+        "extraTip": "Toma la primera vista firme como punto de orientación y compara desde allí los escalones de roca visibles."
+      },
+      "en": {
+        "q2": "Can I reach La Chorrera from the Cielo Escondido entrance?",
+        "a2": "Use the Puerto Rico approach for the falls. Cielo Escondido Canyon has a separate approach in Alcatraz.",
+        "extraTip": "Use the first firm viewpoint as your orientation point and compare the visible rock ledges from there."
+      },
+      "zh": {
+        "q2": "可以从隐天峡谷的入口去乔雷拉瀑布吗？",
+        "a2": "看瀑布走波多黎各村一侧。隐天峡谷另从阿尔卡特拉斯进入。",
+        "extraTip": "把第一个地面稳固的观景点当作参照，在那里辨认瀑布经过的不同岩层。"
+      }
+    }
+  },
+  "cascada-los-patios": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué nombre debo buscar en el sendero de San Antonio?",
+        "a2": "Pregunta por Los Patios o La Cascada antes de dejar los quioscos de San Antonio; ambos nombres se usan para la misma caída.",
+        "extraTip": "Cuenta los escalones visibles de roca desde la primera vista firme y guarda tiempo para volver a los quioscos."
+      },
+      "en": {
+        "q2": "Which name should I look for on the San Antonio trail?",
+        "a2": "Ask for Los Patios or La Cascada before leaving the San Antonio kiosks. Both names refer to the same waterfall.",
+        "extraTip": "Count the visible rock ledges from the first firm viewpoint and allow time to get back to the kiosks."
+      },
+      "zh": {
+        "q2": "从圣安东尼奥步道过去，路上该问哪个名字？",
+        "a2": "离开圣安东尼奥凉亭前，可问洛斯帕蒂奥斯瀑布或拉卡斯卡达。两个当地名称指同一处瀑布。",
+        "extraTip": "在第一个稳固的观景点辨认岩石台阶，并留出走回凉亭的时间。"
+      }
+    }
+  },
+  "charco-canon-cielo-escondido": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo recorrer el cañón sin cruzar el río?",
+        "a2": "Sí. Desde Alcatraz usa el sendero de tierra en ambos sentidos y escoge un punto firme en la orilla para observar las rocas grandes.",
+        "extraTip": "En la plaza pide el camino hacia Alcatraz; ese dato distingue el acceso del que lleva a La Chorrera."
+      },
+      "en": {
+        "q2": "Can I visit the canyon without crossing the river?",
+        "a2": "Yes. Use the path from Alcatraz in both directions and choose a firm spot on the bank to look at the large boulders.",
+        "extraTip": "In the square, ask for the route towards Alcatraz to distinguish this entrance from the one to La Chorrera."
+      },
+      "zh": {
+        "q2": "可以不涉水游览峡谷吗？",
+        "a2": "可以。从阿尔卡特拉斯沿陆地步道往返，在稳固岸边观察河道里的大石。",
+        "extraTip": "在主广场问路时说明去阿尔卡特拉斯，便于区分这里和乔雷拉瀑布的入口。"
+      }
+    }
+  },
+  "charco-la-quiebra": {
+    "langs": {
+      "es": {
+        "q2": "¿La parada en La Quiebra implica subir a la Piedra El Tabor?",
+        "a2": "No. Usa la vía hacia El Tabor para orientarte y toma el descenso señalizado de La Quiebra; la visita a la poza termina por ese mismo acceso.",
+        "extraTip": "Si te esperan en la vía, marca el punto exacto del descenso antes de caminar hacia el césped."
+      },
+      "en": {
+        "q2": "Does a stop at La Quiebra mean climbing Piedra El Tabor?",
+        "a2": "No. Use the road towards El Tabor as your bearing and take the marked descent to La Quiebra. Return through the same entrance.",
+        "extraTip": "If someone is meeting you on the road, pin the descent precisely before walking towards the open grass."
+      },
+      "zh": {
+        "q2": "去拉基耶布拉水潭需要爬埃尔塔博尔巨石吗？",
+        "a2": "不需要。朝埃尔塔博尔走公路只是为了辨认方向，随后从有指引的小路下去，结束后原路返回。",
+        "extraTip": "司机在公路接人时，先标好下坡口，再走向草地。"
+      }
+    }
+  },
+  "charco-redondo": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué hago si encuentro cerrado un puente desde La María?",
+        "a2": "Regresa por el último tramo abierto; los puentes de la aproximación son el itinerario para llegar a la poza.",
+        "extraTip": "Haz una pausa en un tramo ancho antes del primer paso para ver cómo cambia la cubierta vegetal al acercarte al agua."
+      },
+      "en": {
+        "q2": "What should I do if a bridge is closed on the La María approach?",
+        "a2": "Retrace the last open section. The bridges are part of the established approach to the pool.",
+        "extraTip": "Pause in a wider spot before the first crossing and notice how the vegetation changes as you approach the water."
+      },
+      "zh": {
+        "q2": "从拉玛丽亚过来遇到桥封闭怎么办？",
+        "a2": "沿最后一段开放路线折返。乡间桥是这条水潭步道的一部分。",
+        "extraTip": "第一次过桥前，可在较宽的路段停一下，观察靠近水边时植被如何变化。"
+      }
+    }
+  },
+  "plaza-de-bolivar-san-carlos": {
+    "langs": {
+      "es": {
+        "q2": "¿Dónde conviene reunirse antes de salir hacia San Antonio?",
+        "a2": "Elige un punto del perímetro de la plaza y ubica el camino hacia el balneario antes de separarte del grupo; el monumento y el mango ayudan a orientarse.",
+        "extraTip": "Para entender la antigua función de mercado, acércate primero por una calle comercial que desemboca en la plaza."
+      },
+      "en": {
+        "q2": "Where should we meet before leaving for San Antonio?",
+        "a2": "Choose a point around the edge of the square and locate the route to the riverside park before splitting up. Use the monument and mango tree to orient yourself.",
+        "extraTip": "For a sense of the old market setting, approach from a shopping street that opens into the square."
+      },
+      "zh": {
+        "q2": "去圣安东尼奥河滨之前在哪里会合？",
+        "a2": "可选主广场边缘作会合点，分开前先认准通往河滨游憩区的方向。纪念像和芒果树都可作为参照。",
+        "extraTip": "想理解广场过去的集市功能，可以从通向广场的商业街走进去。"
+      }
+    }
+  },
+  "sendero-ecologico-y-balneario-san-antonio": {
+    "langs": {
+      "es": {
+        "q2": "¿En qué punto decido si sigo hasta Los Patios?",
+        "a2": "En los quioscos de San Antonio. Allí puedes terminar el paseo corto o leer las señales del sendero y continuar si tienes margen para el regreso.",
+        "extraTip": "Si visitas ambos lugares, usa San Antonio como punto de regreso antes de volver al centro."
+      },
+      "en": {
+        "q2": "Where should I decide whether to continue to Los Patios?",
+        "a2": "Make the decision at the San Antonio kiosks. End a short visit there or read the trail signs and continue if you have time to return.",
+        "extraTip": "If visiting both sites, return to San Antonio before heading back into town."
+      },
+      "zh": {
+        "q2": "走到哪里再决定要不要继续去洛斯帕蒂奥斯瀑布？",
+        "a2": "到圣安东尼奥的凉亭后再决定。可在此结束短线，也可看完步道路牌并留够返程时间后再继续。",
+        "extraTip": "若把两地排在一起，返程先回圣安东尼奥，再走回镇中心。"
+      }
+    }
+  },
+  "alto-de-la-virgen-concepcion": {
+    "langs": {
+      "es": {
+        "q2": "¿Vale la pena subir si la vista del pueblo está cubierta?",
+        "a2": "La imagen de la Virgen sigue siendo el punto de visita del cerro. Si la visibilidad es corta, dedica la parada a la imagen y guarda la panorámica del pueblo para un día despejado.",
+        "extraTip": "Haz la subida antes de la vuelta por las calles del centro; desde arriba puedes escoger qué lado de la plaza quieres recorrer al bajar."
+      },
+      "en": {
+        "q2": "Is the climb worth doing when clouds cover the town?",
+        "a2": "The image of the Virgin is still the main stop on the hill. If visibility is low, focus on the image and save the town panorama for a clearer day.",
+        "extraTip": "Climb before walking the streets in the centre. From above, you can pick which side of the square to explore on your way back."
+      },
+      "zh": {
+        "q2": "云雾遮住镇区时，山上还有什么可看？",
+        "a2": "圣母像仍是山顶的主要看点。视野不佳时，留时间端详圣母像，把镇区全景留到天晴再看。",
+        "extraTip": "先登山，再逛老城街道。从山上辨认广场的位置，下山后就能选好从哪一侧开始逛。"
+      }
+    }
+  },
+  "casa-museo-jose-maria-cordova": {
+    "langs": {
+      "es": {
+        "q2": "¿Es la misma casa museo de Córdova que sale al buscar El Santuario?",
+        "a2": "Busca la Casa Museo José María Córdova de Concepción. Es su casa natal, y el mural de Ayacucho te ayuda a distinguir la visita en este municipio.",
+        "extraTip": "Si tienes tiempo para una sola sala, pregunta por la que permite relacionar mejor los objetos familiares con el mural."
+      },
+      "en": {
+        "q2": "Is this the Córdova museum that comes up in El Santuario?",
+        "a2": "Search for the José María Córdova House Museum in Concepción. This is his birthplace, and the Ayacucho mural is a distinctive feature of this stop.",
+        "extraTip": "If time is short, ask which room best connects the family objects with the mural."
+      },
+      "zh": {
+        "q2": "这里是地图上埃尔桑图阿里奥的科尔多瓦博物馆吗？",
+        "a2": "请搜索孔塞普西翁的何塞·玛丽亚·科尔多瓦故居博物馆。这里是他的出生地，阿亚库乔战役壁画也是辨认这座馆的线索。",
+        "extraTip": "时间有限的话，先问工作人员哪间展室最能把家族物件和战役壁画串联起来。"
+      }
+    }
+  },
+  "charco-de-los-payasos": {
+    "langs": {
+      "es": {
+        "q2": "¿Puedo disfrutar de Los Payasos sin meterme al río?",
+        "a2": "Sí. Mira el mobiliario de guadua y sigue el tramo firme que enlaza con el sendero del río. Desde la orilla también puedes ver cómo cambia la corriente.",
+        "extraTip": "Haz una parada corta en la zona de descanso antes de decidir si continúas por el sendero de la ribera."
+      },
+      "en": {
+        "q2": "Can I enjoy Los Payasos without getting in the river?",
+        "a2": "Yes. Look at the bamboo furnishings and follow the firm path toward its connection with the riverside trail. You can watch the current from the bank.",
+        "extraTip": "Pause briefly at the rest area before deciding whether to continue along the river trail."
+      },
+      "zh": {
+        "q2": "不下水也能游览小丑水潭吗？",
+        "a2": "可以。先看岸边的竹制座椅，再沿稳固路面走到河畔步道的接续处。从岸上也能看到水流的变化。",
+        "extraTip": "先在休息区停一会儿，再决定是否接着走河畔步道。"
+      }
+    }
+  },
+  "concepcion-parroquia-la-inmaculada-concepcion": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué merece la pena ver si solo alcanzo a visitar el exterior?",
+        "a2": "Cruza al lado opuesto de la plaza para abarcar la fachada, luego acércate al atrio para observar cómo se abre la entrada hacia el parque.",
+        "extraTip": "Desde un costado del atrio, deja libre el acceso y sitúa la iglesia frente a los balcones de la plaza antes de seguir a la casa museo."
+      },
+      "en": {
+        "q2": "What can I see if I only have time for the exterior?",
+        "a2": "Cross to the far side of the square for a full view of the façade, then come closer to the forecourt to see how the entrance opens onto the square.",
+        "extraTip": "Keep the entrance clear and use the side of the forecourt to see the church opposite the square's balconies before continuing to the house museum."
+      },
+      "zh": {
+        "q2": "只看教堂外观，有什么值得留意？",
+        "a2": "先到广场对面看完整立面，再走近前庭，观察教堂入口与广场如何相接。",
+        "extraTip": "从前庭侧边看教堂与广场阳台的相对位置，给出入口留出通道，再继续前往故居博物馆。"
+      }
+    }
+  },
+  "parque-principal-jose-maria-cordova-de-concepcion": {
+    "langs": {
+      "es": {
+        "q2": "¿Hay una referencia fácil para reencontrarnos si el grupo se separa?",
+        "a2": "Acuerda volver al lado de la estatua que mira hacia la iglesia. Es una referencia más precisa que decir simplemente «en la plaza».",
+        "extraTip": "En las calles empedradas, mira primero dónde pisas y detente junto al borde del parque para observar los balcones."
+      },
+      "en": {
+        "q2": "Is there an easy meeting point if our group splits up?",
+        "a2": "Agree to meet on the side of the statue facing the church. That gives everyone a more precise landmark within the square.",
+        "extraTip": "Watch your footing on the cobbles and pause at the edge of the square when looking up at the balconies."
+      },
+      "zh": {
+        "q2": "一行人分开逛，在哪里集合好找？",
+        "a2": "约在科尔多瓦雕像朝向教堂的一侧。即使大家从不同街口返回，也能找到同一个集合点。",
+        "extraTip": "走石铺路时先看脚下，到广场边停下来，再抬头看阳台。"
+      }
+    }
+  },
+  "charco-del-aguacate": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué nombre del sector conviene guardar para el regreso?",
+        "a2": "Guarda Palmichal y la referencia de acceso por San Antonio. Si vas con conductor, marca el punto exacto donde te deja para volver a ese mismo sitio.",
+        "extraTip": "Deja un rato para ver desde la orilla cómo se separa la corriente al encontrar las rocas. El agua que rodea las piedras cambia el encuadre desde distintos puntos."
+      },
+      "en": {
+        "q2": "Which area name should I save for the return?",
+        "a2": "Save Palmichal and the San Antonio approach. If you have a driver, pin the exact drop-off point so you can return to the same spot.",
+        "extraTip": "Spend a few minutes on the bank watching the current divide around the rocks. Moving along firm ground changes how much of that pattern you see."
+      },
+      "zh": {
+        "q2": "返程时应该记住哪个地名？",
+        "a2": "记住帕尔米查尔，以及经圣安东尼奥进入的这条路线。乘车到访时，把确切下车点存下来，返程回到同一处。",
+        "extraTip": "在岸上多停一会儿，看水流遇上石块怎样分开。沿稳固地面换个角度，水流和岩石的关系会更清楚。"
+      }
+    }
+  },
+  "puente-de-sirpes": {
+    "langs": {
+      "es": {
+        "q2": "¿Tengo que cruzar el puente para entender por qué el lugar es un límite municipal?",
+        "a2": "Desde el acceso de la primera orilla se ven el río Nare y el estribo de la otra margen. Con esas dos referencias se entiende cómo el puente enlaza Alejandría y Concepción.",
+        "extraTip": "Si vas en vehículo, deja anotado desde qué municipio te acercas. Quedar en la misma orilla facilita reencontrarte con el conductor."
+      },
+      "en": {
+        "q2": "Do I need to cross the bridge to see why this is a municipal boundary?",
+        "a2": "You can see the Nare River and the support on the opposite bank from the first approach. Together they show how the bridge connects Alejandría and Concepción.",
+        "extraTip": "If travelling by car, keep a note of which municipality you came from so you can meet your driver on the same bank."
+      },
+      "zh": {
+        "q2": "要过桥才能看懂这里为什么是两镇的分界吗？",
+        "a2": "在来时的一岸便能看到纳雷河和对岸的桥台。这两个参照物足以看出桥如何连接亚历杭德里亚与孔塞普西翁。",
+        "extraTip": "乘车到访时记下从哪一镇进来，返程在原来的一岸与司机碰面更方便。"
+      }
+    }
+  },
+  "salto-de-sabina": {
+    "langs": {
+      "es": {
+        "q2": "¿Hace falta cargar un trípode para fotografiar la caída entera?",
+        "a2": "Un teléfono o una cámara de mano bastan desde el punto firme que deja ver la caída completa. Usa un encuadre vertical y reserva otro más cerrado para el agua entre los árboles.",
+        "extraTip": "Antes de guardar la cámara, haz una pausa para escuchar cómo cambia el sonido del agua entre el sendero y el mirador."
+      },
+      "en": {
+        "q2": "Do I need a tripod to photograph the full waterfall?",
+        "a2": "A phone or handheld camera is enough from the firm spot with a full view. Try a vertical composition first, then a tighter frame through the trees.",
+        "extraTip": "Before putting your camera away, pause to hear how the sound of the water changes between the path and the viewpoint."
+      },
+      "zh": {
+        "q2": "想把瀑布全景拍进去，需要带三脚架吗？",
+        "a2": "在能看见整段落差的稳固位置，用手机或手持相机就够了。先竖拍全景，再透过树木拍一张水流近景。",
+        "extraTip": "拍完先别急着走，听听步道与观瀑点的水声有何不同。"
+      }
+    }
+  },
+  "alto-de-cruces": {
+    "langs": {
+      "es": {
+        "q2": "¿Cómo separo el embalse de las lomas y veredas en el panorama?",
+        "a2": "Empieza por la superficie del embalse San Lorenzo, luego sigue la línea de la orilla hasta las lomas que enmarcan la vista. Así puedes situar el paisaje hacia San Rafael.",
+        "extraTip": "Si haces fotos, guarda una panorámica amplia antes de acercar las lomas. Las dos imágenes juntas ayudan a recordar dónde queda cada punto."
+      },
+      "en": {
+        "q2": "How do I pick out the reservoir, slopes and hamlets in the panorama?",
+        "a2": "Start with the surface of San Lorenzo Reservoir and trace the shoreline toward the slopes framing the view. This helps you orient the landscape toward San Rafael.",
+        "extraTip": "Take a wide photo before zooming in on the hills. The two views together make it easier to remember where each detail sits."
+      },
+      "zh": {
+        "q2": "怎样从全景中分辨水库、山坡和村落？",
+        "a2": "先找到圣洛伦索水库的水面，顺着岸线看向两侧山坡，就更容易辨认圣拉斐尔方向的地形。",
+        "extraTip": "先拍一张广角全景，再拉近拍山坡。两张照片对照，回去后更容易认出各处的位置。"
+      }
+    }
+  },
+  "lago-de-perucho": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué diferencia hay entre la parada del lago y un paseo junto al Nare?",
+        "a2": "En Perucho, dedica la parada al agua quieta y a los reflejos de la vegetación de la orilla. La llanura que rodea el lago permite situarlo dentro del paisaje del Nare.",
+        "extraTip": "Si la brisa rompe el reflejo, fíjate en dónde la vegetación dibuja el borde del agua. Esa línea también funciona como motivo fotográfico."
+      },
+      "en": {
+        "q2": "How is a lake stop different from walking beside the Nare River?",
+        "a2": "At Perucho, take time over the still water and the shoreline vegetation reflected in it. The floodplain around the lake helps place it within the wider Nare landscape.",
+        "extraTip": "If wind breaks up the reflection, look for where vegetation traces the waterline. That line makes a good photo subject on its own."
+      },
+      "zh": {
+        "q2": "佩鲁乔湖与纳雷河岸的看点有什么不同？",
+        "a2": "在佩鲁乔湖，可以停下来观察平静水面以及岸边植物的倒影。湖周围的泛滥平原也能帮助看懂它与纳雷河的地形关系。",
+        "extraTip": "如果起风吹散了倒影，可以改拍岸边植物勾勒出的水线。"
+      }
+    }
+  },
+  "cavernas-rio-san-lorenzo": {
+    "langs": {
+      "es": {
+        "q2": "¿Qué significa «organal» en este recorrido?",
+        "a2": "Aquí nombra el conjunto de grandes rocas encajadas que deja huecos visibles entre los bloques. Puedes reconocer la formación desde fuera siguiendo con la vista los puntos de contacto.",
+        "extraTip": "Guarda el nombre del sector El Chere en el teléfono antes de salir. En la parada, busca una vista lateral que muestre varios bloques superpuestos."
+      },
+      "en": {
+        "q2": "What does “organal” mean on this outing?",
+        "a2": "Here it refers to the cluster of large rocks that fit together and leave visible gaps between the blocks. You can recognise it from outside by looking at where the rocks meet.",
+        "extraTip": "Save the El Chere sector name on your phone before setting out. At the site, use a side view to see several overlapping boulders."
+      },
+      "zh": {
+        "q2": "当地说的「奥尔加纳尔」指的是哪种地貌？",
+        "a2": "这里指互相叠靠、留下缝隙的一组巨石。在外侧沿着石块的接触点观察，就能辨认这种堆叠结构。",
+        "extraTip": "出发前在手机里存好埃尔切雷地段的名称。停下来时，从侧面观察几块相叠的巨石。"
+      }
+    }
+  }
+}
