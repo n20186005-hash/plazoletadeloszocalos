@@ -1,0 +1,1053 @@
+{
+  "centro-civico-el-penol": {
+    "langs": {
+      "es": {
+        "history": "El centro cívico pertenece al casco construido tras el traslado de El Peñol por el embalse. Reúne los servicios públicos de la población reubicada.",
+        "observation": "Desde el patio sigue con la vista las fachadas bajas y las entradas que dan al mismo espacio. Compáralas con la escala del Templo Roca.",
+        "tip": "Empieza por el lado de la alcaldía; así puedes hacer el recorrido entero sin entrar en las oficinas.",
+        "finish": "Cruza hacia el Templo Roca por el paso peatonal.",
+        "q2": "¿Se puede visitar sin entrar a la alcaldía?",
+        "a2": "Sí. El patio y las fachadas se aprecian desde el espacio público.",
+        "manager": "La Alcaldía de El Peñol tiene su sede en el centro cívico. El patio es el punto de visita exterior y el acceso a las dependencias se organiza con cada oficina.",
+        "features": "Patio abierto entre dependencias municipales y culturales."
+      },
+      "en": {
+        "history": "The civic centre belongs to the town built after El Peñol was relocated for the reservoir. It brought public services together in the new settlement.",
+        "observation": "From the courtyard, follow the low façades and the entrances that open onto the same space. Compare their scale with the Rock Church.",
+        "tip": "Start on the town hall side so you can make the whole circuit without entering the offices.",
+        "finish": "Use the pedestrian crossing towards the Rock Church.",
+        "q2": "Can I visit without entering the town hall?",
+        "a2": "Yes. See the courtyard and façades from public space.",
+        "manager": "The municipal government of El Peñol is based here. Visit the courtyard outdoors and arrange entry to individual offices with the department concerned.",
+        "features": "Open courtyard linking municipal and cultural buildings."
+      },
+      "zh": {
+        "history": "市政中心属于为修建水库而迁建的新埃尔佩尼奥尔，集中设置了新镇所需的公共服务。",
+        "observation": "站在庭院里看低层建筑和朝向同一开放空间的入口，再对比岩石教堂的尺度。",
+        "tip": "从市政府一侧开始，沿庭院走一圈，全程都可以在办公区之外完成。",
+        "finish": "从行人过街点走向岩石教堂。",
+        "q2": "不进市政府办公室也能参观吗？",
+        "a2": "可以，从公共空间就能看到庭院和各座建筑的外墙。",
+        "manager": "埃尔佩尼奥尔市政府在市政中心办公。游览以庭院和室外空间为主，进入各办公区域需按对应部门的接待安排。",
+        "features": "开放庭院连接市政与文化建筑。"
+      }
+    },
+    "map": "Centro Cívico de El Peñol, El Peñol, Antioquia, Colombia"
+  },
+  "parque-del-fundador-el-penol": {
+    "langs": {
+      "es": {
+        "history": "El parque recuerda a Fray Miguel de Castro y Rivadeneira, figura de los orígenes de El Peñol. La Sociedad de Mejoras Públicas impulsó el espacio conmemorativo.",
+        "observation": "Rodea el pedestal por el andén y observa cómo cambia la silueta del bronce al pasar de frente a perfil.",
+        "tip": "Léelo como una parada breve entre el centro cívico y el museo histórico.",
+        "finish": "Vuelve a la Transversal 2 y sigue hacia las calles del centro.",
+        "q2": "¿Dónde puedo leer el monumento sin bloquear el paso?",
+        "a2": "Párate junto al borde del parque y acércate al pedestal cuando el andén esté despejado.",
+        "manager": "El parque forma parte del espacio público de El Peñol. La Sociedad de Mejoras Públicas promovió su creación como homenaje al fundador.",
+        "features": "Figura de bronce sobre pedestal en un parque de escala vecinal."
+      },
+      "en": {
+        "history": "The park commemorates Fray Miguel de Castro y Rivadeneira, a figure in El Peñol’s origins. The local Civic Improvement Society promoted the memorial.",
+        "observation": "Walk around the pedestal on the pavement and watch how the bronze silhouette changes from front to profile.",
+        "tip": "Make this a brief stop between the civic centre and the history museum.",
+        "finish": "Return to Transversal 2 and continue into the town centre.",
+        "q2": "Where can I read the monument without blocking the path?",
+        "a2": "Pause at the edge of the park, then approach the pedestal when the pavement is clear.",
+        "manager": "The park is part of El Peñol’s public space. The Civic Improvement Society promoted its creation as a memorial to the founder.",
+        "features": "Bronze figure on a pedestal in a neighbourhood-size park."
+      },
+      "zh": {
+        "history": "公园纪念埃尔佩尼奥尔早期历史中的弗赖·米格尔·德卡斯特罗。当地市政改进协会推动建设了这个纪念空间。",
+        "observation": "沿人行道绕过基座，从正面走到侧面，看铜像轮廓怎样变化。",
+        "tip": "适合安排在市政中心与历史博物馆之间，作短暂停留。",
+        "finish": "回到横向二街，再沿镇中心街道继续走。",
+        "q2": "在哪里看纪念碑才不会挡路？",
+        "a2": "先站在公园边缘，等人行道通畅再走近基座。",
+        "manager": "公园是埃尔佩尼奥尔的公共空间，由当地市政改进协会推动创建，用于纪念建镇人物。",
+        "features": "小型街区公园里可近看基座上的铜像。"
+      }
+    }
+  },
+  "mirador-la-cristalina-el-penol": {
+    "langs": {
+      "es": {
+        "history": "La Cristalina estuvo en el cruce de caminos del antiguo pueblo hacia el norte. Las fondas del sector atendían a quienes transitaban por esas rutas.",
+        "observation": "Busca los tejados de la vereda antes de seguir la línea del agua. Los entrantes del embalse hacen más visible la forma de los valles.",
+        "tip": "Acuerda un lugar de recogida con el conductor y reserva la parada para el día, cuando puedas reconocer el borde de la carretera.",
+        "finish": "Regresa al punto de recogida sin pasar a los predios agrícolas.",
+        "q2": "¿Puedo parar para fotos junto al coche?",
+        "a2": "Hazlo únicamente donde el vehículo quede fuera de la calzada y tú tengas espacio firme para apartarte del tráfico.",
+        "manager": "El Peñol incluye La Cristalina en su circuito rural. La visita se realiza desde puntos públicos adecuados; cada propiedad vecina controla el acceso a sus terrenos.",
+        "features": "Tejados de la vereda por encima de los entrantes del embalse."
+      },
+      "en": {
+        "history": "La Cristalina stood at a junction on routes north from the old town. Roadside inns served people travelling those paths.",
+        "observation": "Find the hamlet’s tiled roofs first, then follow the waterline. The reservoir inlets make the shape of the valleys easier to read.",
+        "tip": "Set a pickup point with your driver and visit by daylight so you can see the road edge clearly.",
+        "finish": "Return to your pickup point without entering the farms.",
+        "q2": "Can I stop for photographs beside the car?",
+        "a2": "Only where the vehicle is clear of the carriageway and there is firm space for you away from traffic.",
+        "manager": "El Peñol includes La Cristalina in its rural visitor circuit. Use suitable public vantage points; adjoining farms control access to their own land.",
+        "features": "Hamlet rooftops above the reservoir’s branching inlets."
+      },
+      "zh": {
+        "history": "拉克里斯塔利纳位于旧镇通往北部聚落的旧路交会处，当地曾有供旅人停歇的路边客栈。",
+        "observation": "先辨认村里的瓦屋顶，再沿水面找支湾。水库的曲折岸线让原有山谷的轮廓更容易辨认。",
+        "tip": "和司机提前约好接回地点，选择白天到访，以便看清公路边缘。",
+        "finish": "原路回到约定地点，不穿过沿途农地。",
+        "q2": "可以在车旁停下来拍照吗？",
+        "a2": "选车辆能完全驶离车行道、行人也有坚实空间远离车流的位置。",
+        "manager": "埃尔佩尼奥尔将拉克里斯塔利纳纳入乡村游览线路。请从合适的公共地点看景，相邻农地的通行由各地块管理方安排。",
+        "features": "村落瓦屋顶与层叠的水库支湾同框。"
+      }
+    }
+  },
+  "cascada-guamito-el-penol": {
+    "langs": {
+      "es": {
+        "history": "La cascada forma parte del paisaje rural de Guamito, en el camino veredal que conecta El Peñol con El Santuario.",
+        "observation": "Desde un punto firme, sigue la corriente con la vista: se abre como abanico en la roca y vuelve a juntarse en la base.",
+        "tip": "Confirma el desvío en la vereda y reserva la aproximación para el día. Tras lluvia intensa, quédate en terreno firme.",
+        "finish": "Regresa por el acceso convenido, sin buscar un atajo por el cauce.",
+        "q2": "¿Qué calzado conviene llevar?",
+        "a2": "Usa calzado con buena suela y conserva el recorrido por las zonas secas y firmes.",
+        "manager": "El municipio de El Peñol identifica la cascada en su inventario rural. Si la aproximación cruza un predio, el acceso se concierta con quien lo administra.",
+        "features": "Velo de agua que se abre sobre una pared de roca irregular."
+      },
+      "en": {
+        "history": "The waterfall belongs to Guamito’s rural landscape on the local road between El Peñol and El Santuario.",
+        "observation": "From a firm vantage point, follow the flow as it fans out on the rock and gathers at the base.",
+        "tip": "Confirm the turnoff in the hamlet and keep the approach to daylight. After heavy rain, stay on firm ground.",
+        "finish": "Return by the agreed approach and avoid shortcuts through the stream.",
+        "q2": "What shoes should I wear?",
+        "a2": "Wear shoes with good grip and stay on dry, firm parts of the approach.",
+        "manager": "El Peñol lists the waterfall in its rural inventory. If the approach crosses private land, arrange entry with the person who manages that property.",
+        "features": "A veil of water spreading over an uneven rock face."
+      },
+      "zh": {
+        "history": "瀑布属于瓜米托村的乡村景观，坐落在连接埃尔佩尼奥尔和埃尔桑图阿里奥的村道附近。",
+        "observation": "站在坚实地面观察，水流经过岩面时呈扇形散开，在下方重新汇合。",
+        "tip": "进村后确定岔路，尽量白天前往。大雨过后，停留在坚实地面。",
+        "finish": "按约好的原路返回，不从溪床抄近路。",
+        "q2": "适合穿什么鞋？",
+        "a2": "穿鞋底抓地力好的鞋，并沿干燥而坚实的路面行走。",
+        "manager": "埃尔佩尼奥尔市将这处瀑布列入乡村景点名录。经过私人地块时，通行应与该地块管理方约定。",
+        "features": "水流在起伏不平的岩面上展开。"
+      }
+    }
+  },
+  "alto-el-morro-el-santuario": {
+    "langs": {
+      "es": {
+        "history": "El cerro da nombre a la vereda El Morro. La guía de El Santuario lo presenta como un punto de observación hacia las montañas del oriente antioqueño.",
+        "observation": "A media ladera distingue los potreros cercanos. Más arriba, separa los cordones montañosos del horizonte antes de buscar Guatapé o El Peñol.",
+        "tip": "Acuerda la subida con el contacto local y guarda tiempo para volver al camino antes de que baje la luz.",
+        "finish": "Desciende por el mismo sendero hasta el punto de recogida acordado.",
+        "q2": "¿Qué merece la pena si no subo a la cima?",
+        "a2": "Desde la vereda puedes ver el perfil redondeado del Morro sobre los potreros sin añadir la subida.",
+        "manager": "El Santuario incluye el cerro en su oferta rural. La subida se organiza con el contacto de la vereda que orienta sobre los accesos abiertos.",
+        "features": "Loma redondeada con panorámicas de potreros y sierras."
+      },
+      "en": {
+        "history": "The hill gives its name to the hamlet of El Morro. El Santuario’s visitor guide identifies it as a lookout across the mountains of eastern Antioquia.",
+        "observation": "Partway up, pick out the nearby pastures. Higher up, distinguish the ridges before looking for Guatapé or El Peñol on the horizon.",
+        "tip": "Arrange the ascent with your local contact and leave time to reach the road again in daylight.",
+        "finish": "Descend on the same trail to the agreed pickup point.",
+        "q2": "Is there anything to see without climbing to the summit?",
+        "a2": "From the hamlet you can see the hill’s rounded outline rising over the pastures.",
+        "manager": "El Santuario includes the hill in its rural visitor circuit. Arrange the ascent with a hamlet contact who can direct you to the open approach.",
+        "features": "Rounded hill with views over pastures and ridges."
+      },
+      "zh": {
+        "history": "埃尔莫罗山与山脚村落同名。埃尔桑图阿里奥的游览指南把这里列为观察东安蒂奥基亚群山的地点。",
+        "observation": "在半山先辨认近处牧地。走到更高处，再分辨层层山脊，试着在远方寻找瓜塔佩和埃尔佩尼奥尔。",
+        "tip": "提前与村里的接待联系人约好上山路线，留足时间在天黑前回到公路。",
+        "finish": "沿原路下降，回到约好的接车位置。",
+        "q2": "不走到山顶还能看到什么？",
+        "a2": "在村里就能看见圆缓的山体从牧地上升起，可以把这里作为不登顶的观景停留点。",
+        "manager": "埃尔桑图阿里奥将这里列为乡村游览地。登山由村里的接待联系人协助安排，并指明开放的通行路线。",
+        "features": "圆缓山丘可远眺牧地和多层山脊。"
+      }
+    }
+  },
+  "parroquia-santa-barbara-granada": {
+    "langs": {
+      "es": {
+        "history": "El sacerdote Policarpo María Gómez inició la obra en 1935. El templo abrió en 1940 para atender a una comunidad que ya no cabía en la iglesia anterior.",
+        "observation": "Desde la acera de enfrente compara la anchura de la fachada con el frente más contenido del Templo Filial. Las dos escalas cuentan una misma historia parroquial.",
+        "tip": "Busca la entrada por el nombre completo Santa Bárbara; en Granada merece la pena reservar otra parada para el Filial.",
+        "finish": "Vuelve a la calle y continúa a pie hacia el centro cultural.",
+        "q2": "¿Puedo ver su fachada si el templo está cerrado?",
+        "a2": "Sí. La acera y el espacio público frente a la entrada permiten verla sin interrumpir las actividades parroquiales.",
+        "manager": "La parroquia católica de Santa Bárbara atiende el templo y organiza sus celebraciones. Los visitantes pueden ver el exterior desde la calle y consultar en la parroquia para entrar.",
+        "features": "Fachada del templo mayor de Granada, abierto en 1940."
+      },
+      "en": {
+        "history": "Father Policarpo María Gómez began the project in 1935. The church opened in 1940 after the congregation outgrew its earlier building.",
+        "observation": "From across the street, compare the width of the façade with the more compact front of the Filial Church. Their different scales tell the story of the same parish.",
+        "tip": "Use the full name Santa Bárbara for the entrance and allow time to make the Filial Church a separate stop.",
+        "finish": "Return to the street and continue on foot to the cultural centre.",
+        "q2": "Can I see the façade if the church is closed?",
+        "a2": "Yes. The public space facing the entrance gives you a view without interrupting parish activities.",
+        "manager": "The Catholic parish of Santa Bárbara looks after the church and its services. See the exterior from the street and contact the parish about going inside.",
+        "features": "Façade of Granada’s main church, opened in 1940."
+      },
+      "zh": {
+        "history": "波利卡波·玛丽亚·戈麦斯神父于1935年启动建设。此前的教堂已无法容纳信众，新堂于1940年启用。",
+        "observation": "站到街道对面，对比这里较宽的立面和附属教堂较紧凑的正面。两座建筑的不同尺度反映出同一堂区的变化。",
+        "tip": "导航时用圣巴尔巴拉教堂的完整名称，并为附属教堂单独留出游览时间。",
+        "finish": "从教堂回到街道，再步行前往文化中心。",
+        "q2": "教堂关门时还能看外观吗？",
+        "a2": "可以，从正门对面的公共空间看立面，不会干扰堂区活动。",
+        "manager": "圣巴尔巴拉天主教堂区负责教堂的日常使用，并安排礼拜。从街上能看外观，入内参观请向堂区咨询。",
+        "features": "格拉纳达主堂于1940年启用，适合从街对面看全貌。"
+      }
+    },
+    "map": "Parroquia Santa Bárbara, Granada, Antioquia, Colombia"
+  },
+  "salon-del-nunca-mas-granada": {
+    "langs": {
+      "es": {
+        "history": "Familias reunidas en ASOVIDA abrieron el Salón en 2009 como lugar de memoria de las víctimas del conflicto armado. Tras una pausa, el espacio volvió a abrir en 2024.",
+        "observation": "Lee un nombre junto a su fotografía y detente en el relato o el cuaderno que lo acompaña. La visita se entiende mejor por historias individuales que recorriendo las vitrinas deprisa.",
+        "tip": "Contacta con ASOVIDA antes de viajar y deja margen para escuchar a quien acompaña la visita.",
+        "finish": "Al salir, vuelve a la calle 22 y deja tiempo para una pausa antes de seguir el recorrido.",
+        "q2": "¿Cómo identificar la entrada correcta?",
+        "a2": "Busca la Casa de la Cultura Ramón Eduardo Duque en la calle 22. Sigue desde allí las indicaciones de ASOVIDA.",
+        "manager": "La Asociación de Víctimas Unidas del Municipio de Granada (ASOVIDA) impulsó y acompaña el Salón del Nunca Más. Coordina con la asociación el ingreso y las visitas guiadas.",
+        "features": "Fotografías, nombres y cuadernos conservados por las familias."
+      },
+      "en": {
+        "history": "Families organised through ASOVIDA opened the room in 2009 to remember people affected by the armed conflict. After an interruption, the exhibition reopened in 2024.",
+        "observation": "Read a name beside its portrait and pause over the account or notebook that accompanies it. Individual stories give the displays context.",
+        "tip": "Contact ASOVIDA before travelling and leave time to listen to the person accompanying your visit.",
+        "finish": "Return to Calle 22 and allow for a pause before continuing around town.",
+        "q2": "How can I identify the right entrance?",
+        "a2": "Find the Ramón Eduardo Duque Cultural Centre on Calle 22 and follow ASOVIDA’s directions from there.",
+        "manager": "The Association of United Victims of Granada (ASOVIDA) created the memorial and accompanies its visits. Coordinate access and any guided visit with the association.",
+        "features": "Photographs, names and notebooks kept by local families."
+      },
+      "zh": {
+        "history": "2009年，格拉纳达受害者联合协会组织当地家庭创建纪念室，纪念武装冲突的受害者。展览曾暂停开放，于2024年重新开放。",
+        "observation": "从一张肖像和对应的姓名开始读，再看旁边的记述或笔记本。逐个阅读个人故事，更容易理解整个展览。",
+        "tip": "出发前联系受害者联合协会，参观时留出时间听陪同人员讲述。",
+        "finish": "出门回到22街，稍作停留调整节奏，再继续游览镇区。",
+        "q2": "怎样找到正确的入口？",
+        "a2": "在22街找到拉蒙·爱德华多·杜克文化中心，再按受害者联合协会的指引进入。",
+        "manager": "格拉纳达受害者联合协会创建并维护这处纪念空间。入内及安排导览请与协会联系。",
+        "features": "由当地家庭保存的肖像、姓名与笔记。"
+      }
+    }
+  },
+  "casa-cural-guatape": {
+    "langs": {
+      "es": {
+        "history": "La casa parroquial conserva la arquitectura republicana de principios del siglo XX. Su escala doméstica permite leer el conjunto religioso desde una perspectiva distinta a la del templo.",
+        "observation": "Compara las puertas altas con la franja baja de relieves. Desde la acera se ve cómo los zócalos siguen el ritmo de los vanos.",
+        "tip": "Incluye la fachada al salir de la plaza principal y acércate por la carrera 30.",
+        "finish": "Vuelve a la plaza por la misma acera sin bloquear las puertas.",
+        "q2": "¿Cuál es la referencia para identificarla?",
+        "a2": "Busca la casa del número 30-56 en la carrera 30 y los relieves alineados bajo las ventanas.",
+        "manager": "La Casa Cural es parte del conjunto de la parroquia Nuestra Señora del Carmen, que organiza el acceso al interior. El frente se ve desde el andén de la carrera 30.",
+        "features": "Casa de escala doméstica con puertas altas y zócalos pintados."
+      },
+      "en": {
+        "history": "The parish house retains early twentieth-century Republican-era architecture. Its domestic scale offers a different perspective on the parish complex from the church itself.",
+        "observation": "Compare the height of the doors with the low band of reliefs. From the pavement you can see the panels follow the rhythm of the openings.",
+        "tip": "Make the façade your next stop after the main square and approach along Carrera 30.",
+        "finish": "Return to the square by the same pavement, keeping doorways clear.",
+        "q2": "How do I recognise the house?",
+        "a2": "Look for number 30-56 on Carrera 30 and the reliefs lined up beneath the windows.",
+        "manager": "The house belongs to the Our Lady of Mount Carmel parish complex. The parish handles access indoors, while the frontage is visible from Carrera 30.",
+        "features": "Domestic-scale building with tall doors and painted zócalos."
+      },
+      "zh": {
+        "history": "神父住宅保留了20世纪初的共和时期建筑风格。与正座教堂相比，这座住宅展现了堂区建筑群较为日常的一面。",
+        "observation": "比较高门与低处的彩绘墙裙浮雕。从人行道可以看清，浮雕图案随着门窗的排列而变化。",
+        "tip": "离开主广场后沿30大道过去，可把住宅外墙作为下一站。",
+        "finish": "沿原来的人行道回广场，经过门口时留出通道。",
+        "q2": "怎么认出神父住宅？",
+        "a2": "看30大道门牌30-56号，再找窗下排列的彩绘浮雕。",
+        "manager": "神父住宅属于加尔默罗圣母堂区建筑群，由堂区安排室内通行。在30大道的人行道上即可观看立面。",
+        "features": "住宅尺度、高门和彩绘墙裙浮雕。"
+      }
+    }
+  },
+  "palacio-municipal-guatape": {
+    "langs": {
+      "es": {
+        "history": "El inventario patrimonial registra el edificio municipal junto al Parque Principal y describe un patio interior con jardín y fuente. Su posición muestra el papel cívico de la plaza.",
+        "observation": "Mira cómo las banderas marcan el acceso y cómo las dos plantas delimitan el lado cívico de la plaza frente al templo y los comercios.",
+        "tip": "Empieza del lado opuesto de la plaza para ver la fachada completa antes de acercarte a la entrada.",
+        "finish": "Sigue por el borde del parque hacia la parroquia o la Casa Cural.",
+        "q2": "¿Hace falta entrar para ver los detalles?",
+        "a2": "Puedes comparar las dos plantas, las banderas y la relación con el parque desde la plaza.",
+        "manager": "La Alcaldía de Guatapé tiene sus oficinas en el Palacio Municipal. La fachada da al Parque Principal y el ingreso a los espacios administrativos se rige por la atención de la alcaldía.",
+        "features": "Fachada cívica de dos plantas que enmarca el Parque Principal."
+      },
+      "en": {
+        "history": "The heritage inventory records the municipal building alongside the main square and describes an inner courtyard with a garden and fountain. Its siting shows the square’s civic role.",
+        "observation": "Notice how the flags mark the entrance and how the two storeys define the civic side of the square opposite the church and shops.",
+        "tip": "Start across the square for the whole frontage before walking up to the entrance.",
+        "finish": "Follow the edge of the park towards the parish church or parish house.",
+        "q2": "Do I have to enter to see the details?",
+        "a2": "You can compare the two storeys, the flags and the relationship to the park from the square.",
+        "manager": "Guatapé’s municipal government works from the town hall. The frontage faces the main square, and access to municipal offices follows the town hall’s visitor arrangements.",
+        "features": "Two-storey civic façade framing the main square."
+      },
+      "zh": {
+        "history": "遗产名录将市政厅列为主广场边的建筑，并记载了带花园和喷泉的内院。所在位置体现了广场的市政功能。",
+        "observation": "观察旗杆如何标出入口，以及两层建筑怎样与广场另一侧的教堂和商铺相对。",
+        "tip": "先到广场对面看完整立面，再沿行人通道走到入口附近。",
+        "finish": "沿广场边缘步行前往堂区教堂或神父住宅。",
+        "q2": "一定要入内才能看到建筑细节吗？",
+        "a2": "在广场就能看到两层立面、旗杆与公共空间之间的关系。",
+        "manager": "瓜塔佩市政府在市政厅办公。建筑立面面向主广场，进入办公区按市政府接待安排。",
+        "features": "两层市政立面构成主广场的一侧。"
+      }
+    }
+  },
+  "parque-comfama-guatape": {
+    "langs": {
+      "es": {
+        "history": "La recreación del parque se organiza junto al embalse Peñol–Guatapé. La ubicación permite alternar las zonas de juego con recorridos al borde del agua.",
+        "observation": "Mira cómo cambian las vistas desde los senderos interiores hasta las áreas de descanso junto al embalse. El Peñón te orienta al final del paseo.",
+        "tip": "Elige primero la actividad de agua que quieres hacer y deja tiempo para una vuelta a pie por la orilla.",
+        "finish": "Acaba en un área de descanso y vuelve por el sendero principal hasta la entrada.",
+        "q2": "¿Puedo organizar una visita sin actividades acuáticas?",
+        "a2": "Sí. Combina los senderos y las zonas de descanso abiertas y consulta en la entrada cuáles están disponibles ese día.",
+        "manager": "Comfama opera el parque y publica los horarios, las tarifas y las condiciones de uso de las atracciones. En la entrada se confirma la programación del día.",
+        "features": "Senderos de orilla, zonas de descanso y actividades de agua."
+      },
+      "en": {
+        "history": "The park’s recreation areas are set around the shore of the Peñol–Guatapé reservoir. Its setting lets visitors alternate play areas with walks along the water.",
+        "observation": "See how the views change between the interior paths and the rest areas by the reservoir. Use the Peñón to orient yourself at the end of the walk.",
+        "tip": "Choose your water activity first and leave time to explore the shoreline on foot.",
+        "finish": "Finish in a rest area and follow the main path back to the entrance.",
+        "q2": "Can I visit without doing water activities?",
+        "a2": "Yes. Pair the open paths with the rest areas and check at the entrance which facilities are available that day.",
+        "manager": "Comfama operates the park and publishes its hours, rates and rules for the attractions. Check at the entrance for the day’s activity schedule.",
+        "features": "Shoreline paths, rest areas and water activities."
+      },
+      "zh": {
+        "history": "公园的游乐区布置在佩尼奥尔－瓜塔佩水库岸边。游玩之余，可以转到水边步道看景。",
+        "observation": "比较内侧步道和水库旁休息区的视野变化，走到水边后可用远处的巨岩辨认方向。",
+        "tip": "先安排最想体验的亲水项目，给沿岸散步另留一段时间。",
+        "finish": "以休息区为最后一站，再沿主步道回入口。",
+        "q2": "不参加水上活动可以怎么玩？",
+        "a2": "可以安排开放的步道和休息区，在入口查看当天开放的设施。",
+        "manager": "公园由康法马运营，开放时间、票价和设施使用条件均由其发布。在入口可核对当天的项目安排。",
+        "features": "水边步道、休息区和亲水项目集中于一处。"
+      }
+    },
+    "extraPhotos": [
+      {
+        "src": "/oriente/tablas-comfama-guatape.webp",
+        "caption": {
+          "es": "Tablas a remo en el embalse",
+          "en": "Paddleboarding on the reservoir",
+          "zh": "水库上的桨板活动"
+        }
+      },
+      {
+        "src": "/oriente/aguaventura-comfama-guatape.webp",
+        "caption": {
+          "es": "Circuito flotante de Aguaventura",
+          "en": "Aguaventura floating obstacle course",
+          "zh": "水上漂浮障碍路线"
+        }
+      }
+    ]
+  },
+  "parque-cementerio-el-penol": {
+    "langs": {
+      "es": {
+        "history": "El traslado desde el Viejo Peñol también movió piezas del antiguo cementerio. El parque conserva dos ángeles del escultor Alonso Montoya Giraldo.",
+        "observation": "Busca primero el Ángel del Silencio y luego el ángel de la trompeta. Compara el gesto de cada figura y la forma en que los jardines enmarcan las esculturas.",
+        "tip": "Haz una visita breve y silenciosa por los caminos principales. Si hay un servicio, cede el paso y continúa en otro momento.",
+        "finish": "Regresa por el camino principal sin atravesar las parcelas funerarias.",
+        "q2": "¿Cómo incluirlo en un recorrido de memoria de El Peñol?",
+        "a2": "Empieza en el museo histórico para situar el traslado del pueblo y sigue al cementerio para ver piezas que venían del antiguo casco.",
+        "manager": "La Alcaldía de El Peñol incluye el cementerio en su inventario patrimonial. Coordina la entrada con el personal del recinto y da prioridad a las actividades funerarias.",
+        "features": "Dos ángeles trasladados del Viejo Peñol en un cementerio ajardinado."
+      },
+      "en": {
+        "history": "The relocation of Old El Peñol also involved moving works from its former cemetery. The park preserves two angels by sculptor Alonso Montoya Giraldo.",
+        "observation": "Find the Angel of Silence first and the trumpeting angel next. Compare their gestures and the gardens that frame them.",
+        "tip": "Keep the visit brief and quiet and stay on the main paths. If a service is in progress, give way and continue another time.",
+        "finish": "Return along the main path without crossing burial plots.",
+        "q2": "How can I include it in an El Peñol history walk?",
+        "a2": "Begin at the history museum for the story of the relocation, then see the works brought from the old town at the cemetery.",
+        "manager": "The municipality of El Peñol includes the cemetery in its heritage inventory. Coordinate access with staff and give priority to funeral activities.",
+        "features": "Two angels moved from Old El Peñol, set among cemetery gardens."
+      },
+      "zh": {
+        "history": "旧埃尔佩尼奥尔迁建时，旧墓园中的部分作品亦随之迁移。如今园内保留着阿隆索·蒙托亚·希拉尔多创作的两座天使雕塑。",
+        "observation": "先找沉默天使，再看吹号天使，比较两座雕像的动作和周围园林怎样衬托它们。",
+        "tip": "沿主步道安静短停。遇到仪式时为来访者让行，改在另一个时段参观。",
+        "finish": "沿主步道返回，不穿过墓穴区域。",
+        "q2": "如何把墓园编入埃尔佩尼奥尔历史路线？",
+        "a2": "先逛历史博物馆了解搬迁过程，再到墓园看从旧镇移来的实物。",
+        "manager": "埃尔佩尼奥尔市将墓园列入文化遗产名录。入园请向现场工作人员了解安排，并为正在进行的丧葬仪式让行。",
+        "features": "旧镇迁来的两座天使雕像分布在园林式墓园内。"
+      }
+    }
+  },
+  "balneario-nudillales": {
+    "langs": {
+      "es": {
+        "history": "La quebrada Nudillales forma parte del paisaje hídrico del barrio El Centenario. Allí donde se abre el cauce aparecen los remansos que aprovecha el balneario.",
+        "observation": "Fíjate en los estrechamientos entre rocas y en la transición al agua quieta. Desde un tramo seco se distingue mejor la secuencia.",
+        "tip": "Empieza con una vuelta por tierra para reconocer el cauce y ubica el sendero de salida antes de bajar a una poza.",
+        "finish": "Vuelve al barrio por el acceso original; evita caminar por el lecho para acortar el regreso.",
+        "q2": "¿Qué conviene hacer después de un aguacero?",
+        "a2": "Quédate en una orilla firme y evita el baño o los cruces si ha subido la corriente.",
+        "manager": "La Provincia del Agua, Bosques y Turismo identifica Nudillales como atractivo de Alejandría. Consulta en el acceso las instrucciones para baño y acampada.",
+        "features": "Pozas tranquilas entre tramos estrechos de la quebrada."
+      },
+      "en": {
+        "history": "Nudillales stream is part of the waterscape around El Centenario. The pool area lies where the channel widens and the current eases.",
+        "observation": "Look for the narrow runs between the rocks and their transition into still water. A dry bank gives the clearest view of that sequence.",
+        "tip": "Start with a dry-land circuit to read the stream and identify the way out before approaching a pool.",
+        "finish": "Return to the neighbourhood by the original entrance instead of cutting across the channel.",
+        "q2": "What should I do after a downpour?",
+        "a2": "Stay on a firm bank and avoid swimming or crossing if the current has risen.",
+        "manager": "The Province of Water, Forests and Tourism lists Nudillales as an attraction in Alejandría. Follow the instructions at the entrance for swimming and camping.",
+        "features": "Still pools between narrow reaches of the stream."
+      },
+      "zh": {
+        "history": "努迪亚莱斯溪是百年街区旁的水系之一。河道在这里变宽、水流变缓，形成供游览的天然水潭。",
+        "observation": "先看岩石之间的窄溪段，再看水流如何过渡到较平静的潭面。站在干燥河岸更容易看清这段变化。",
+        "tip": "先从岸上认清溪段，走近水潭前找到返程出口。",
+        "finish": "沿原入口回街区，不从水道抄近路。",
+        "q2": "刚下过大雨可以做什么？",
+        "a2": "停在坚实的岸边。如果水流上涨，避免下水或横穿溪流。",
+        "manager": "区域旅游机构将努迪亚莱斯列为亚历杭德里亚的游览地点。下水和露营请按入口处的现场安排进行。",
+        "features": "狭窄溪段之间分布较平静的水潭。"
+      }
+    }
+  },
+  "parroquia-san-pedro-alejandrino": {
+    "langs": {
+      "es": {
+        "history": "El templo lleva el nombre del patrono de Alejandría, San Pedro Alejandrino. Su fachada de ladrillo ocupa uno de los frentes del parque principal.",
+        "observation": "Alinea la vista con la puerta central para distinguir el eje de la fachada y luego desplázate hacia un costado para leer la profundidad de sus arcos.",
+        "tip": "Comienza en la parte abierta del parque, con espacio para retroceder sin estorbar a quienes entran al templo.",
+        "finish": "Vuelve al centro del parque y rodea la plaza antes de seguir hacia El Centenario.",
+        "q2": "¿Dónde me reúno con el grupo si algunos entran?",
+        "a2": "Utiliza un punto visible del parque frente a la iglesia y deja libre el umbral.",
+        "manager": "La parroquia de San Pedro Alejandrino atiende el templo y organiza el ingreso al interior. Desde el parque principal se puede visitar el exterior sin interrumpir el culto.",
+        "features": "Arcos de ladrillo y vista abierta desde el parque principal."
+      },
+      "en": {
+        "history": "The church is named for Alejandría’s patron, San Pedro Alejandrino. Its brick frontage forms one side of the main square.",
+        "observation": "Align the view with the main doorway to see the façade’s central axis, then move sideways to read the depth of the entrance arches.",
+        "tip": "Start in the open part of the square where you can step back without blocking people entering the church.",
+        "finish": "Return to the centre of the square and walk its perimeter before continuing to El Centenario.",
+        "q2": "Where should our group meet if some people go inside?",
+        "a2": "Pick a visible spot in the square facing the church and keep the doorway clear.",
+        "manager": "San Pedro Alejandrino parish looks after the church and arranges access inside. You can see the exterior from the main square without interrupting worship.",
+        "features": "Brick arches seen from the open main square."
+      },
+      "zh": {
+        "history": "教堂以亚历杭德里亚的主保圣人圣佩德罗·亚历杭德里诺命名。红砖立面占据主广场的一侧。",
+        "observation": "先把视线对准正门，看清立面中轴，再向一侧移动，感受门洞拱形的进深。",
+        "tip": "从广场开阔处开始，有地方退后看全貌，也不会妨碍来礼拜的人。",
+        "finish": "回到广场中央，绕广场走一圈后再前往百年街区。",
+        "q2": "如果同行的人入内，应该在哪里集合？",
+        "a2": "约在教堂正对面、容易看见的广场位置，门口留作通道。",
+        "manager": "圣佩德罗·亚历杭德里诺堂区负责教堂的日常使用和室内接待。在主广场可看外观，不影响礼拜。",
+        "features": "从主广场开阔处观察砖砌门拱。"
+      }
+    }
+  },
+  "charco-la-oscura-san-rafael": {
+    "langs": {
+      "es": {
+        "history": "Los caminos de La Araña atraviesan el entorno del antiguo Camino de Islitas. Por ese corredor de montaña pasaban los arrieros que movían mercancías entre poblaciones del Oriente antioqueño.",
+        "observation": "Busca el contraste entre la roca que encauza el agua, el fondo visible cerca de la orilla y el reflejo del bosque en el centro de la poza. Para fotografiar ese cambio de color, encuadra desde un tramo seco de la ribera.",
+        "tip": "Pide al conductor que confirme el punto de recogida al bajar en La Araña. Los distintos charcos del sector tienen accesos diferentes.",
+        "finish": "Antes de volver a la carretera, identifica el desvío por el que entraste. El sendero de retorno es el mismo de la ida.",
+        "q2": "¿La entrada de La Oscura sirve también para La Olleta?",
+        "a2": "Busca La Oscura por su nombre. La Olleta está en otro sector de la misma zona de charcos.",
+        "manager": "La Oscura está en jurisdicción de San Rafael. Para llegar a la poza, coordina el acceso por el sendero rural con un guía o anfitrión local."
+      },
+      "en": {
+        "history": "The paths through La Araña cross the area of the old Camino de Islitas. Muleteers used this mountain corridor to carry goods between settlements in eastern Antioquia.",
+        "observation": "Look for the rocks that channel the water, the visible bottom near the bank and the woodland reflected in the centre. Frame the changing water colour from a dry stretch of riverbank.",
+        "tip": "Ask the driver to confirm your pickup point when you get out in La Araña. The pools in this area have different access paths.",
+        "finish": "Before heading back to the road, identify the turnoff you used on the way in. Retrace the same path.",
+        "q2": "Can I reach La Olleta through the La Oscura entrance?",
+        "a2": "Ask for La Oscura by name. La Olleta is in a different part of the same pool district.",
+        "manager": "La Oscura is in the municipality of San Rafael. Arrange access along the rural path with a local guide or host."
+      },
+      "zh": {
+        "history": "拉阿拉尼亚的山间小路穿过伊斯利塔斯古道一带。过去，赶骡人曾沿这条山路往来于安蒂奥基亚东部各镇，运送货物。",
+        "observation": "留意收束水流的岩石、岸边清晰可见的潭底，以及潭心的林木倒影。站在干燥的岸边取景，可拍下由浅到深的水色。",
+        "tip": "在拉阿拉尼亚下车时先和司机确认返程上车点。附近几处水潭走的是不同入口。",
+        "finish": "返回公路前，辨认来时岔路的方向，再循原路返回。",
+        "q2": "拉奥斯库拉与拉奥列塔水潭共用入口吗？",
+        "a2": "请按拉奥斯库拉的名称问路。拉奥列塔在同一片水潭区的另一个地段。",
+        "manager": "拉奥斯库拉水潭位于圣拉斐尔镇辖区。前往潭边的乡间步道可通过当地向导或接待方安排。"
+      }
+    }
+  },
+  "reserva-cueva-de-morgan": {
+    "langs": {
+      "es": {
+        "history": "La Cueva de Morgan nació en 2010 como emprendimiento familiar en la vereda La Estrella. En 2015 amplió su oferta con alojamiento rural, restaurante y actividades guiadas junto a las quebradas de San Rafael.",
+        "observation": "Tras el registro, pide que te señalen en el recorrido la piscina natural de la reserva y los caminos que salen hacia el río Arenal. Enmarca el agua entre el bosque y las rocas desde el sendero.",
+        "tip": "Distingue entre pasadía, alojamiento y excursión guiada al reservar. Pide el punto de encuentro y qué tramos cubre tu opción antes de salir de San Rafael.",
+        "finish": "Acaba en recepción y comprueba dónde te recoge el transporte, especialmente si la caminata guiada termina fuera del recinto.",
+        "q2": "¿La piscina natural de la reserva es la misma que los charcos del Arenal?",
+        "a2": "La piscina llamada Cueva de Morgan está dentro de la reserva. El río Arenal forma otros charcos, a los que se llega por senderos.",
+        "manager": "El equipo de la reserva natural La Cueva de Morgan gestiona la recepción, las reservas de alojamiento y las actividades. Las salidas en el entorno se coordinan con guías locales."
+      },
+      "en": {
+        "history": "La Cueva de Morgan began in 2010 as a family enterprise in the hamlet of La Estrella. In 2015 it expanded to offer country lodging, a restaurant and guided activities near the streams of San Rafael.",
+        "observation": "After check-in, ask staff to point out the reserve’s namesake natural pool and the paths towards the Arenal River. Frame the water between the woodland and the rocks from the path.",
+        "tip": "Distinguish between a day pass, overnight stay and guided excursion when booking. Ask where to meet and which route your booking covers before leaving San Rafael.",
+        "finish": "Finish at reception and check your pickup point, especially if your guided walk ends outside the grounds.",
+        "q2": "Is the reserve’s natural pool the same as the pools on the Arenal?",
+        "a2": "The pool called La Cueva de Morgan is inside the reserve. There are other pools on the Arenal River that you can reach by walking trails.",
+        "manager": "The La Cueva de Morgan reserve team manages reception, accommodation bookings and activities. It coordinates trips in the surrounding area with local guides."
+      },
+      "zh": {
+        "history": "摩根洞自然保护区始于 2010 年，是拉埃斯特雷亚村的一项家庭经营项目。2015 年起，项目增加了乡村住宿、餐饮以及圣拉斐尔溪流周边的向导活动。",
+        "observation": "登记后，请工作人员指出园内同名水潭，以及通往阿雷纳尔河的步道。在步道上取景，可以把树林、岩石和水面放进同一画面。",
+        "tip": "预订时区分一日游、过夜住宿和向导行程。在离开圣拉斐尔镇中心前，问清集合点和预订所含路线。",
+        "finish": "游程结束后回到接待处核对接车点。如果向导路线在园外结束，提前约好返程上车位置。",
+        "q2": "园内同名水潭和阿雷纳尔河水潭是同一个吗？",
+        "a2": "摩根洞水潭位于保护区内。阿雷纳尔河还有其他水潭，可沿步道前往。",
+        "manager": "摩根洞自然保护区团队负责接待、住宿预订和园内活动。周边游览由保护区团队与当地向导协调。"
+      }
+    },
+    "managementSource": "https://cuevademorgan.com/nosotros/"
+  },
+  "piedra-el-tabor-san-carlos": {
+    "langs": {
+      "es": {
+        "history": "El Tabor forma parte del batolito antioqueño, una gran masa de roca que aflora en varios puntos del Oriente. Desde la vereda, la pared del peñón permite reconocer el relieve rocoso que sobresale del bosque.",
+        "observation": "Durante la subida, aprovecha los claros para comparar la pared del peñón con las montañas que la rodean. Arriba, abre el encuadre hacia el valle y espera a que se despejen las nubes para distinguir los planos del paisaje.",
+        "tip": "Acuerda con el guía el punto exacto de encuentro por Vallejuelos y el regreso a San Carlos. Si tu plan incluye fotografiar el paisaje desde arriba, deja tiempo para bajar con luz.",
+        "finish": "Haz la última foto desde un punto firme del mirador, lejos del borde. Baja por el mismo tramo acordado con el guía hasta el punto de recogida.",
+        "q2": "¿Puedo usar el mapa para llegar directamente a la cima en coche?",
+        "a2": "Usa el mapa para identificar la vereda y acuerda el acceso con el guía. La parte final es una subida a pie.",
+        "manager": "La autoridad ambiental regional Cornare documenta el acceso en el plan de manejo de Las Camelias. Los guías locales coordinan el recorrido y el paso por los predios."
+      },
+      "en": {
+        "history": "El Tabor belongs to the Antioquian Batholith, a vast body of rock exposed at several points in eastern Antioquia. From the hamlet, the cliff shows how sharply the rock rises above the woodland.",
+        "observation": "On the climb, use clearings to compare the rock face with the surrounding mountains. At the viewpoint, frame a wide view down the valley and wait for breaks in the clouds to pick out the layers of hills.",
+        "tip": "Confirm the exact meeting point via Vallejuelos and the return ride to San Carlos with your guide. If you plan to photograph the summit view, keep enough daylight for the descent.",
+        "finish": "Take your last photo from firm ground well back from the edge. Return along the agreed route to the pickup point.",
+        "q2": "Can I follow the map and drive straight to the top?",
+        "a2": "Use the map to locate the hamlet and agree on access with your guide. The final ascent is on foot.",
+        "manager": "Regional environmental authority Cornare documents the approach in the Las Camelias management plan. Local guides coordinate the walk and access across properties."
+      },
+      "zh": {
+        "history": "埃尔塔沃尔巨岩属于安蒂奥基亚岩基。这片巨大的岩体在东部山区多处露出地表。站在村里就能看见岩壁突起在森林上方。",
+        "observation": "上山途中，利用树木较稀疏的位置，把岩壁和周围群山放在一起观察。登上观景点后可朝河谷拍全景，等云雾散开再辨认远近山脊。",
+        "tip": "提前与向导核对经巴列胡埃洛斯前往的集合点，并安排回圣卡洛斯的车辆。计划在山顶拍照时，要给下山留足白昼。",
+        "finish": "最后一张照片在远离边缘的平稳地面拍摄，再按与向导约定的路线下山，到原集合点上车。",
+        "q2": "能按地图导航直接开车到山顶吗？",
+        "a2": "地图用于辨认所在乡村。入口请与向导约定，最后的上山路段需要步行。",
+        "manager": "区域环境主管机构科尔纳雷在拉斯卡梅利亚斯管理计划中记录了进山路线。具体步行线路和穿过乡间地块的安排由当地向导协调。"
+      }
+    }
+  },
+  "iglesia-nuestra-senora-de-los-dolores-san-carlos": {
+    "langs": {
+      "es": {
+        "history": "El templo creció a partir de una capilla reformada en 1895. La construcción de un nuevo edificio comenzó en 1935 y la torre se terminó en 1953. Esas etapas explican por qué la torre es un hito del parque Bolívar y, a la vez, enmarca la entrada a la nave central.",
+        "observation": "Desde una nave lateral, compara las arcadas de medio punto con los capiteles cónicos. Desde el parque, el reloj y el campanario se alinean con el acceso principal y sirven de eje para una foto vertical.",
+        "tip": "Si el templo está abierto, empieza por el exterior y entra después por la puerta principal. Durante una celebración deja libres la nave central y la entrada.",
+        "finish": "Regresa a la plaza y busca un punto desde el que quepan la entrada, el reloj y la torre en el mismo encuadre.",
+        "q2": "¿Dónde se ven las imágenes de los patronos de San Carlos?",
+        "a2": "Mira hacia el altar mayor. Allí se encuentran las imágenes de Nuestra Señora de los Dolores y de San Carlos Borromeo.",
+        "manager": "La Parroquia Nuestra Señora de los Dolores pertenece a la Diócesis de Sonsón–Rionegro. El equipo parroquial organiza los oficios y el acceso al interior."
+      },
+      "en": {
+        "history": "The church grew out of a chapel remodelled in 1895. Work on a new building began in 1935 and the tower was completed in 1953. These phases explain how the tower came to serve as both a landmark on Bolívar Park and the entrance to the central nave.",
+        "observation": "From a side aisle, compare the rounded arches with the cone-shaped capitals. Across the square, the clock and bell chamber line up with the entrance for a vertical photograph.",
+        "tip": "Start outside and use the main door when it is open. Keep the central aisle and entrance clear during worship.",
+        "finish": "Return to the square and find a spot where the door, clock and tower all fit into the same frame.",
+        "q2": "Where can I see the images of the patron saints of San Carlos?",
+        "a2": "Look towards the main altar for the images of Our Lady of Sorrows and St Charles Borromeo.",
+        "manager": "Our Lady of Sorrows Parish belongs to the Diocese of Sonsón–Rionegro. Parish staff organise services and entry to the church."
+      },
+      "zh": {
+        "history": "教堂由一座 1895 年改建的小礼拜堂发展而来，新堂于 1935 年动工，塔楼于 1953 年完工。塔楼既是玻利瓦尔公园一侧的地标，也是中殿入口所在。",
+        "observation": "从侧廊观察半圆拱与呈锥状的柱头。在广场对面，入口、钟面和钟楼排成一条轴线，适合竖幅取景。",
+        "tip": "先看外立面，教堂开门后从正门进入。举行礼拜时给中殿通道和入口留出空间。",
+        "finish": "回到广场，找一个能把门、钟面和塔楼收入同一画面的位置。",
+        "q2": "在哪里能看到圣卡洛斯的主保圣人像？",
+        "a2": "朝主祭坛看，可见痛苦圣母像与圣嘉禄·鲍荣茂像。",
+        "manager": "痛苦圣母堂区隶属松松—里奥内格罗教区，礼拜和入内安排由堂区负责。"
+      }
+    }
+  },
+  "casa-de-la-memoria-san-carlos": {
+    "langs": {
+      "es": {
+        "history": "El antiguo Hotel Punchiná fue utilizado por grupos paramilitares durante el conflicto armado. Más tarde acogió al Centro de Acercamiento para la Reconciliación y la Reparación, que trabajó con familiares de víctimas. En abril de 2026 el inmueble se destinó de forma definitiva al proyecto municipal de memoria colectiva.",
+        "observation": "Empieza por reconocer la fachada del antiguo hotel y su emplazamiento dentro del casco urbano. Si hay una actividad programada, las historias compartidas por sus participantes ayudan a entender el cambio de uso del edificio.",
+        "tip": "Coordina la visita con la Alcaldía antes de contar con entrar. Si incluyes el Jardín de la Memoria, reserva un momento separado para cada lugar y pregunta antes de fotografiar a participantes.",
+        "finish": "Desde el antiguo hotel, continúa al Jardín de la Memoria para ver cómo la conmemoración también forma parte del espacio público del municipio.",
+        "q2": "¿Se puede entrar con una visita espontánea?",
+        "a2": "Consulta a la Alcaldía por las actividades programadas. El exterior permite localizar el inmueble durante un recorrido independiente por el centro.",
+        "manager": "La Alcaldía de San Carlos recibió el inmueble en abril de 2026 tras la destinación definitiva realizada por la Sociedad de Activos Especiales. En colaboración con el Centro Nacional de Memoria Histórica, el lugar se destina al proyecto local de memoria y reparación simbólica."
+      },
+      "en": {
+        "history": "The former Hotel Punchiná was used by paramilitary groups during the armed conflict. It later housed the Centre for Reconciliation and Reparation, which worked with victims’ families. In April 2026 the property was permanently assigned to the municipal collective memory project.",
+        "observation": "Start with the former hotel’s façade and its setting in the town centre. During a scheduled event, the stories shared by participants can help explain how the building’s role changed.",
+        "tip": "Arrange the visit with the municipal government before counting on indoor access. If you also visit the memorial garden, give each stop its own time and ask before photographing participants.",
+        "finish": "Continue from the former hotel to the memorial garden to see how public spaces in the town also hold memories of the conflict.",
+        "q2": "Can I walk in without an arranged visit?",
+        "a2": "Ask the municipal government about scheduled activities. You can identify the former hotel from outside during a self-guided walk through town.",
+        "manager": "San Carlos municipal government received the property in April 2026 after the Sociedad de Activos Especiales made the permanent allocation. With the National Centre for Historical Memory, the site is dedicated to the local memory and symbolic reparation project."
+      },
+      "zh": {
+        "history": "旧蓬奇纳酒店在武装冲突期间曾被准军事组织使用。后来，和解与赔偿中心在此开展工作，为受害者家属提供支持。2026 年 4 月，这栋建筑正式划拨给当地的集体记忆项目。",
+        "observation": "先辨认旧酒店的外立面，留意它在镇中心的位置。遇上预约的参访活动，可通过参与者讲述的故事了解建筑用途的转变。",
+        "tip": "计划入内时，先向镇政府了解活动安排。如果还要参观记忆花园，给两处各留一段时间，并在拍摄参与者前征得同意。",
+        "finish": "从旧酒店步行前往记忆花园，看看这座小镇如何在公共空间里纪念武装冲突受害者。",
+        "q2": "可以不预约直接入内吗？",
+        "a2": "请向镇政府询问已安排的活动。自行步行游览时，可先从街道上辨认旧酒店。",
+        "manager": "哥伦比亚特别资产管理机构于 2026 年 4 月正式将该建筑划拨给圣卡洛斯镇政府。镇政府与国家历史记忆中心合作，将此处用于集体记忆与象征性赔偿项目。"
+      }
+    },
+    "map": "Centro de Acercamiento para la Reconciliación y la Reparación (antiguo Hotel Punchiná), San Carlos, Antioquia, Colombia",
+    "managementSource": "https://saesas.gov.co/sala-de-prensa/noticias/inmueble-que-fue-centro-de-tortura-paramilitar-pasa-a-manos-de-la-alcaldia-de-san-carlos-antioquia"
+  },
+  "parque-principal-de-granada": {
+    "langs": {
+      "es": {
+        "history": "Granada es conocida como Pueblo de Plazas por sus dos núcleos urbanos. El parque principal agrupa el templo filial y la Alcaldía. La remodelación de 2016 dio prioridad al espacio público y a los árboles, que hoy marcan el recorrido por la plaza.",
+        "observation": "Haz una primera vuelta por el perímetro para ubicar las fachadas del ayuntamiento y del templo en lados distintos de la escena. Desde el borde opuesto al templo, prueba un encuadre amplio con la copa de los árboles y el espacio abierto.",
+        "tip": "Si llegas por carretera desde El Santuario, guarda por separado el parque principal y la parroquia Santa Bárbara. El primer atrio que encuentres puede ser el de la otra plaza.",
+        "finish": "Después de recorrer el centro cívico, enlaza a pie con la plaza de Santa Bárbara y compara el ambiente de las dos plazas.",
+        "q2": "¿Qué referencia doy al conductor para bajar en el parque principal?",
+        "a2": "Pide el parque junto a la Alcaldía municipal y el templo filial. Esas dos referencias sitúan esta plaza.",
+        "manager": "La Alcaldía de Granada gestiona el espacio público del parque principal. El acceso al templo filial que da a la plaza lo organiza la parroquia."
+      },
+      "en": {
+        "history": "Granada is known as the Town of Squares for its two town-centre hubs. The main square brings together the Filial Church and municipal hall. The 2016 renovation prioritised shared public space and trees, which now shape the walk through the square.",
+        "observation": "Walk the perimeter first to place the town hall and church façades in relation to one another. From the edge opposite the church, try a wide composition with the tree canopy and the open space in front.",
+        "tip": "If you are coming by road from El Santuario, save separate stops for the main square and Santa Bárbara parish. The first church forecourt you see may belong to the other square.",
+        "finish": "After seeing the civic centre, continue on foot to Santa Bárbara Square and compare how the two plazas are used.",
+        "q2": "What landmark should I give a driver for the main square?",
+        "a2": "Ask for the square by the municipal hall and the Filial Church. Those two buildings identify it.",
+        "manager": "Granada municipal government manages the public main square. The parish arranges entry to the Filial Church on the square."
+      },
+      "zh": {
+        "history": "格拉纳达因镇中心有两座广场，被称为「广场之镇」。主广场围绕附属教堂与镇政府展开。2016 年改造把公共空间和绿化放在首位，树冠与开敞场地构成了今天的步行景观。",
+        "observation": "先沿广场外围走一圈，找出镇政府和附属教堂的相对位置。从教堂对面拍广角画面，可同时纳入树冠和开敞广场。",
+        "tip": "从埃尔桑图阿里奥方向进镇时，分别保存主广场和圣巴尔巴拉堂的地图点。进镇先看到的教堂前庭可能属于另一座广场。",
+        "finish": "逛完镇政府一侧后步行去圣巴尔巴拉广场，比较两座广场不同的日常用途。",
+        "q2": "怎样告诉司机我想在主广场下车？",
+        "a2": "请说到镇政府和附属教堂旁的广场。这两栋建筑是辨认主广场的地标。",
+        "manager": "格拉纳达镇政府负责主广场公共空间的管理。广场旁附属教堂的入内安排由堂区负责。"
+      }
+    }
+  },
+  "salto-de-la-cascada-granada": {
+    "langs": {
+      "es": {
+        "history": "Antes de ganarse un lugar en los recorridos de naturaleza de Granada, el salto formaba parte de la historia eléctrica del municipio. Aquí estuvo la planta que abastecía al casco urbano, a unos cinco kilómetros por el camino a Galilea.",
+        "observation": "Busca un claro donde la parte superior del salto y la ladera boscosa queden en el mismo campo visual. Una foto vertical desde el camino muestra mejor el desnivel que un encuadre cerrado del agua.",
+        "tip": "Guarda el nombre de la vereda La Cascada y la dirección hacia Galilea como referencias distintas. Si vas con conductor, acuerda dónde se detiene el vehículo y por dónde se completa el trayecto a pie.",
+        "finish": "Al terminar, vuelve por el acceso de Galilea que usaste en la ida. Fotografía el salto desde terreno firme sin bajar por la ladera.",
+        "q2": "¿Puedo acercarme sin organizar una caminata larga?",
+        "a2": "El acceso se plantea desde la vía a Galilea. Consulta cuánto queda a pie desde el punto de descenso antes de salir del casco urbano.",
+        "manager": "El departamento incluye el salto en su inventario turístico de Granada. Consulta a la Alcaldía de Granada por el estado de la vía hacia Galilea y acuerda el acceso final con un guía local."
+      },
+      "en": {
+        "history": "Before it became a nature stop, the falls were part of Granada’s electricity supply. The old plant here served the town centre, around five kilometres away along the road towards Galilea.",
+        "observation": "Look for a clearing where the top of the falls and the wooded slope are both visible. A vertical photo from the path shows the height of the drop better than a tight crop of the water.",
+        "tip": "Save La Cascada as the destination hamlet and Galilea as the road direction. If you have a driver, agree where the vehicle will stop and where the final walking section begins.",
+        "finish": "Return via the same Galilea approach. Take photos of the falls from firm ground along the route, without going down the slope.",
+        "q2": "Can I visit without planning a long hike?",
+        "a2": "The approach is via the road towards Galilea. Ask how much walking remains from the drop-off point before leaving town.",
+        "manager": "The department lists the falls in Granada’s tourism inventory. Ask the municipal government about the road towards Galilea and arrange the final approach with a local guide."
+      },
+      "zh": {
+        "history": "成为自然景点之前，高瀑就与格拉纳达的供电史有关。这里曾有一座向镇区供电的电站，沿加利莱亚方向的公路距镇中心约五公里。",
+        "observation": "在路线上的开阔处同时观察瀑布上段和林木覆盖的山坡。从步道拍竖幅全景，比只拍水流更能看出落差。",
+        "tip": "把拉卡斯卡达村存为目的地，把加利莱亚存为公路方向。包车前往时，与司机约好下车位置和最后步行段的起点。",
+        "finish": "参观结束后，从来时的加利莱亚方向原路返回。拍瀑布时留在路线旁坚实的地面，无须下到坡面。",
+        "q2": "可以不走长距离徒步路线就看到瀑布吗？",
+        "a2": "请走通往加利莱亚的公路。出镇前先确认下车点离观瀑位置还有多远。",
+        "manager": "安蒂奥基亚省把这座瀑布列入格拉纳达旅游名录。通往加利莱亚的道路情况可向格拉纳达镇政府咨询，最后一段可由当地向导带路。"
+      }
+    }
+  },
+  "puente-crispulo-rojas-san-rafael": {
+    "langs": {
+      "es": {
+        "history": "El puente es un cruce cotidiano de San Rafael y forma parte de su patrimonio cultural. Según el relato local, las piezas metálicas llegaron a lomo de mula. Tras las obras de rehabilitación, el cruce volvió a abrir el 2 de octubre de 2020.",
+        "observation": "Desde la aproximación, compara la estructura metálica que salva el cauce con los estribos de concreto que la apoyan en las orillas. Usa los elementos metálicos para encuadrar la otra margen desde un lugar fuera de la circulación.",
+        "tip": "Empieza en la carrera 21 entre calles 16 y 17. El paso se comparte con bicicletas, motos y motocarros. Espera a un lado si vas a detenerte para una foto.",
+        "finish": "Si vas a seguir a pie por el casco urbano, enlaza con la Calle del Recuerdo. Es la continuación peatonal histórica que recuperó importancia con la reapertura.",
+        "q2": "¿Dónde saco una foto sin interrumpir el tránsito?",
+        "a2": "Hazla desde la aproximación, fuera de la calzada. Desde allí también se distinguen el metal del puente y sus apoyos de concreto.",
+        "manager": "La Administración Municipal de San Rafael y EPM estuvieron a cargo de la rehabilitación del puente. La Alcaldía es la referencia para consultar cambios de circulación local."
+      },
+      "en": {
+        "history": "The bridge is an everyday crossing in San Rafael and part of the town’s cultural heritage. Local accounts say the metal components arrived by mule. Following rehabilitation, the crossing reopened on 2 October 2020.",
+        "observation": "From the approach, compare the metal span over the water with its concrete abutments on either bank. Frame the far side through the metalwork from a spot clear of traffic.",
+        "tip": "Start on Carrera 21 between Calles 16 and 17. Pedestrians share the crossing with bicycles, motorbikes and motor tricycles. Step aside if you stop for a photo.",
+        "finish": "If you are continuing on foot through town, link up with Calle del Recuerdo. This historic pedestrian street regained importance when the bridge reopened.",
+        "q2": "Where can I take a photo without holding up traffic?",
+        "a2": "Shoot from the approach, outside the carriageway. From there you can see both the bridge’s metalwork and its concrete supports.",
+        "manager": "San Rafael municipal government and EPM carried out the bridge rehabilitation. Check with the municipality for changes to local traffic arrangements."
+      },
+      "zh": {
+        "history": "这座桥是圣拉斐尔居民日常通行的要道，也是当地文化遗产。据当地人讲，桥的金属部件当年靠骡子运来。修复后，大桥于 2020 年 10 月 2 日重新开放。",
+        "observation": "从引桥一侧观察横跨河道的金属结构，再比较两岸承托桥身的混凝土桥台。从不妨碍通行的位置取景，可以借金属构件框住对岸。",
+        "tip": "从第 21 大道上第 16 街与第 17 街之间的入口上桥。自行车、摩托车和机动三轮车也会通过，停下来拍照时请退到一旁。",
+        "finish": "还要在镇内走一段时，可接上回忆街。大桥重新开放后，这条历史步行街重新成为串联街区的一环。",
+        "q2": "在哪里拍照才不影响过桥车辆？",
+        "a2": "站在桥头车行道之外拍摄。从这里也能看清金属桥身和混凝土桥台。",
+        "manager": "大桥修复工程由圣拉斐尔镇政府和麦德林公共事业公司（EPM）共同负责。镇内通行安排如有变动，可向镇政府查询。"
+      }
+    }
+  },
+  "templo-filial-granada": {
+    "langs": {
+      "es": {
+        "history": "El templo es patrimonio histórico y arquitectónico de Antioquia por sus técnicas tradicionales y su papel en la formación del casco urbano. Entre 1880 y 1890, la población y las oficinas administrativas fueron creciendo alrededor de la iglesia.",
+        "observation": "Mira el edificio desde el centro de la plaza para entender cómo se relaciona con el espacio cívico. En el interior, fíjate en el uso de la madera y en las imágenes religiosas vinculadas a la historia de Granada.",
+        "tip": "Separa en el mapa el templo filial, junto a la Alcaldía, de la iglesia parroquial de Santa Bárbara. Si la entrada está abierta, recorre el interior con discreción y deja libre el umbral.",
+        "finish": "Sal a la plaza y retrocede hasta un punto en el que puedas incluir la fachada y el espacio público en una misma fotografía.",
+        "q2": "¿Por qué se conoce como templo filial?",
+        "a2": "Porque complementa a la Parroquia Santa Bárbara. Los dos templos tienen entradas y plazas distintas.",
+        "manager": "La Parroquia Santa Bárbara organiza el culto y el acceso al templo filial. El edificio figura en el patrimonio histórico y arquitectónico del departamento de Antioquia."
+      },
+      "en": {
+        "history": "The church is protected as Antioquian architectural and historic heritage for its traditional building techniques and its part in forming the town centre. Between 1880 and 1890, homes and administrative offices grew up around it.",
+        "observation": "View the building from the middle of the square to understand how it fits into the civic space. Inside, look for the use of timber and the religious images tied to Granada’s history.",
+        "tip": "Save separate map points for the Filial Church beside the town hall and Santa Bárbara Parish Church. If the door is open, visit quietly and keep the threshold clear.",
+        "finish": "Go back out into the square and step far enough away to include both the façade and the open public space in the frame.",
+        "q2": "Why is it called the Filial Church?",
+        "a2": "It serves as a branch of Santa Bárbara parish. The two churches have separate entrances and face different squares.",
+        "manager": "Santa Bárbara parish coordinates worship and access at the Filial Church. The building is listed as architectural and historic heritage of the Department of Antioquia."
+      },
+      "zh": {
+        "history": "这座教堂因传统建造工艺以及对镇区发展的影响，被列入安蒂奥基亚省历史与建筑遗产。1880 至 1890 年间，居民住宅和行政办公场所逐渐在教堂周围聚集。",
+        "observation": "从广场中部观察教堂与公共空间的关系。入内后留意木构件和与格拉纳达地方史相关的宗教造像。",
+        "tip": "在地图上分别保存镇政府旁的附属教堂与圣巴尔巴拉堂。开放时请轻声参观，并给门口留出通道。",
+        "finish": "出门回到广场，后退几步，把教堂立面和前方的公共空间收入同一个画面。",
+        "q2": "为什么它叫附属教堂？",
+        "a2": "它是圣巴尔巴拉堂区的附属礼拜场所。两座教堂各有入口，分别面向不同的广场。",
+        "manager": "圣巴尔巴拉堂区负责附属教堂的礼拜和入内安排。这座建筑列入安蒂奥基亚省历史与建筑遗产。"
+      }
+    },
+    "map": "Templo Filial de Granada, Parque Principal, Granada, Antioquia, Colombia"
+  },
+  "casa-de-la-convencion-rionegro": {
+    "langs": {
+      "es": {
+        "history": "La Convención de 1863 dio nombre a esta casa y al texto constitucional que organizó los Estados Unidos de Colombia. Hoy, las salas relacionan ese episodio con la vida de la región y el archivo municipal conserva documentos para la investigación.",
+        "observation": "Desde el zaguán, compara el espesor de los muros de tapia con la ligereza de las galerías de madera que dan al patio. El paso de la calle al espacio abierto ayuda a leer la distribución doméstica de la casa.",
+        "tip": "Deja tiempo para las cartelas de la Convención antes de recorrer las demás salas. Si vas por un documento, consulta al archivo por separado.",
+        "finish": "Al salir por la Calle 51, vuelve a la plaza para situar la casa dentro del casco histórico.",
+        "q2": "¿Se consulta el archivo con la misma visita?",
+        "a2": "Pide indicaciones al personal del archivo. El recorrido del museo y la consulta de documentos tienen sus propias condiciones.",
+        "manager": "El municipio de Rionegro conserva su Archivo Histórico en la Casa de la Convención. El personal del recinto orienta el recorrido por las salas y el acceso a los fondos documentales.",
+        "features": "El patio permite ver de un solo vistazo las galerías de madera y los muros de tapia de la casa."
+      },
+      "en": {
+        "history": "The 1863 Convention gave the house its name and produced the constitution that organised the United States of Colombia. The galleries now put that episode in a regional context, and the municipal archive preserves documents for research.",
+        "observation": "From the entrance passage, compare the thick rammed-earth walls with the lighter timber galleries around the open courtyard. The shift from street to patio makes the old domestic layout easier to read.",
+        "tip": "Leave time for the Convention labels before moving to the other galleries. Contact the archive separately if you are looking for a document.",
+        "finish": "On leaving through Calle 51, return to the square to place the house in the wider historic centre.",
+        "q2": "Can I consult the archive as part of a museum visit?",
+        "a2": "Ask archive staff for details. Museum visits and document consultation have separate arrangements.",
+        "manager": "Rionegro municipality keeps its Historical Archive in Convention House. Staff can direct you through the galleries and explain how to consult the collections.",
+        "features": "The courtyard gives a single view of the timber galleries and the house’s rammed-earth walls."
+      },
+      "zh": {
+        "history": "1863年举行的里奥内格罗制宪会议为这座宅邸留下了名字，会议制定的宪法确立了哥伦比亚合众国的政治架构。馆内展览把这段历史放回当地生活中讲述，市档案馆则保存供研究查阅的文献。",
+        "observation": "从门厅走向庭院，对比厚实的夯土墙与开敞的木廊。街道、门厅和露天院落之间的过渡，让老宅的布局一目了然。",
+        "tip": "先留时间阅读制宪会议展区的说明，再看其他展室。专程查阅文献时，可提前联系档案馆。",
+        "finish": "从51街离开后步行返回广场，看看这座宅邸在老城街区中的位置。",
+        "q2": "看展时能顺便查阅档案吗？",
+        "a2": "请先向档案馆工作人员询问。参观展览和查阅档案各有安排。",
+        "manager": "里奥内格罗市政府将市历史档案馆设在制宪会议故居。馆内工作人员可介绍展室参观路线和档案查阅方式。",
+        "features": "站在天井里，可以同时看到环绕院落的木廊与夯土墙。"
+      }
+    }
+  },
+  "concatedral-san-nicolas-rionegro": {
+    "langs": {
+      "es": {
+        "history": "El templo se inauguró en 1804. En su sacristía se firmó en 1812 la constitución del Estado de Antioquia, un episodio que vincula la iglesia con la historia política de la región.",
+        "observation": "Desde el fondo de la plaza, sigue el eje de la puerta central hacia las torres. Al acercarte, observa cómo la simetría de la fachada ordena la vista desde la Carrera 50.",
+        "tip": "Haz primero la vuelta exterior. Si hay misa, podrás ver de cerca la portada desde el atrio y dejar la nave para después.",
+        "finish": "Vuelve al borde opuesto de la plaza para una última vista completa de la fachada.",
+        "q2": "¿Qué se puede ver sin entrar?",
+        "a2": "Desde la plaza se distinguen la portada, las dos torres y sus cúpulas. El atrio permite acercarse sin pasar por las puertas.",
+        "manager": "La Concatedral de San Nicolás el Magno es una parroquia de la Diócesis de Sonsón-Rionegro. La parroquia organiza las celebraciones y la entrada al interior.",
+        "features": "Desde la plaza, las torres enmarcan la portada central."
+      },
+      "en": {
+        "history": "The church opened in 1804. Its sacristy was the setting for the signing of Antioquia’s state constitution in 1812, linking the building to the region’s political history.",
+        "observation": "From the far side of the square, follow the line from the central door to the towers. Up close, notice how the symmetrical frontage anchors the view from Carrera 50.",
+        "tip": "Walk the outside first. During Mass, you can see the doorway from the forecourt and leave the nave for later.",
+        "finish": "Return to the far side of the square for one last full view of the frontage.",
+        "q2": "What can I see without going inside?",
+        "a2": "From the square, you can see the portal, twin towers and domes. The forecourt offers a closer look before the church doors.",
+        "manager": "The Co-Cathedral of St Nicholas the Great is a parish in the Diocese of Sonsón-Rionegro. The parish arranges services and indoor access.",
+        "features": "From the square, the two towers frame the central portal."
+      },
+      "zh": {
+        "history": "这座教堂于1804年落成启用。1812年，安蒂奥基亚州宪法在教堂的祭衣间签署，使这座宗教建筑也成为地方政治史的见证。",
+        "observation": "从广场另一侧沿正门向上看，两座塔楼分列两旁。走近后留意正立面的对称布局，以及它如何构成从50大道望去的街景焦点。",
+        "tip": "先绕到教堂外面看看。遇上弥撒，可以在前庭近看入口，待仪式结束后再进中殿。",
+        "finish": "回到广场远端，最后看一眼完整的教堂立面。",
+        "q2": "只在室外能看到哪些细节？",
+        "a2": "在广场可以看清门廊、双塔与穹顶。走到前庭就能近看正门。",
+        "manager": "圣尼古拉大辅主教座堂属于松松－里奥内格罗教区。堂区负责安排礼仪及室内参观。",
+        "features": "站在广场上，可以看清双塔怎样分列在教堂正门两侧。"
+      }
+    }
+  },
+  "plaza-de-la-libertad-rionegro": {
+    "langs": {
+      "es": {
+        "history": "La plaza reúne las calles del centro histórico frente a la concatedral. La segunda fase de las obras, entregada en 2020, ajustó el espacio peatonal en torno a este punto de encuentro.",
+        "observation": "Fíjate en las transiciones entre pavimento, zonas de asiento y calles laterales. En la diagonal hacia la concatedral se entiende mejor cómo la plaza organiza los recorridos a pie.",
+        "tip": "Úsala como punto de encuentro si el grupo llega por calles distintas. Conviene hacer primero un tramo por el perímetro antes de atravesar el centro.",
+        "finish": "Termina junto a la salida hacia Calle 51 para enlazar a pie con la Casa de la Convención.",
+        "q2": "¿Cuál es una buena parada corta?",
+        "a2": "Cruza en diagonal hacia la concatedral y regresa por un borde de la plaza. En esa vuelta se aprecian la fachada y el pavimento renovado.",
+        "manager": "La Plaza de la Libertad forma parte del espacio público del municipio de Rionegro. La empresa pública Edeso ejecutó la segunda fase de renovación de la plaza.",
+        "features": "La diagonal de la plaza reúne el pavimento renovado y las torres de la concatedral."
+      },
+      "en": {
+        "history": "The square brings the streets of the historic centre together in front of the co-cathedral. The second phase of works, completed in 2020, reshaped pedestrian space around this meeting point.",
+        "observation": "Look where paving, seating and side streets meet. The diagonal towards the co-cathedral gives a clear view of how the square organises foot traffic.",
+        "tip": "Use the square as a meeting point if your group arrives from different streets. Start along one edge before crossing the middle.",
+        "finish": "Finish at the Calle 51 exit to continue on foot to Convention House.",
+        "q2": "What makes a good short stop?",
+        "a2": "Cross diagonally towards the co-cathedral and return along an edge. The loop gives a clear look at both the frontage and the renewed paving.",
+        "manager": "Liberty Square is a public space in the municipality of Rionegro. The municipal development company Edeso carried out the second phase of the square’s renovation.",
+        "features": "The diagonal across the square brings the renewed paving and the co-cathedral towers into one view."
+      },
+      "zh": {
+        "history": "老城区的几条街道在辅主教座堂前汇入自由广场。2020年交付的二期改造重新整理了公共步行空间，让往来的行人更容易在此会合。",
+        "observation": "留意铺地、休息座椅和侧街之间的衔接。沿广场斜向望向教堂，更容易看清几条步行路线的走向。",
+        "tip": "同行者从不同街口到达时，可以约在这里会合。横穿广场前，先沿边缘走一段。",
+        "finish": "最后从通往51街的出口离开，步行接上制宪会议故居。",
+        "q2": "只停一小会儿，怎么走最合适？",
+        "a2": "斜穿广场走向教堂，再沿一侧折回。一路能同时看到教堂立面和更新后的铺地。",
+        "manager": "自由广场属于里奥内格罗市的公共空间。市属开发机构埃德索负责了广场第二阶段的改造工程。",
+        "features": "沿对角线望去，更新后的铺地和辅主教座堂的双塔可以一起收入视野。"
+      }
+    }
+  },
+  "puente-mejia-rionegro": {
+    "langs": {
+      "es": {
+        "history": "El puente de madera del siglo XIX recuerda el antiguo paso entre Llanogrande y el valle de San Nicolás. Su nombre honra a Liborio Mejía, figura de la independencia nacida en Rionegro.",
+        "observation": "Mira la cubierta de lado para distinguir su vuelo sobre la pasarela. Desde el acceso público se ven las piezas de madera labrada que conforman el paso.",
+        "tip": "Primero localiza el acceso señalizado. Si el tablero está cerrado o húmedo, observa el conjunto desde un punto firme y público.",
+        "finish": "Regresa por el acceso peatonal hacia el sector San Nicolás cuando termines de ver la ribera.",
+        "q2": "¿Vale la pena si está cerrado el paso?",
+        "a2": "Sí. El tejado y la silueta del puente se aprecian desde el acceso público, sin cruzar.",
+        "manager": "El municipio de Rionegro incluye el Puente Mejía en su inventario patrimonial del plan de ordenamiento. La señalización municipal indica las condiciones de acceso al cruce.",
+        "features": "El puente conserva el carácter de un paso cubierto de madera sobre el río Negro."
+      },
+      "en": {
+        "history": "The nineteenth-century timber bridge recalls the former crossing between Llanogrande and the San Nicolás valley. It is named for Liborio Mejía, an independence figure born in Rionegro.",
+        "observation": "Look at the roof from the side to see how it projects over the footway. The public approach gives a view of the worked timber without having to cross.",
+        "tip": "Find the posted access first. If the deck is closed or wet, view the bridge from firm public ground.",
+        "finish": "After viewing the riverbank, return along the pedestrian approach towards the San Nicolás area.",
+        "q2": "Is it worth visiting if the crossing is closed?",
+        "a2": "Yes. The roof and outline are visible from the public approach without crossing.",
+        "manager": "Rionegro municipality lists Mejía Bridge as a heritage asset in its land-use plan. Municipal signs set out the conditions for using the crossing.",
+        "features": "The bridge retains the character of a covered timber crossing over the Río Negro."
+      },
+      "zh": {
+        "history": "这座19世纪的木桥曾是兰诺格兰德与圣尼古拉斯谷之间的过河通道。桥名纪念出生于里奥内格罗的独立运动人物利沃里奥·梅希亚。",
+        "observation": "从侧面看屋顶，就能辨认它伸到桥面上方的挑檐。在公共入口处也看得到加工过的木构件。",
+        "tip": "先找设有通行标识的入口。桥面关闭或湿滑时，可在坚实的公共步行区域远观。",
+        "finish": "看完河岸后，沿来时的步行入口返回圣尼古拉斯一带。",
+        "q2": "桥面不开放，还值得去吗？",
+        "a2": "可以。从公共入口就能看清屋顶和整座桥的轮廓。",
+        "manager": "里奥内格罗市将梅希亚桥列入土地利用规划的文化遗产清单。现场的市政标识说明桥面通行条件。",
+        "features": "黑河上的梅希亚桥至今保有木构廊桥的样貌。"
+      }
+    }
+  },
+  "parque-san-antonio-de-pereira": {
+    "langs": {
+      "es": {
+        "history": "La renovación de 2026 conservó la arquitectura del quiosco de retretas y recuperó piezas del mobiliario tradicional. El bronce de José María Córdova recrea una escultura de 1920.",
+        "observation": "Busca el quiosco francés y compara su cubierta con las rejas metálicas y las bancas de madera restauradas. Luego recorre uno de los bordes para ver cómo el parque enlaza con la iglesia y las tiendas.",
+        "tip": "Si llegas por los postres, guarda ese alto para después de la vuelta. En días de fiesta, acuerda un punto de recogida fuera del perímetro más concurrido.",
+        "finish": "Termina el paseo en la salida de la Calle 23 y cruza hacia el comercio por un paso peatonal.",
+        "q2": "¿Qué elementos quedaron de la plaza anterior?",
+        "a2": "El proyecto conservó la arquitectura del quiosco, restauró rejas y bancas y recreó el monumento de Córdova.",
+        "manager": "La Alcaldía de Rionegro es responsable del espacio público del parque. Edeso ejecutó la renovación entregada en 2026. Los cafés y las tiendas de postres gestionan sus propios horarios.",
+        "features": "El quiosco francés, la fuente y el monumento a Córdova sirven de referencias para recorrer la plaza."
+      },
+      "en": {
+        "history": "The 2026 renovation preserved the architecture of the bandstand and restored traditional park furnishings. The bronze of José María Córdova recreates a sculpture from 1920.",
+        "observation": "Find the French-style bandstand and compare its roof with the restored metal railings and wooden benches. Then walk an edge to see how the square connects the church and shops.",
+        "tip": "If you came for dessert, save it until after a lap around the park. On festival days, pick a meeting point outside the busiest part of the perimeter.",
+        "finish": "Finish at the Calle 23 exit and use a pedestrian crossing to reach the shops.",
+        "q2": "What remains from the earlier square?",
+        "a2": "The project preserved the bandstand’s architecture, restored metalwork and benches, and recreated the Córdova monument.",
+        "manager": "Rionegro’s municipal government is responsible for the park’s public space. Edeso carried out the renovation delivered in 2026. The cafés and dessert shops keep their own hours.",
+        "features": "The French-style bandstand, fountain and Córdova monument are useful landmarks for a walk around the square."
+      },
+      "zh": {
+        "history": "2026年改造时保留了原有的音乐亭建筑，并修复了一部分传统公共设施。广场上的科尔多瓦铜像复刻了1920年的雕塑。",
+        "observation": "先认出法式音乐亭，看看亭顶的造型，再近看修复后的金属栏杆和木质长椅。沿边缘走一段，就能看清教堂和商铺如何围绕广场分布。",
+        "tip": "打算吃甜点的话，可以先逛完广场再去店里。节庆日可约在较清静的外围街口会合。",
+        "finish": "从23街的出口离开，走人行过街处前往周边店铺。",
+        "q2": "旧广场留下了哪些东西？",
+        "a2": "改造保留了音乐亭的建筑，修复了栏杆与长椅，并复刻了科尔多瓦纪念雕像。",
+        "manager": "公园的公共空间由里奥内格罗市政府负责。埃德索实施了2026年交付的改造工程，周边咖啡店和甜品店各自安排营业时间。",
+        "features": "法式音乐亭、喷泉和科尔多瓦纪念像是绕广场步行时的三个地标。"
+      }
+    }
+  },
+  "parque-comfama-rionegro-tutucan": {
+    "langs": {
+      "es": {
+        "history": "Comfama presenta Tutucán como una recreación a escala real de un pueblo antioqueño, con más de 25 años de historia. Su programación incorpora tradiciones de distintos municipios de Antioquia.",
+        "observation": "Mira cómo se disponen la plaza y las fachadas alrededor de las calles de Tutucán. Los personajes y actos del día hacen del conjunto un espacio vivo para recorrer a pie.",
+        "tip": "Decide antes de entrar si te interesan las piscinas o solo el pueblo. Así puedes elegir la manilla adecuada y dedicar el primer tramo a la actividad que más te interesa.",
+        "finish": "Si tienes manilla general y vas a las piscinas, termina la vuelta a Tutucán antes de cambiarte para ir a la zona húmeda.",
+        "q2": "¿La manilla de Tutucán incluye las atracciones?",
+        "a2": "No. Esa manilla cubre Tutucán y las zonas verdes, mientras que Todo Parque incluye también las atracciones del recinto.",
+        "manager": "Comfama opera el parque de Rionegro y Tutucán. El operador publica las condiciones de acceso, las opciones de manilla y la programación cultural del pueblo recreado.",
+        "features": "La plaza de Tutucán sirve de punto de partida para recorrer las calles del pueblo recreado."
+      },
+      "en": {
+        "history": "Comfama describes Tutucán as a full-scale recreation of an Antioquian town with more than 25 years of history. Its programme brings together traditions from different municipalities across Antioquia.",
+        "observation": "Look at how the square and façades are arranged around Tutucán’s streets. Costumed characters and the day’s activities make this an area to explore on foot.",
+        "tip": "Decide before entering whether you want the pools as well as the town. That makes it easier to choose a wristband and start with the activity you care about most.",
+        "finish": "If you have a full-park wristband and plan to swim, finish your Tutucán walk before changing for the pools.",
+        "q2": "Does a Tutucán wristband include the rides?",
+        "a2": "The Tutucán wristband covers the recreated town and green areas. The full-park wristband also includes the park’s attractions.",
+        "manager": "Comfama operates Rionegro Park and Tutucán. It publishes entry conditions, wristband options and the cultural programme for the recreated town.",
+        "features": "Tutucán’s square is the starting point for a walk around the recreated town."
+      },
+      "zh": {
+        "history": "据科姆法马介绍，图图坎是一座按实际尺度营造的安蒂奥基亚小镇，已有超过25年的历史。镇内活动汇集了安蒂奥基亚不同市镇的传统。",
+        "observation": "走进图图坎，看看广场、街巷和沿街建筑怎样布局。镇内角色与活动会随演出日程变化，适合慢慢步行寻找。",
+        "tip": "进场前先想好是否要游泳或玩游乐设施，再选择合适的腕带，优先安排最想体验的项目。",
+        "finish": "购买全园腕带并计划游泳时，可以先逛完图图坎，再换泳装前往泳池区。",
+        "q2": "图图坎腕带包含游乐设施吗？",
+        "a2": "图图坎腕带覆盖仿建小镇和园内绿地。购买全园腕带也可体验园内游乐设施。",
+        "manager": "里奥内格罗公园与图图坎由科姆法马运营。运营方发布入园规则、腕带选项和仿建小镇的文化活动日程。",
+        "features": "图图坎的中心广场适合作为步行游览仿建小镇的起点。"
+      }
+    }
+  },
+  "basilica-san-judas-tadeo-el-santuario": {
+    "langs": {
+      "es": {
+        "history": "La construcción tomó 37 años. El terremoto de 1962 dañó la torre, y su reconstrucción sirvió para reforzar el edificio.",
+        "observation": "Dentro, mira primero las tres naves y la cubierta de madera. Sigue la luz de los vitrales hacia las pinturas al óleo del viacrucis de Claver Ramírez.",
+        "tip": "Si el templo está abierto y en silencio, recorre una nave lateral para ver las obras sin cortar el paso central.",
+        "finish": "Al salir, cruza con cuidado hacia el parque de La Judea para comparar la escala de la torre con la de las casas del sector.",
+        "q2": "¿Dónde veo el viacrucis pintado?",
+        "a2": "Una vez dentro, recorre los laterales y busca las escenas al óleo. Deja el recorrido para después si hay una celebración.",
+        "manager": "La parroquia de San Judas Tadeo tiene a su cargo la basílica de La Judea y organiza el culto y la entrada al templo. El parque contiguo permite ver la fachada desde el espacio público.",
+        "features": "La cubierta de madera, los vitrales y el viacrucis pintado se aprecian desde las naves laterales."
+      },
+      "en": {
+        "history": "Construction took 37 years. The 1962 earthquake damaged the tower, and the rebuilding provided an opportunity to reinforce the church.",
+        "observation": "Inside, start with the three aisles and wooden ceiling. Follow the light from the stained glass towards Claver Ramírez’s oil paintings of the Stations of the Cross.",
+        "tip": "If the church is open and quiet, use a side aisle to see the paintings while keeping the centre clear.",
+        "finish": "On leaving, cross carefully towards La Judea Park to compare the height of the tower with the surrounding homes.",
+        "q2": "Where can I see the painted Stations of the Cross?",
+        "a2": "Inside, walk along the sides to find the oil paintings. Return after the service if worship is in progress.",
+        "manager": "The parish of St Jude Thaddeus is responsible for the basilica in La Judea and arranges worship and access. The adjacent public park offers a view of the façade.",
+        "features": "The wooden ceiling, stained glass and painted Stations of the Cross can be seen from the side aisles."
+      },
+      "zh": {
+        "history": "教堂的营建历时37年。1962年地震震坏了钟塔，堂方借重建钟塔之机加固了整座建筑。",
+        "observation": "进入教堂后，先看三条纵向空间与木天花板。沿彩窗透入的光向侧边看，可以寻找画家克拉韦尔·拉米雷斯绘制的苦路油画。",
+        "tip": "开放且没有礼仪时，从侧廊看画，给中间的通行路线留出空间。",
+        "finish": "离开时可到拉胡德亚公园一侧，比较钟塔与附近住宅的高度。",
+        "q2": "画在什么位置？",
+        "a2": "入内后沿两侧寻找苦路油画。遇上礼仪，可以等活动结束后再看。",
+        "manager": "拉胡德亚街区的小圣殿由圣犹达达陡堂区负责，堂区安排宗教礼仪及开门时间。从相邻的公共公园也能看见教堂立面。",
+        "features": "从侧廊可以观察木天花板、彩窗和一组苦路油画。"
+      }
+    }
+  },
+  "plaza-jose-maria-cordova-el-santuario": {
+    "langs": {
+      "es": {
+        "history": "La plaza ocupa un lugar central en la vida cívica de El Santuario. Su fuente llegó en 1910 para el centenario de la Independencia y se fabricó en la vereda El Salto, un vínculo visible con la tradición cerámica local.",
+        "observation": "Bordea la fuente para apreciar sus piezas cerámicas y luego abre el encuadre hacia los frentes cívicos y comerciales. Los senderos muestran cómo la plaza reúne usos distintos.",
+        "tip": "Haz primero la vuelta exterior y fija el museo de la Alcaldía como segunda parada si está abierto. El espacio central se puede recorrer en una visita breve.",
+        "finish": "Acaba junto a la entrada de la Alcaldía, o sal por las calles hacia La Judea si continúas a la basílica.",
+        "q2": "¿En qué detalle conviene fijarse en la fuente?",
+        "a2": "Busca la forma de las piezas cerámicas y cómo se ensamblan. Fueron fabricadas en El Salto y forman parte del patrimonio local.",
+        "manager": "La Alcaldía de El Santuario es responsable del espacio público de la plaza. La fuente de 1910 forma parte del patrimonio cultural del municipio.",
+        "features": "La fuente de 1910 conserva la cerámica de El Salto en el centro de la plaza."
+      },
+      "en": {
+        "history": "The square has long been a centre of civic life in El Santuario. The fountain was installed in 1910 for the independence centenary and made in El Salto, linking the square to the local ceramics tradition.",
+        "observation": "Walk around the fountain to look at the ceramic pieces, then widen the view to take in the civic and commercial façades. The paths show how these different uses meet.",
+        "tip": "Start around the outside and make the town hall museum your second stop if it is open. You can cover the square on a short visit.",
+        "finish": "Finish by the town hall entrance or take the streets to La Judea if you are continuing to the basilica.",
+        "q2": "Which detail is worth looking for on the fountain?",
+        "a2": "Look at the shape of the ceramic pieces and how they fit together. They were made in El Salto and form part of the local heritage.",
+        "manager": "El Santuario’s municipal government is responsible for the square’s public space. The 1910 fountain forms part of the municipality’s cultural heritage.",
+        "features": "The 1910 fountain preserves El Salto ceramics in the centre of the square."
+      },
+      "zh": {
+        "history": "科尔多瓦广场长期是埃尔桑图阿里奥镇的公共活动中心。广场喷泉于1910年独立百周年时安装，出自埃尔萨尔托村的陶瓷作坊，把当地制陶史留在了镇中心。",
+        "observation": "绕喷泉走一圈，近看陶瓷构件，再把视线拉远，看向周围的市政建筑和商铺。几条步道把这些不同用途的空间连在一起。",
+        "tip": "先沿广场外围走一圈。市政厅里的博物馆开放时，可以接着进去参观。即使时间很短，也能看完广场核心区域。",
+        "finish": "从市政厅入口旁结束这段行程，或由周边街道继续走向拉胡德亚的小圣殿。",
+        "q2": "喷泉有哪些值得细看的细节？",
+        "a2": "留意各块陶瓷构件的形状与拼接方式。这些构件产自埃尔萨尔托，是镇上的文化遗产。",
+        "manager": "广场的公共空间由埃尔桑图阿里奥市政府负责。1910年的陶瓷喷泉属于本市文化遗产。",
+        "features": "广场中央的1910年喷泉保留了埃尔萨尔托作坊制作的陶瓷构件。"
+      }
+    }
+  },
+  "museo-jose-maria-cordova-el-santuario": {
+    "langs": {
+      "es": {
+        "history": "El museo se construyó en 1929, al cumplirse cien años de la muerte del general. La sala sitúa los últimos momentos de Córdova después de la batalla de 1829 y conserva objetos asociados con su vida militar.",
+        "observation": "Después de localizar el punto señalado, compara las puertas conservadas con el cuadro de la batalla. Busca también las cartelas de las prendas y el sombrero, que ayudan a seguir la historia del personaje.",
+        "tip": "Pregunta en la Alcaldía por la sala antes de hacer toda la vuelta a la plaza. Una vez dentro, lee primero la explicación del lugar para situar las piezas.",
+        "finish": "Vuelve a la plaza y mira el frente de la Alcaldía: la escala del edificio ayuda a entender que la visita se concentra en una sala histórica.",
+        "q2": "¿Dónde queda en relación con el parque principal?",
+        "a2": "La sala se encuentra en la Alcaldía Municipal. Entra desde la plaza y pregunta por el Museo Histórico José María Córdova.",
+        "manager": "La sala del Museo Histórico José María Córdova funciona en la Alcaldía Municipal de El Santuario. El personal de la Alcaldía orienta el acceso y las visitas a la colección.",
+        "features": "Las puertas históricas y el cuadro de la batalla ofrecen dos formas de leer el episodio de 1829."
+      },
+      "en": {
+        "history": "The museum was built in 1929, a century after the general’s death. The exhibition places Córdova’s final hours after the battle of 1829 and preserves objects associated with his military life.",
+        "observation": "After locating the marked spot, compare the surviving doors with the painting of the battle. Look for the labels accompanying the clothing and hat to follow the story of the man himself.",
+        "tip": "Ask about the history room at the town hall before making a full lap of the square. Once inside, read the introduction to the site before looking closely at the objects.",
+        "finish": "Return to the square and look at the town hall frontage. The building’s scale helps put the small history room in context.",
+        "q2": "Where is the museum in relation to the main square?",
+        "a2": "The history room is inside the municipal town hall. Enter from the square and ask for the José María Córdova History Museum.",
+        "manager": "The José María Córdova History Museum is housed in the municipal town hall of El Santuario. Town hall staff provide directions and access information for the collection.",
+        "features": "The historic doors and battle painting give two ways to understand the 1829 episode."
+      },
+      "zh": {
+        "history": "博物馆于1929年建成，纪念科尔多瓦将军逝世一百周年。展室讲述他在1829年战役结束后的最后时刻，并保存与其军旅经历相关的物件。",
+        "observation": "先找标出的事发地点，再把保存下来的门与战役画作对照着看。展出的衣物和帽子也有说明牌，可以沿着这些物品追踪人物经历。",
+        "tip": "逛广场之前，不妨先到市政厅询问展室开放情况。入内先读地点介绍，再逐一细看展品。",
+        "finish": "最后回到广场看看市政厅立面，便能把这间小型历史展室放回整栋建筑中理解。",
+        "q2": "博物馆在主广场哪里？",
+        "a2": "展室在市政厅内。从广场进入市政厅后，询问何塞·玛丽亚·科尔多瓦历史博物馆即可。",
+        "manager": "何塞·玛丽亚·科尔多瓦历史博物馆设在埃尔桑图阿里奥市政厅内。市政厅工作人员提供展室位置与入内参观信息。",
+        "features": "旧门与战役画作分别从实物和图像呈现1829年的历史事件。"
+      }
+    }
+  }
+}

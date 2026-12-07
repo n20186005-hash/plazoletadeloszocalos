@@ -1,5 +1,6 @@
 import regional from './regional-places.json';
 import oriente from './nearby-oriente-places.json';
+import nearbyDetails from './nearby-visit-details.json';
 import chinese from './topics-zh.json';
 import { getTopic, TOPIC_SLUGS } from './topics';
 import { VISIT_DETAILS } from './visit-details';
@@ -25,26 +26,56 @@ function localizeTown(town: string, lang: Language) {
 
 type Copy = {
   name: string; address?: string; town?: string; hours?: string; price?: string; arrival?: string; body: string; walk: string; manager: string; q: string; a: string;
-  features?: string; finish?: string; extraQ: string; extraA: string; photo: string; photoQ:string; caption: string; tip?: string; observation?: string; managementContext?: string;
+  features?: string; history?: string; finish?: string; q2?: string; a2?: string; extraQ: string; extraA: string; photo: string; photoQ:string; caption: string; tip?: string; observation?: string; managementContext?: string;
 };
 type Entry = {
   name: string; town: string; map: string; image: string; source: string; credit: string; managementSource?: string;
   minutes: string; profile: string; langs: Record<Language, Copy>;
 };
+type Supplement = {
+  langs: Record<Language, Partial<Copy>>;
+  map?: string;
+  managementSource?: string;
+  extraPhotos?: { src: string; caption: Record<Language, string> }[];
+};
+const supplements: Record<string, Supplement> = nearbyDetails;
 const places: Record<string, Entry> = { ...regional, ...oriente };
 export const allSlugs = [...TOPIC_SLUGS, ...Object.keys(places)];
+export const newNearbySlugs = [
+  'casa-cural-guatape',
+  'palacio-municipal-guatape',
+  'parque-comfama-guatape',
+  'parque-cementerio-el-penol',
+  ...Object.keys(oriente),
+];
 export function contentFor(slug: string, lang: Language) {
   const place = places[slug];
   if (place) {
-    return {...place.langs[lang], localName: place.name, address: place.langs[lang].address ?? place.map, town: place.town, localizedTown: place.langs[lang].town ?? localizeTown(place.town, lang), map: place.map,
-      photos: [place.image], source: place.source, managementSource: place.managementSource, credit: place.credit, minutes: place.minutes, profile: place.profile};
+    const supplement = supplements[slug];
+    const copy = { ...place.langs[lang], ...supplement?.langs[lang] };
+    const extraPhotos = supplement?.extraPhotos ?? [];
+    return {
+      ...copy,
+      localName: place.name,
+      address: copy.address ?? place.map,
+      town: place.town,
+      localizedTown: copy.town ?? localizeTown(place.town, lang),
+      map: supplement?.map ?? place.map,
+      photos: [place.image, ...extraPhotos.map(photo => photo.src)],
+      photoCaptions: Object.fromEntries(extraPhotos.map(photo => [photo.src, photo.caption[lang]])),
+      source: place.source,
+      managementSource: supplement?.managementSource ?? place.managementSource,
+      credit: place.credit,
+      minutes: place.minutes,
+      profile: place.profile,
+    };
   }
   const old = getTopic(slug);
   if (!old || lang !== 'zh') return undefined;
   const info = VISIT_DETAILS[old.slug];
   const town = old.slug === 'como-llegar-desde-medellin' ? 'Medellín' : 'Guatapé';
   return {...chinese[old.slug], localName: info.place, address: info.address, town, map: info.mapQuery,
-    photos: info.images, source: 'https://turismoguatape.com/', managementSource: undefined, hours: undefined, price: undefined, arrival: undefined, localizedTown: localizeTown(town, lang), observation: undefined, managementContext: undefined, credit: ''};
+    photos: info.images, photoCaptions: undefined, source: 'https://turismoguatape.com/', managementSource: undefined, hours: undefined, price: undefined, arrival: undefined, localizedTown: localizeTown(town, lang), observation: undefined, managementContext: undefined, history: undefined, q2: undefined, a2: undefined, credit: ''};
 }
 export function listing(slug: string, lang: Language) {
   const copy = contentFor(slug, lang);

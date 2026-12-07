@@ -24,6 +24,7 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   const p=profiles[c.profile as keyof typeof profiles][lang];
   const town=c.localizedTown;
   const dest=mapLink(c.map);
+  const namedMap = `${map} · ${c.name}`;
   const reviewDest=slug==='zocalos-de-guatape' ? zocalosMaps : dest;
   const rating=placeReview(slug,lang);
   const entry=firstSentence(c.walk);
@@ -62,6 +63,7 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   }[lang];
   const duration=`${c.minutes} ${minutes}`;
   const faq=[[c.q,c.a],[c.extraQ,c.extraA],[c.photoQ,c.photo],[visitLabels[0],duration],[visitLabels[1],hours]];
+  if (c.q2 && c.a2) faq.splice(3, 0, [c.q2, c.a2]);
   if (c.observation) {
     const q={es:'¿En qué detalle vale la pena detenerse?',en:'What detail is worth stopping for?',zh:'到了现场最值得停下来观察什么？'}[lang];
     faq.push([q,firstSentence(c.observation)]);
@@ -92,37 +94,50 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
       <nav className="mb-6 text-sm"><a className="underline" href={`/${lang}#explore`}>{home}</a> · {town}</nav>
       <header className="mb-10"><h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold mb-6">{c.name}</h1>
         <p className="text-lg leading-relaxed mb-3">{town} · {firstSentence(c.body)}</p>
-        <div className="flex flex-wrap gap-5 mb-3"><a className="underline" href={dest}>{map}</a><a className="underline" href={reviewDest}>{rating?.summary ?? reviews}</a></div>
+        <div className="flex flex-wrap gap-5 mb-3"><a className="underline" href={dest}>{namedMap}</a><a className="underline" href={reviewDest}>{rating?.summary ?? reviews}</a></div>
         <p>{open} · {firstSentence(hours)}</p></header>
       <Section title={sectionNames.intro}><p>{c.body}</p></Section>
-      <Section title={visitLabels[2]}><p>{c.tip ?? planning.answer}</p></Section>
-      <Section title={sectionNames.highlights}><p>{c.features ?? firstSentence(c.observation ?? c.body)}</p></Section>
-      <section className="rounded-2xl p-6 sm:p-8 mb-10" style={{background:'var(--bg-tertiary)'}}>
+      <section id="about" className="rounded-2xl p-6 sm:p-8 mb-10" style={{background:'var(--bg-tertiary)'}}>
         <h2 className="font-display text-2xl font-semibold mb-4">{aboutLabels.about}{lang==='zh' ? '' : ' '}{c.name}</h2>
         <h3 className="font-semibold mb-2">{aboutLabels.manager}</h3>
         {c.managementContext && <p className="mb-2">{c.managementContext}</p>}
         <p>{c.manager}</p>
-        {c.managementSource && <a className="underline text-sm inline-block mt-3" href={c.managementSource}>{aboutLabels.link}</a>}
+        <a className="underline text-sm inline-block mt-3" href={c.managementSource ?? c.source}>{aboutLabels.link}</a>
       </section>
+      <Section title={visitLabels[2]}><p>{c.tip ?? planning.answer}</p></Section>
+      <Section title={sectionNames.highlights}><p>{c.features ?? firstSentence(c.history ?? c.observation ?? c.body)}</p></Section>
       <Section title={essential}><dl className="rounded-xl overflow-hidden">{[[local,c.localName],[location,`${c.address} · ${sectionNames.province}`],[type,p.kind],[stay,`${c.minutes} ${minutes}`],[conditions,p.access],[open,hours],[tickets,price]].map(([k,v],i)=><div key={k} className="grid sm:grid-cols-[165px_1fr] gap-2 p-4" style={{background:i%2?'var(--bg-primary)':'var(--bg-secondary)'}}><dt className="font-semibold">{k}</dt><dd>{v}</dd></div>)}</dl></Section>
       <Section title={open}><p>{hours}</p>{facts.source && <a className="underline" href={facts.source}>{source}</a>}</Section>
       <Section title={tickets}><p>{price}</p></Section>
       <Section title={transport}>
         <p>{arrival}</p>
-        <p>{c.observation && <strong>{aboutLabels.approach} · </strong>}{c.address}</p>
+        <p><strong>{aboutLabels.approach} · </strong>{c.address}</p>
         <p>{entry}</p>
-        {c.observation && <a className="underline" href={dest}>{map} · {c.localName}</a>}
+        <a className="underline" href={dest}>{namedMap}</a>
       </Section>
       <Section title={history}>
-        <p>{c.observation ?? c.features ?? c.body}</p>{c.finish && <p>{c.finish}</p>}
+        {c.history && <p>{c.history}</p>}
+        {c.observation ? (
+          <><h3 className="font-semibold">{aboutLabels.observe}</h3><p>{c.observation}</p></>
+        ) : !c.history && <p>{c.features ?? c.body}</p>}
+        {c.finish && !c.history && <p>{c.finish}</p>}
       </Section>
       <Section title={route}><ol className="list-decimal pl-6 space-y-2">{steps.map((step,index)=><li key={index}>{step}</li>)}</ol></Section>
       <Section title={aboutLabels.conditions}><p>{p.access}</p></Section>
       <Section title={spots}><p>{c.photo}</p></Section>
       <Section title={lodging}><p>{sleep}</p></Section>
-      <Section title={gallery}>{c.photos.map((src,i)=><figure key={src}><img className="w-full rounded-xl" src={src} alt={c.caption === c.name ? `${c.caption} · ${town}` : `${c.caption} · ${c.name} (${i+1})`} loading="lazy"/><figcaption className="text-sm mt-2">{c.caption} · {town}{c.credit ? ` · ${photograph} · ${c.credit}`:''}</figcaption></figure>)}</Section>
+      <Section title={gallery}>
+        {c.photos.map((src, i) => {
+          const caption = c.photoCaptions?.[src] ?? c.caption;
+          const description = c.photoCaptions?.[src] || caption !== c.name ? `${caption} · ${c.name}` : caption;
+          return <figure key={src}>
+            <img className="w-full rounded-xl" src={src} alt={`${description} · ${town}${!c.photoCaptions?.[src] && i > 0 ? ` (${i + 1})` : ''}`} loading="lazy"/>
+            <figcaption className="text-sm mt-2">{caption} · {town}{c.credit ? ` · ${photograph} · ${c.credit}` : ''}</figcaption>
+          </figure>;
+        })}
+      </Section>
       <Section title={visitor}>{rating && <p>{rating.summary} · <a className="underline" href={rating.source}>{rating.label}</a></p>}<a className="underline" href={reviewDest}>{reviews} · Google Maps</a></Section>
-      <Section title={guide}><p>{c.address}</p><p>{entry}</p><a className="underline" href={dest}>{map} · Google Maps</a></Section>
+      <Section title={guide}><p>{c.address}</p><p>{entry}</p><a className="underline" href={dest}>{namedMap} · Google Maps</a></Section>
       <Section title={questions}>{faq.map(([q,a])=><details key={q} className="p-4 mb-2 rounded-xl" style={{background:'var(--bg-secondary)'}}><summary className="cursor-pointer font-medium">{q}</summary><p className="mt-2">{a}</p></details>)}</Section>
       <Section title={near}><div className="flex flex-wrap gap-5">{related.map(key=><a className="underline" key={key} href={`/${lang}/${key}`}>{listing(key,lang).name}</a>)}<a className="underline" href={`/${lang}#explore`}>{home}</a></div></Section>
       <footer className="text-sm"><a className="underline" href={c.source}>{source}</a></footer>
