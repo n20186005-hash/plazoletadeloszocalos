@@ -14,7 +14,6 @@ const labels = {
 function Section({title,children}:{title:string;children:ReactNode}) {
   return <section className="mb-10"><h2 className="font-display text-2xl font-semibold mb-4">{title}</h2><div className="leading-relaxed space-y-3">{children}</div></section>;
 }
-const townZh:Record<string,string>={'Guatapé':'瓜塔佩','El Peñol':'埃尔佩尼奥尔','San Rafael':'圣拉斐尔','Marinilla':'马里尼亚','San Carlos':'圣卡洛斯','Concepción':'孔塞普西翁','Alejandría':'亚历杭德里亚','Medellín':'麦德林'};
 function firstSentence(s:string) {
   const m=s.match(/^.*?[。.!?](?:\s|$|(?<=[。]))/u);
   return m?.[0].trim() || s;
@@ -23,19 +22,19 @@ export function RegionalPage({slug,lang}:{slug:string;lang:Language}) {
   const c=contentFor(slug,lang)!;
   const [home,map,reviews,,,essential,local,location,type,stay,minutes,conditions,open,tickets,transport,history,route,spots,lodging,gallery,visitor,guide,questions,source,near,photograph]=labels[lang];
   const p=profiles[c.profile as keyof typeof profiles][lang];
-  const town=lang==='zh' ? townZh[c.town] : c.town;
+  const town=c.localizedTown;
   const dest=mapLink(c.map);
   const reviewDest=slug==='zocalos-de-guatape' ? zocalosMaps : dest;
   const rating=placeReview(slug,lang);
   const entry=firstSentence(c.walk);
   const facts=visitFacts(slug,lang);
-  const hours=facts.hours ?? p.hours;
-  const price=facts.price ?? p.price;
-  const arrival=c.profile==='bus' ? c.walk : {
+  const hours=c.hours ?? facts.hours ?? p.hours;
+  const price=c.price ?? facts.price ?? p.price;
+  const arrival=c.arrival ?? (c.profile==='bus' ? c.walk : {
     es:`Desde Medellín organiza el trayecto por carretera hasta ${town}. Antes de salir de la cabecera, muestra al conductor el nombre local «${c.localName}» y acuerda el regreso si te deja fuera del casco urbano.`,
     en:`From Medellín arrange road transport to ${town}. Give the driver the local name “${c.localName}” before leaving town. If dropped outside the urban centre, agree on a return pickup.`,
     zh:`从麦德林出发可走公路前往${town}。接驳前向司机出示当地名称“${c.localName}”，若下车点在镇外，应先约定返程接车地点。`
-  }[lang];
+  }[lang]);
   const nearbyBase=c.town==='Guatapé'?{en:'El Peñol',es:'El Peñol',zh:'埃尔佩尼奥尔'}[lang]:{en:'Guatapé',es:'Guatapé',zh:'瓜塔佩'}[lang];
   const sleep=c.profile==='bus' ? {
     es:'Para salir temprano, elige alojamiento con acceso a Terminal del Norte o al metro Caribe. Para volver más tarde, toma como base el centro de Guatapé y ubica el punto de salida antes de caminar por el malecón.',
