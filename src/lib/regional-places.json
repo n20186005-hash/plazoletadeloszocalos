@@ -3536,5 +3536,60 @@
         "observation": "把水上活动与步行安排在同一趟，看看步道与休息区怎样顺着水库岸线布置。"
       }
     }
+  },
+  "parque-cementerio-el-penol": {
+    "name": "Parque Cementerio de El Peñol",
+    "town": "El Peñol",
+    "map": "Parque Cementerio de El Peñol, El Peñol, Antioquia, Colombia",
+    "image": "/oriente/parque-cementerio-el-penol.jpg",
+    "source": "https://www.puebliandoporantioquia.com.co/subregion-oriente/municipio-el-penol/",
+    "managementSource": "https://elpenol-antioquia.gov.co/Transparencia/BancoDocumentos/Sentimiento%20Pe%C3%B1olense.pdf#page=17",
+    "credit": "Puebliando por Antioquia",
+    "minutes": "20–35",
+    "profile": "cemetery",
+    "langs": {
+      "es": {
+        "name": "Parque Cementerio de El Peñol",
+        "body": "El cementerio ajardinado conserva dos esculturas de Alonso Montoya Giraldo trasladadas desde el Viejo Peñol. Busca el Ángel del Silencio y el ángel con la trompeta para ver dos gestos muy distintos del mismo escultor.",
+        "walk": "Desde el centro de El Peñol, localiza el acceso del Parque Cementerio. Recorre los caminos principales y detente ante las esculturas sin entrar en parcelas funerarias.",
+        "manager": "El municipio incluye el cementerio en su inventario patrimonial. Consulta al personal del recinto sobre el acceso y respeta cualquier ceremonia.",
+        "q": "¿Qué se conserva del pueblo anterior?",
+        "a": "Las dos esculturas de los ángeles proceden del Viejo Peñol.",
+        "extraQ": "¿Qué debo tener en cuenta si hay un funeral?",
+        "extraA": "Deja libre el paso y aplaza las fotos si hay una ceremonia.",
+        "photoQ": "¿Qué detalle vale la pena fotografiar?",
+        "photo": "Desde un sendero, encuadra el gesto de cada ángel y conserva el jardín como fondo.",
+        "caption": "Jardines y arquitectura del Parque Cementerio",
+        "address": "Parque Cementerio, casco urbano de El Peñol"
+      },
+      "en": {
+        "name": "El Peñol Cemetery Park",
+        "body": "This landscaped cemetery preserves two sculptures by Alonso Montoya Giraldo that were moved from Old El Peñol. Look for the Angel of Silence and the angel with the trumpet to see two distinct gestures by the same sculptor.",
+        "walk": "From central El Peñol, locate the entrance to Parque Cementerio. Follow the main paths and stop at the sculptures while keeping clear of burial plots.",
+        "manager": "The municipality lists the cemetery in its heritage inventory. Ask cemetery staff about access and respect any services in progress.",
+        "q": "What survives from the old town?",
+        "a": "Both angel sculptures came from Old El Peñol.",
+        "extraQ": "What should I do if there is a funeral?",
+        "extraA": "Leave the paths clear and put photography aside during a service.",
+        "photoQ": "What detail is worth photographing?",
+        "photo": "From a path, frame each angel’s gesture with the garden behind it.",
+        "caption": "Gardens and architecture of El Peñol Cemetery Park",
+        "address": "Parque Cementerio, urban El Peñol"
+      },
+      "zh": {
+        "name": "埃尔佩尼奥尔墓园",
+        "body": "这座花园式墓园保存着雕塑家阿隆索·蒙托亚·希拉尔多的两件作品，都是从旧埃尔佩尼奥尔迁来的。留意静默天使与手持号角的天使，对比同一位雕塑家塑造的两种姿态。",
+        "walk": "从埃尔佩尼奥尔镇中心前往墓园入口。沿主步道走，在雕塑前停留，避开墓区。",
+        "manager": "市政府把这座墓园列入当地遗产名录。参观前向墓园人员询问入园安排，遇上仪式请保持安静。",
+        "q": "墓园保留了哪些来自旧镇的作品？",
+        "a": "两座天使雕像都从旧埃尔佩尼奥尔迁来。",
+        "extraQ": "碰上葬礼要怎么做？",
+        "extraA": "给参加仪式的人让出通道，等仪式结束再拍照。",
+        "photoQ": "拍照时可以关注什么细节？",
+        "photo": "站在步道上拍两座天使各自的姿态，可用花园作背景。",
+        "caption": "埃尔佩尼奥尔墓园的园林与建筑",
+        "address": "埃尔佩尼奥尔镇区墓园"
+      }
+    }
   }
 }

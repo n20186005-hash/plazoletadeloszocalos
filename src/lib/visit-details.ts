@@ -125,7 +125,7 @@ export const VISIT_DETAILS: Record<TopicSlug, VisitDetail> = {
   'malecon-de-guatape': {
     place: 'Malecón San Juan del Puerto', address: 'Malecón de Guatapé, Guatapé, Antioquia, Colombia',
     mapQuery: 'Malecón San Juan del Puerto Guatapé Antioquia Colombia',
-    images: ['/nearby/malecon-guatape.jpg', '/nearby/embalse-guatape.jpg'],
+    images: ['/nearby/malecon-guatape.jpg', '/nearby/embalse-guatape.jpg', '/nearby/letrero-guatape.webp', '/nearby/monumento-al-zocalero.webp'],
     management: { es: 'El paseo del malecón forma parte del espacio público de Guatapé, bajo gestión municipal. Embarcaderos, restaurantes y excursiones pueden ser operados por terceros con condiciones y tarifas independientes.', en: 'The waterfront promenade is municipal public space. Docks, restaurants and boat excursions may be operated by independent providers with separate conditions and charges.' },
     highlight: { es: 'El embalse, las embarcaciones y la sucesión de penínsulas muestran cómo la geografía del agua transformó el paisaje del municipio.', en: 'The reservoir, boats and successive peninsulas show how the waterscape reshaped the municipality.' },
     walk: { es: 'Plazoleta de los Zócalos → Calle del Recuerdo → paseo del malecón → miradores junto al agua.', en: 'Zócalos Plaza → Calle del Recuerdo → waterfront promenade → shoreline viewpoints.' },

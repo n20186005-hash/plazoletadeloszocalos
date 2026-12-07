@@ -398,5 +398,25 @@
       "price": "观看外观免费。",
       "access": "请让出入口，入内前先询问。"
     }
+  },
+  "cemetery": {
+    "es": {
+      "kind": "Cementerio de interés patrimonial",
+      "hours": "Consulta el horario de ingreso con el personal del cementerio.",
+      "price": "Pregunta en la entrada por las condiciones de acceso.",
+      "access": "Camina por los senderos y respeta las ceremonias."
+    },
+    "en": {
+      "kind": "Historic cemetery",
+      "hours": "Ask cemetery staff for visiting hours.",
+      "price": "Ask at the entrance about visitor access.",
+      "access": "Stay on the paths and respect services."
+    },
+    "zh": {
+      "kind": "历史墓园",
+      "hours": "向墓园人员查询接待时间。",
+      "price": "在入口询问参观安排。",
+      "access": "沿步道行走，遇到仪式请保持安静。"
+    }
   }
 }

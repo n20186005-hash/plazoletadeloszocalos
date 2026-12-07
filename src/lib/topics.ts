@@ -708,6 +708,7 @@ export const TOPICS: Topic[] = [
       sections: [
         { id: 'paisaje', heading: 'El embalse como paisaje cultural', body: 'Las aguas y las penínsulas transformaron la vida y la economía de la zona. Desde el paseo se perciben los cambios del relieve, el trazado de la orilla y la relación actual del municipio con el turismo y la navegación.' },
         { id: 'diseno', heading: 'Paseo ribereño y miradores', body: 'Observa las barandas, áreas de descanso, pequeños embarcaderos y perspectivas abiertas. El malecón es un espacio de encuentro; ciertas instalaciones y operadores funcionan con horarios propios.' },
+        { id: 'arte-ribereno', heading: 'Letras de Guatapé y Monumento al Zocalero', body: 'Busca las letras de colores en el paseo y mira de cerca las escenas pintadas en cada una. La escultura del zocalero, reconocible por su marco rojo, muestra el oficio detrás de los relieves que viste en las casas del centro. Para fotografiarla, usa el embalse como fondo desde la zona peatonal.' },
         { id: 'actividad', heading: 'Qué hacer sin tomar un barco', body: 'Puedes recorrer el borde del agua, fotografiar las embarcaciones desde tierra y comparar las vistas hacia el Peñón. Las excursiones acuáticas son opcionales y se contratan por separado.' },
         { id: 'ruta', heading: 'Ruta desde la Plazoleta de los Zócalos', body: 'Empieza en las escaleras pintadas, visita la Calle del Recuerdo, baja hacia el malecón y termina con una vista amplia sobre el embalse. Evita los muelles operativos sin autorización.' },
       ],
@@ -726,6 +727,7 @@ export const TOPICS: Topic[] = [
       sections: [
         { id: 'paisaje', heading: 'A landscape shaped by the reservoir', body: 'The reservoir’s waters and peninsulas changed local life and the economy. Along the promenade you can read the contours of the shore and see how boating and tourism now interact with the town.' },
         { id: 'diseno', heading: 'Promenade, seating and viewpoints', body: 'Notice the railings, resting spots, small docks and open views. This is a shared public space, while individual operators and facilities may keep separate opening times.' },
+        { id: 'arte-ribereno', heading: 'Guatapé letters and the Zócalo Artisan Monument', body: 'Look for the colourful letters on the promenade and pause to read their painted scenes. The artisan monument, framed in red, shows the craft behind the reliefs on the town’s houses. Use the reservoir as a backdrop from the pedestrian path.' },
         { id: 'actividad', heading: 'What to do without a boat trip', body: 'Stroll beside the water, photograph boats from the shore and compare views toward the rock. Water excursions are optional and booked separately.' },
         { id: 'ruta', heading: 'Walk from Zócalos Plaza', body: 'Begin at the painted steps, visit Calle del Recuerdo, walk down to the waterfront and end at a broad reservoir viewpoint. Stay clear of working docks unless access is permitted.' },
       ],
