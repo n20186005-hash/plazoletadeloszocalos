@@ -358,5 +358,45 @@
       "price": "往返接驳费用向司机询问。",
       "access": "让出桥面通道，在稳固地面观景。"
     }
+  },
+  "parishHouse": {
+    "es": {
+      "kind": "Casa parroquial histórica",
+      "hours": "Visita exterior desde la calle. Consulta el horario de atención para entrar.",
+      "price": "La visita exterior es gratuita.",
+      "access": "Mantén la entrada libre y pregunta antes de pasar."
+    },
+    "en": {
+      "kind": "Historic parish house",
+      "hours": "View the exterior from the street. Check office hours before entering.",
+      "price": "Viewing the exterior is free.",
+      "access": "Keep the entrance clear and ask before going inside."
+    },
+    "zh": {
+      "kind": "历史堂区公所",
+      "hours": "可从街道观看外观。入内前请先查询接待时间。",
+      "price": "观看外观免费。",
+      "access": "请让出入口，入内前先询问。"
+    }
+  },
+  "civic": {
+    "es": {
+      "kind": "Edificio municipal",
+      "hours": "Visita exterior desde la calle. Consulta el horario de atención para entrar.",
+      "price": "La visita exterior es gratuita.",
+      "access": "Mantén la entrada libre y pregunta antes de pasar."
+    },
+    "en": {
+      "kind": "Municipal building",
+      "hours": "View the exterior from the street. Check office hours before entering.",
+      "price": "Viewing the exterior is free.",
+      "access": "Keep the entrance clear and ask before going inside."
+    },
+    "zh": {
+      "kind": "市政建筑",
+      "hours": "可从街道观看外观。入内前请先查询接待时间。",
+      "price": "观看外观免费。",
+      "access": "请让出入口，入内前先询问。"
+    }
   }
 }

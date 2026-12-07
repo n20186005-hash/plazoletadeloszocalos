@@ -4,6 +4,19 @@ type Localized = Record<Language, string>;
 type VisitFacts = { hours?: Localized; price?: Localized; source: string };
 
 const facts: Record<string, VisitFacts> = {
+  'parque-comfama-guatape': {
+    hours: {
+      es: 'Martes a domingo y festivos, 9:00–17:00. Las actividades tienen horarios propios.',
+      en: 'Tuesday to Sunday and public holidays, 9:00 am–5:00 pm. Activities run on separate schedules.',
+      zh: '周二至周日及公共假日 09:00–17:00。各项目另有开放时段。',
+    },
+    price: {
+      es: 'La entrada se cobra por categoría. Consulta la tabla de Comfama antes de ir.',
+      en: 'Admission varies by visitor category. Check Comfama’s rate table before setting out.',
+      zh: '门票按游客类别收费。出发前可查看科姆法马的票价表。',
+    },
+    source: 'https://www.comfama.com/parques/parques-comfama/guatape/',
+  },
   'piedra-del-penol': {
     hours: {
       es: 'Horario publicado para la cima: 7:00–16:00. Llega temprano y consulta la hora del último ascenso en taquilla.',
